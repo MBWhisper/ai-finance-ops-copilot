@@ -4,6 +4,7 @@ import { ScrollReveal, TestimonialCarousel, FaqAccordion, AnimatedCounter } from
 import { Check } from "lucide-react"
 import Link from "next/link"
 import { MouseSpotlight, GrainOverlay } from "@/components/ui/mouse-spotlight"
+import { PLAN_LIST } from "@/lib/plan-config"
 
 export function SocialProofSection() {
   const logos = [
@@ -290,11 +291,14 @@ export function ReassuranceSection() {
 }
 
 export function PricingSection() {
-  const plans = [
-    { name: "Free", price: 0, desc: "For founders exploring their numbers", features: ["Up to 2 connected accounts", "MRR tracking only", "30-day history", "Community support"], highlighted: false },
-    { name: "Founder", price: 29, desc: "For solo founders getting started", features: ["1 workspace", "KPI dashboard (MRR, ARR, Churn)", "30-day cash flow forecast", "Single billing integration", "Email support"], highlighted: true },
-    { name: "Growth", price: 79, desc: "For growing SaaS teams", features: ["3 workspaces", "Everything in Founder", "90-day P50/P80/P95 forecast", "Multiple billing integrations", "Smart AR reminders", "Priority support"], highlighted: false },
-  ]
+  // Names, prices and features come from the single canonical plan config.
+  const plans = PLAN_LIST.map((plan) => ({
+    name: plan.name,
+    price: plan.price,
+    desc: plan.description,
+    features: plan.features,
+    highlighted: plan.highlighted,
+  }))
 
   return (
     <section id="pricing" className="relative isolate overflow-hidden border-t border-gray-800 px-6 py-24">

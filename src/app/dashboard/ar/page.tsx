@@ -180,7 +180,7 @@ export default function ARPage() {
         <p className="text-sm text-gray-500 mt-1">Manage accounts receivable and invoice workflow.</p>
       </div>
 
-      <PlanGate requiredPlan="starter" currentPlan={plan} feature="Invoice tracking">
+      <PlanGate requiredPlan="founder" currentPlan={plan} feature="Invoice tracking">
 
         {/* Summary cards */}
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">

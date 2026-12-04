@@ -10,6 +10,7 @@ import {
 } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { createClient } from "@/lib/supabase/browser"
+import { PLANS, toPlanSlug } from "@/lib/plan-config"
 
 export interface NavItem {
   label: string
@@ -331,7 +332,7 @@ export function Sidebar({ userEmail, plan, unreadAlerts = 0 }: { userEmail: stri
         )}
         <div className={cn("flex", sidebarExpanded ? "flex-col gap-1" : "flex-col items-center gap-2")}>
           {sidebarExpanded && plan && (
-            <span className="text-[10px] uppercase tracking-wider font-semibold text-gray-400">{plan} plan</span>
+            <span className="text-[10px] uppercase tracking-wider font-semibold text-gray-400">{plan === 'admin' ? 'Admin' : PLANS[toPlanSlug(plan)].name} plan</span>
           )}
           <button
             onClick={handleLogout}

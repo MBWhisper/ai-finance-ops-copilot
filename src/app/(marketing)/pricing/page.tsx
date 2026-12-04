@@ -4,10 +4,11 @@ import PricingCards from "@/components/pricing/PricingCards"
 import { InternalLinks, CALCULATOR_LINKS, COMPARISON_LINKS, BLOG_LINKS } from "@/components/seo/InternalLinks"
 import { FaqSchema } from "@/components/FaqSchema"
 import { Check, ArrowRight } from "lucide-react"
+import { PLANS, PLAN_LIST, COMPARISON_FEATURES } from "@/lib/plan-config"
 
 export const metadata: Metadata = {
   title: 'Pricing — SaaS Financial Dashboard | Free Plan Available',
-  description: 'Simple pricing for SaaS financial automation. Start free, upgrade when you grow. MRR tracking, cash flow forecasting, AI copilot — all included.',
+  description: 'Simple pricing for SaaS financial automation. Free plan with MRR/ARR tracking. Paid plans from $29/mo add cash-flow forecasting, churn analytics and runway. Annual saves 20%.',
   alternates: { canonical: 'https://aifinanceops.app/pricing' },
   openGraph: {
     title: 'Pricing — AI Finance Ops',
@@ -52,31 +53,24 @@ export default function PricingPage() {
               <thead>
                 <tr className="border-b border-gray-800">
                   <th scope="col" className="p-5 text-sm font-semibold text-gray-500">Feature</th>
-                  <th scope="col" className="p-5 text-sm font-semibold text-emerald-400">Free</th>
-                  <th scope="col" className="p-5 text-sm font-semibold text-gray-400">Starter ($29/mo)</th>
-                  <th scope="col" className="p-5 text-sm font-semibold text-gray-400">Growth ($99/mo)</th>
+                  {PLAN_LIST.map((plan, index) => (
+                    <th
+                      key={plan.slug}
+                      scope="col"
+                      className={`p-5 text-sm font-semibold ${index === 0 ? 'text-emerald-400' : 'text-gray-400'}`}
+                    >
+                      {plan.name} (${plan.price}/mo)
+                    </th>
+                  ))}
                 </tr>
               </thead>
               <tbody className="text-sm">
-                {[
-                  { feature: "MRR Tracking", free: "✅", starter: "✅", growth: "✅" },
-                  { feature: "Churn Analytics", free: "✅", starter: "✅", growth: "✅" },
-                  { feature: "LTV Calculator", free: "✅", starter: "✅", growth: "✅" },
-                  { feature: "Cash Flow Forecast", free: "30-day", starter: "60-day", growth: "90-day AI" },
-                  { feature: "Runway Tracker", free: "✅", starter: "✅", growth: "✅" },
-                  { feature: "AI Copilot", free: "❌", starter: "✅", growth: "✅" },
-                  { feature: "Churn Alerts", free: "❌", starter: "✅", growth: "✅" },
-                  { feature: "Automated Reports", free: "❌", starter: "✅", growth: "✅" },
-                  { feature: "Team Members", free: "1", starter: "3", growth: "10" },
-                  { feature: "Data History", free: "3 months", starter: "12 months", growth: "Unlimited" },
-                  { feature: "Export Reports", free: "❌", starter: "✅", growth: "✅" },
-                  { feature: "Priority Support", free: "❌", starter: "❌", growth: "✅" },
-                ].map((row) => (
-                  <tr key={row.feature} className="border-b border-gray-800/50 last:border-0">
-                    <td className="p-5 text-gray-300 font-medium">{row.feature}</td>
-                    <td className="p-5 text-gray-400">{row.free}</td>
-                    <td className="p-5 text-gray-400">{row.starter}</td>
-                    <td className="p-5 text-gray-400">{row.growth}</td>
+                {COMPARISON_FEATURES.map((row) => (
+                  <tr key={row.key} className="border-b border-gray-800/50 last:border-0">
+                    <td className="p-5 text-gray-300 font-medium">{row.label}</td>
+                    {PLAN_LIST.map((plan) => (
+                      <td key={plan.slug} className="p-5 text-gray-400">{plan.comparison[row.key]}</td>
+                    ))}
                   </tr>
                 ))}
               </tbody>
@@ -89,7 +83,7 @@ export default function PricingPage() {
           <h2 className="text-3xl font-bold text-white text-center mb-12">Why upgrade from Free?</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { title: "AI Copilot", desc: "Ask questions about your metrics in plain English. Get insights you'd never find in spreadsheets. Available on Starter and Growth plans." },
+              { title: "AI Copilot", desc: "Ask questions about your metrics in plain English. Get insights you'd never find in spreadsheets. Available on Founder and Growth plans." },
               { title: "Churn Alerts", desc: "Get notified when customers are at risk of churning. Take action before you lose revenue. Included in all paid plans." },
               { title: "90-Day Forecasting", desc: "See 90 days ahead with AI-powered P50/P80/P95 scenarios. Plan hiring, investments, and runway with confidence." },
             ].map((item) => (

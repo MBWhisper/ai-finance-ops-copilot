@@ -6,7 +6,7 @@ export const subscriptions = pgTable("subscriptions", {
   userId: uuid("user_id")
     .notNull()
     .references(() => users.id, { onDelete: "cascade" }),
-  plan: text("plan").default("starter").notNull(),
+  plan: text("plan").default("free").notNull(),
   status: text("status").notNull(),
   mrrCents: integer("mrr_cents").default(0).notNull(),
   // Lemon Squeezy fields

@@ -1,10 +1,8 @@
-export const PLANS = {
-  starter: { name: "Starter", price: 29, stripePriceId: "price_starter_placeholder" },
-  pro: { name: "Pro", price: 79, stripePriceId: "price_pro_placeholder" },
-  scale: { name: "Scale", price: 199, stripePriceId: "price_scale_placeholder" },
-} as const;
+// Plan data lives in one place only: @/lib/plan-config.
+// Re-exported here for older imports so there is a single source of truth.
+export { PLANS, type PlanKey, type PlanSlug } from "./plan-config";
 
-export type PlanKey = keyof typeof PLANS;
+export const FREE_TRIAL_DAYS = 14;
 
 export const FORECAST_PERIODS = [30, 60, 90] as const;
 

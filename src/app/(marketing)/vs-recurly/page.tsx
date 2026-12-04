@@ -176,8 +176,8 @@ export default function VsRecurlyPage() {
                     { mrr: "$10,000", fee: "$90/mo", annual: "$1,080/yr", ours: "Free" },
                     { mrr: "$25,000", fee: "$225/mo", annual: "$2,700/yr", ours: "$29/mo" },
                     { mrr: "$50,000", fee: "$450/mo", annual: "$5,400/yr", ours: "$29/mo" },
-                    { mrr: "$100,000", fee: "$900/mo", annual: "$10,800/yr", ours: "$99/mo" },
-                    { mrr: "$250,000", fee: "$2,250/mo", annual: "$27,000/yr", ours: "$99/mo" },
+                    { mrr: "$100,000", fee: "$900/mo", annual: "$10,800/yr", ours: "$79/mo" },
+                    { mrr: "$250,000", fee: "$2,250/mo", annual: "$27,000/yr", ours: "$79/mo" },
                   ].map((row) => (
                     <tr key={row.mrr} className="border-b border-gray-800/50 last:border-0">
                       <td className="p-5 text-gray-300 font-medium">{row.mrr}</td>

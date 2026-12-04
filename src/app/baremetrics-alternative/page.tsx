@@ -1,11 +1,12 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { ArrowRight, CheckCircle, XCircle, AlertCircle } from "lucide-react"
+import { Footer } from "@/components/layout/Footer"
 
 export const metadata: Metadata = {
   title: "Baremetrics Alternative for Bootstrapped Founders (2026) — AI Finance Ops",
   description:
-    "The best Baremetrics alternative in 2026. AI Finance Ops gives solo founders MRR, churn, runway & cash flow tracking — free plan, 5-min Stripe setup. No $108/month bills.",
+    "The best Baremetrics alternative in 2026. Start free with MRR/ARR tracking; upgrade for churn, runway and cash-flow forecasts. 5-min Stripe setup.",
   keywords: "baremetrics alternative, baremetrics alternative free, baremetrics alternative 2026, cheaper baremetrics, baremetrics for bootstrapped founders",
   alternates: { canonical: "https://aifinanceops.app/baremetrics-alternative" },
   openGraph: {
@@ -33,7 +34,7 @@ const faqSchema = {
       name: "Is there a free Baremetrics alternative?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. AI Finance Ops has a free plan with no credit card required. It includes MRR tracking, churn rate, and basic runway forecasting — everything a solo founder needs in the early stage. Baremetrics starts at $108/month with no free plan.",
+        text: "Yes. AI Finance Ops has a free plan with no credit card required. It includes MRR/ARR tracking, 30-day history and community support. Churn analytics, runway and cash-flow forecasting require a paid plan. Baremetrics starts at $108/month with no free plan.",
       },
     },
     {
@@ -105,8 +106,8 @@ export default function BaremetricsAlternativePage() {
               </span>
             </h1>
             <p className="mt-6 text-xl leading-8 text-gray-400 max-w-2xl mx-auto">
-              Baremetrics is a great product — but it starts at <strong className="text-white">$108/month</strong> and is priced for funded teams. AI Finance Ops gives you MRR, churn, runway, and cash flow tracking with a{" "}
-              <strong className="text-emerald-400">free plan</strong> and a Stripe connection in under 5 minutes.
+              Baremetrics is a great product — but it starts at <strong className="text-white">$108/month</strong> and is priced for funded teams. AI Finance Ops gives you MRR/ARR tracking with a{" "}
+              <strong className="text-emerald-400">free plan</strong> and a Stripe connection in under 5 minutes. Churn, runway and cash-flow forecasting are available on paid plans.
             </p>
             <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link
@@ -348,6 +349,7 @@ export default function BaremetricsAlternativePage() {
           </div>
         </section>
       </main>
+      <Footer />
     </div>
   )
 }

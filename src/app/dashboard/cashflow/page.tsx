@@ -98,7 +98,7 @@ export default function CashflowPage() {
         </div>
       )}
 
-      <PlanGate requiredPlan="pro" currentPlan={plan} feature="Cash flow forecast">
+      <PlanGate requiredPlan="growth" currentPlan={plan} feature="Cash flow forecast">
         <div className="rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
           {loading ? (
             <div className="space-y-3 h-96 p-2">

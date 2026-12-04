@@ -54,7 +54,7 @@ export default async function DashboardLayout({
         {subscription.isFree && (
           <div className="bg-amber-50 border-b border-amber-200 px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
             <p className="text-xs sm:text-sm text-amber-800">
-              🚀 You&apos;re on the <strong>Free plan</strong>. Upgrade to unlock forecasts, AI Copilot, and more.
+              🚀 You&apos;re on the <strong>Free plan</strong>. Upgrade to unlock churn analytics, LTV, runway and cash-flow forecasts.
             </p>
             <a href="/pricing" className="text-xs sm:text-sm font-semibold text-amber-900 underline whitespace-nowrap shrink-0 min-touch-target flex items-center">
               Upgrade now

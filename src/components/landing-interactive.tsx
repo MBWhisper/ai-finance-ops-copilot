@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "Can I connect multiple Stripe accounts?",
-    a: "Yes — the Growth plan ($79/mo) supports up to 3 workspaces, each with its own Stripe connection. The Scale plan supports unlimited workspaces."
+    a: "Yes — the Growth plan ($79/mo) supports 3 workspaces, each with its own Stripe connection. Founder includes 1 workspace."
   },
   {
     q: "Is my Stripe data secure?",

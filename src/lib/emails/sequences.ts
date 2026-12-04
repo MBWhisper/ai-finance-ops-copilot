@@ -52,7 +52,7 @@ export async function sendDay3Nudge(user: UserInfo) {
         <div style="font-size: 32px; margin-bottom: 16px;">📊</div>
         <h1 style="color: #111; font-size: 24px; margin-bottom: 8px;">Hi ${name}, your forecast is waiting</h1>
         <p style="color: #555; line-height: 1.6; margin-bottom: 24px;">
-          You signed up 3 days ago but haven't added any data yet. Add your first customer or connect your billing provider to see your personalized 90-day cash flow forecast.
+          You signed up 3 days ago but haven't added any data yet. Connect Stripe to see your MRR &amp; ARR dashboard. Predictive cash-flow forecasts are a paid feature — 30-day on Founder, 90-day P50/P80/P95 on Growth.
         </p>
         <a href="${process.env.NEXT_PUBLIC_APP_URL}/onboarding" style="display: inline-block; background: #10b981; color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; margin-bottom: 24px;">
           Add Your First Customer →
@@ -79,7 +79,7 @@ export async function sendTrialEndingSoon(user: UserInfo) {
           Your 14-day free trial of AI Finance Ops is almost over. Upgrade now to keep your dashboard, forecasts, and AR management active.
         </p>
         <p style="color: #555; line-height: 1.6; margin-bottom: 24px;">
-          <strong>What you'll lose:</strong> Real-time MRR tracking, 90-day cash flow forecasts, and automated AR reminders.
+          <strong>What you'll lose:</strong> Churn analytics, LTV, runway, P50/P80/P95 cash-flow forecasts and automated AR reminders. On Free you keep MRR/ARR tracking and 30-day history.
         </p>
         <a href="${process.env.NEXT_PUBLIC_APP_URL}/dashboard/settings/billing" style="display: inline-block; background: #10b981; color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; margin-bottom: 24px;">
           Upgrade Now →

@@ -114,10 +114,11 @@ src/
 
 | Plan | Price | Best for |
 |---|---|---|
-| Free | $0/mo | Getting started |
-| Starter | $29/mo | Solo founders |
-| Growth | $79/mo | Growing teams |
-| Scale | $199/mo | Established SaaS |
+| Free | $0/mo | Getting started — 2 connected accounts, MRR/ARR, 30-day history, community support |
+| Founder | $29/mo (annual $23/mo, $278/year) | Solo founders — 1 workspace, KPI dashboard, 30-day cash-flow forecast, email support |
+| Growth | $79/mo (annual $63/mo, $758/year) | Growing teams — 3 workspaces, 90-day P50/P80/P95 forecast, smart AR reminders, priority support |
+
+Annual billing saves 20%. Plan data lives in `src/lib/plan-config.ts`. Free does not include churn analytics, LTV, runway or cash-flow forecasting.
 
 ## Founder
 

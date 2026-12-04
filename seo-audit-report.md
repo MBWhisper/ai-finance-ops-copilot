@@ -156,12 +156,12 @@ Create these files in `public/og/`:
 
 | Dimension | Baremetrics | ChartMogul | Paddle | ProfitWell | **AI Finance Ops** |
 |-----------|-------------|------------|--------|------------|-------------------|
-| **Price** | $108–308/mo | Free–$99/mo | 5% + $0.50/tx | Free (Paddle) | **Free + $29–199/mo** |
+| **Price** | $108–308/mo | Free–$99/mo | 5% + $0.50/tx | Free (Paddle) | **Free / $29 / $79 per month** |
 | **Free Tier** | ❌ Trial only | ✅ Up to $120K ARR | N/A | ✅ Core free | **✅ Forever free** |
 | **AI Insights** | ❌ | ❌ | ❌ | ❌ | **✅ AI Copilot** |
 | **Forecasting** | ✅ Paid | ✅ Pro+ | ❌ | ❌ | **✅ 90-day P50/P80/P95** |
 | **Cash Flow** | Limited | ❌ | ❌ | ❌ | **✅ Full tracking** |
-| **Integrations** | 9+ | 14+ | Stripe/PayPal | Stripe only | **Stripe/PayPal/LemonSqueezy** |
+| **Integrations** | 9+ | 14+ | Stripe/PayPal | Stripe only | **Stripe (PayPal and LemonSqueezy coming soon)** |
 | **Target** | SMB SaaS | $1M+ ARR | Global sellers | Stripe users | **Pre-seed founders** |
 | **Content** | Strong | Strong | Extensive | Merged | **Growing** |
 
@@ -170,7 +170,7 @@ Create these files in `public/og/`:
 | Competitor | Top Complaints | Your Angle |
 |------------|---------------|------------|
 | Baremetrics | $308/mo, no AI, slow refresh | Free tier + AI copilot + 5-min setup |
-| ChartMogul | Expensive at scale, no forecasting for small | Forecasting included free |
+| ChartMogul | Expensive at scale, no forecasting for small | 30-day forecast on Founder, 90-day P50/P80/P95 on Growth |
 | Paddle | 5% fee steep, locked ecosystem | No transaction fees |
 | ProfitWell | Discontinued as standalone | Migration landing page |
 

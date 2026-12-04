@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { PLAN_LIST } from '@/lib/plan-config'
 
 export const metadata: Metadata = {
   title: { absolute: 'Stripe MRR Dashboard for SaaS Founders | AI Finance Ops' },
@@ -77,56 +78,16 @@ const FEATURES = [
   },
 ]
 
-const PLANS = [
-  {
-    name: 'Free',
-    price: '$0',
-    period: 'forever',
-    highlight: false,
-    features: [
-      'MRR tracking only',
-      'Up to 100 active customers',
-      'Stripe integration',
-      '7-day data history',
-      'Email support',
-    ],
-    cta: 'Start Free',
-    href: '/register',
-  },
-  {
-    name: 'Starter',
-    price: '$29',
-    period: 'per month',
-    highlight: false,
-    features: [
-      'MRR + ARR + churn tracking',
-      'Up to 1,000 active customers',
-      'AI revenue insights',
-      '30-day cash flow overview',
-      'Slack & email alerts',
-      'Priority support',
-    ],
-    cta: 'Start Starter',
-    href: '/register?plan=starter',
-  },
-  {
-    name: 'Growth',
-    price: '$79',
-    period: 'per month',
-    highlight: true,
-    features: [
-      'Everything in Starter',
-      'Unlimited customers',
-      '90-day cash flow forecast',
-      'Cohort retention analysis',
-      'AI Copilot chat',
-      'Custom report exports',
-      'Dedicated onboarding',
-    ],
-    cta: 'Start Growth',
-    href: '/register?plan=growth',
-  },
-]
+// Names, prices and features come from the single canonical plan config.
+const PLANS = PLAN_LIST.map((plan) => ({
+  name: plan.name,
+  price: `$${plan.price}`,
+  period: plan.price === 0 ? 'forever' : 'per month',
+  highlight: plan.slug === 'growth',
+  features: plan.features,
+  cta: plan.price === 0 ? 'Start Free' : `Start ${plan.name}`,
+  href: plan.price === 0 ? '/register' : `/register?plan=${plan.slug}`,
+}))
 
 const TESTIMONIALS = [
   {

@@ -3,6 +3,7 @@ import { redirect } from 'next/navigation'
 import Link from 'next/link'
 import { ArrowLeft, CreditCard, ExternalLink } from 'lucide-react'
 import { CancelSubscriptionSection } from '@/components/CancelSubscriptionSection'
+import { PLANS, PAID_PLANS, toPlanSlug } from '@/lib/plan-config'
 
 export const revalidate = 60
 
@@ -26,13 +27,14 @@ export default async function BillingPage() {
     .single()
 
   const planLabel: Record<string, string> = {
-    free: 'Free',
-    starter: 'Starter — $29/mo',
-    pro: 'Pro — $79/mo',
-    enterprise: 'Enterprise — $199/mo',
+    free: PLANS.free.name,
+    starter: `${PLANS.founder.name} — $${PLANS.founder.price}/mo`,
+    founder: `${PLANS.founder.name} — $${PLANS.founder.price}/mo`,
+    pro: `${PLANS.growth.name} — $${PLANS.growth.price}/mo`,
+    growth: `${PLANS.growth.name} — $${PLANS.growth.price}/mo`,
   }
 
-  const label = planLabel[profile?.plan ?? 'free'] ?? profile?.plan
+  const label = planLabel[profile?.plan ?? 'free'] ?? 'Legacy plan (contact support)'
 
   return (
     <div className="space-y-6">
@@ -54,7 +56,7 @@ export default async function BillingPage() {
         <div className="flex items-center justify-between">
           <div>
             <p className="text-lg font-semibold text-gray-900">
-              {planLabel[profile?.plan ?? 'free'] ?? profile?.plan}
+              {label}
             </p>
             {profile?.trial_ends_at && new Date(profile.trial_ends_at) > new Date() && (
               <p className="mt-1 text-sm text-amber-600">
@@ -78,17 +80,13 @@ export default async function BillingPage() {
       <div className="rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
         <h2 className="mb-4 text-base font-semibold text-gray-900">Upgrade Plan</h2>
         <div className="grid gap-3 sm:grid-cols-3">
-          {[
-            { id: 'starter', label: 'Starter', price: '$29/mo', features: ['Up to 100 customers', 'AR + Cohorts', 'Email support'] },
-            { id: 'pro', label: 'Pro', price: '$79/mo', features: ['Unlimited customers', '+ Cash Flow forecast', 'Priority support'] },
-            { id: 'enterprise', label: 'Enterprise', price: '$199/mo', features: ['Everything in Pro', '+ AI Chat copilot', 'Dedicated onboarding'] },
-          ].map((plan) => (
+          {PAID_PLANS.map((plan) => (
             <div
-              key={plan.id}
-              className={`rounded-xl border p-4 ${profile?.plan === plan.id ? 'border-blue-400 bg-blue-50' : 'border-gray-200 bg-white'}`}
+              key={plan.slug}
+              className={`rounded-xl border p-4 ${toPlanSlug(profile?.plan) === plan.slug ? 'border-blue-400 bg-blue-50' : 'border-gray-200 bg-white'}`}
             >
-              <p className="text-sm font-semibold text-gray-900">{plan.label}</p>
-              <p className="mt-0.5 text-lg font-bold text-gray-900">{plan.price}</p>
+              <p className="text-sm font-semibold text-gray-900">{plan.name}</p>
+              <p className="mt-0.5 text-lg font-bold text-gray-900">${plan.price}/mo</p>
               <ul className="mt-3 space-y-1.5">
                 {plan.features.map((f: string) => (
                   <li key={f} className="flex items-center gap-2 text-xs text-gray-600">
@@ -97,15 +95,15 @@ export default async function BillingPage() {
                   </li>
                 ))}
               </ul>
-              {profile?.plan !== plan.id && (
+              {toPlanSlug(profile?.plan) !== plan.slug && (
                 <a
-                  href={`/api/checkout?plan=${plan.id}`}
+                  href={`/api/checkout?plan=${plan.slug}`}
                   className="mt-4 block w-full rounded-lg bg-blue-600 px-3 py-2 text-center text-xs font-semibold text-white hover:bg-blue-700 transition-colors"
                 >
-                  Upgrade to {plan.label}
+                  Upgrade to {plan.name}
                 </a>
               )}
-              {profile?.plan === plan.id && (
+              {toPlanSlug(profile?.plan) === plan.slug && (
                 <p className="mt-4 text-center text-xs font-medium text-blue-600">Current plan ✓</p>
               )}
             </div>

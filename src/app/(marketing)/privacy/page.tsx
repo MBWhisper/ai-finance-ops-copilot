@@ -107,7 +107,7 @@ export default function PrivacyPage() {
         </div>
 
         <div>
-          <h2 className="text-xl font-semibold mb-2">9. Cookies</h2>
+          <h2 id="cookies" className="text-xl font-semibold mb-2">9. Cookies</h2>
           <p>We use essential cookies for authentication only. No advertising or tracking cookies are used.</p>
         </div>
 

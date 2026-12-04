@@ -13,7 +13,7 @@ interface Plan {
 
 export function MRRCalculatorClient() {
   const [plans, setPlans] = useState<Plan[]>([
-    { id: '1', name: 'Starter', price: '29', customers: '10', interval: 'monthly' },
+    { id: '1', name: 'Founder', price: '29', customers: '10', interval: 'monthly' },
     { id: '2', name: 'Growth', price: '79', customers: '5', interval: 'monthly' },
   ])
 

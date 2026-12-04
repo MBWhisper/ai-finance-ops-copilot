@@ -3,53 +3,7 @@
 import { useState } from 'react'
 import { Check } from 'lucide-react'
 import Link from 'next/link'
-
-const FREE_PLAN = {
-  name: "Free",
-  price: 0,
-  desc: "For founders exploring their numbers",
-  features: [
-    "Up to 2 connected accounts",
-    "MRR tracking only",
-    "30-day history",
-    "Community support",
-  ],
-  highlighted: false,
-}
-
-const PAID_PLANS = [
-  {
-    name: "Founder",
-    price: 29,
-    desc: "For solo founders getting started",
-    features: [
-      "1 workspace",
-      "KPI dashboard (MRR, ARR, Churn)",
-      "30-day cash flow forecast",
-      "Single billing integration",
-      "Email support",
-    ],
-    checkoutUrl: "https://ai-finance-ops.lemonsqueezy.com/checkout/buy/8d014d41-35a8-4d91-87a8-fbd63080e700",
-    annualCheckoutUrl: "https://ai-finance-ops.lemonsqueezy.com/checkout/buy/8d014d41-35a8-4d91-87a8-fbd63080e700",
-    highlighted: true,
-  },
-  {
-    name: "Growth",
-    price: 79,
-    desc: "For growing SaaS teams",
-    features: [
-      "3 workspaces",
-      "Everything in Founder",
-      "90-day P50/P80/P95 forecast",
-      "Multiple billing integrations",
-      "Smart AR reminders",
-      "Priority support",
-    ],
-    checkoutUrl: "https://ai-finance-ops.lemonsqueezy.com/checkout/buy/4aa74f04-b732-410d-a862-d96573728dd4",
-    annualCheckoutUrl: "https://ai-finance-ops.lemonsqueezy.com/checkout/buy/4aa74f04-b732-410d-a862-d96573728dd4",
-    highlighted: false,
-  },
-]
+import { PLANS, PAID_PLANS, ANNUAL_SAVINGS_PERCENT } from '@/lib/plan-config'
 
 function PriceDisplay({ monthly }: { monthly: number }) {
   return <span className="text-5xl font-bold text-white">${monthly}</span>
@@ -57,6 +11,7 @@ function PriceDisplay({ monthly }: { monthly: number }) {
 
 export default function PricingCards() {
   const [annual, setAnnual] = useState(false)
+  const free = PLANS.free
 
   return (
     <>
@@ -76,7 +31,7 @@ export default function PricingCards() {
           <span className={`text-sm font-medium ${annual ? 'text-white' : 'text-gray-400'}`}>Annual</span>
           {annual && (
             <span className="rounded-full bg-emerald-500/10 px-2 py-0.5 text-xs font-semibold text-emerald-400">
-              Save 20%
+              Save {ANNUAL_SAVINGS_PERCENT}%
             </span>
           )}
         </div>
@@ -85,21 +40,21 @@ export default function PricingCards() {
       <div className="grid gap-8 lg:grid-cols-3">
         {/* Free Plan */}
         <div className="relative flex flex-col rounded-2xl border border-gray-800 bg-gray-900/50 p-8 hover:border-emerald-500/50 transition-colors">
-          <h3 className="text-xl font-bold text-white">{FREE_PLAN.name}</h3>
-          <p className="mt-2 text-sm text-gray-400">{FREE_PLAN.desc}</p>
+          <h3 className="text-xl font-bold text-white">{free.name}</h3>
+          <p className="mt-2 text-sm text-gray-400">{free.description}</p>
           <div className="mt-6">
-            <span className="text-5xl font-bold text-white">$0</span>
+            <span className="text-5xl font-bold text-white">${free.price}</span>
             <span className="text-gray-400">/mo</span>
           </div>
           <ul className="mt-8 flex-1 space-y-4">
-            {FREE_PLAN.features.map((f) => (
+            {free.features.map((f) => (
               <li key={f} className="flex items-start gap-3">
                 <Check className="mt-0.5 h-5 w-5 flex-shrink-0 text-emerald-500" />
                 <span className="text-sm text-gray-300">{f}</span>
               </li>
             ))}
           </ul>
-          <Link href="/register" className="mt-8 block">
+          <Link href={free.checkoutUrl} className="mt-8 block">
             <span className="flex w-full items-center justify-center rounded-lg border border-gray-700 px-6 py-3 text-sm font-semibold text-gray-300 hover:border-gray-500 hover:text-white transition-all">
               Get Started Free
             </span>
@@ -108,9 +63,8 @@ export default function PricingCards() {
 
         {/* Paid Plans */}
         {PAID_PLANS.map((plan) => {
-          const displayPrice = annual ? Math.round(plan.price * 12 * 0.8 / 12) : plan.price
-          const annualTotal = plan.price * 12 * 0.8
-          const checkoutUrl = annual ? plan.annualCheckoutUrl : plan.checkoutUrl
+          const displayPrice = annual ? plan.annualMonthlyPrice : plan.price
+          const checkoutUrl = plan.checkoutUrl
 
           return (
             <div
@@ -127,12 +81,12 @@ export default function PricingCards() {
                 </div>
               )}
               <h3 className="text-xl font-bold text-white">{plan.name}</h3>
-              <p className="mt-2 text-sm text-gray-400">{plan.desc}</p>
+              <p className="mt-2 text-sm text-gray-400">{plan.description}</p>
               <div className="mt-6">
                 <PriceDisplay monthly={displayPrice} />
                 <span className="text-gray-400">/mo</span>
                 {annual && (
-                  <p className="mt-1 text-xs text-gray-400">${Math.round(annualTotal)}/year</p>
+                  <p className="mt-1 text-xs text-gray-400">${plan.annualTotalPrice}/year</p>
                 )}
               </div>
               <ul className="mt-8 flex-1 space-y-4">

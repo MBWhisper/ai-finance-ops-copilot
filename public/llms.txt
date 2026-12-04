@@ -6,7 +6,7 @@
 
 - [Home](https://aifinanceops.app): Product overview, features, and onboarding CTA.
 - [Features](https://aifinanceops.app/features): Full breakdown of automation features — Stripe sync, AI forecasting, KPI tracking, alerts.
-- [Pricing](https://aifinanceops.app/pricing): Subscription plans for bootstrapped founders, growth-stage teams, and agencies.
+- [Pricing](https://aifinanceops.app/pricing): Free ($0/mo), Founder ($29/mo) and Growth ($79/mo) plans. Annual billing saves 20%.
 - [Register](https://aifinanceops.app/register): Create a free account and connect Stripe.
 - [Login](https://aifinanceops.app/login): Sign in to your AI Finance Ops dashboard.
 - [About](https://aifinanceops.app/about): Company background, mission, and founding story.

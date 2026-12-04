@@ -1,9 +1,13 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { PLANS } from '@/lib/plan-config'
 
+// Keys map to the canonical plan config. Legacy keys are accepted so old
+// links/bookmarks keep working, but their display names come from one source.
 const CHECKOUT_URLS: Record<string, string> = {
-  starter:    'https://ai-finance-ops.lemonsqueezy.com/checkout/buy/8d014d41-35a8-4d91-87a8-fbd63080e700',
-  pro:        'https://ai-finance-ops.lemonsqueezy.com/checkout/buy/4aa74f04-b732-410d-a862-d96573728dd4',
-  enterprise: 'https://ai-finance-ops.lemonsqueezy.com/checkout/buy/6944b5a1-7fc9-4439-987c-d1e8d214877f',
+  founder: PLANS.founder.checkoutUrl,
+  growth: PLANS.growth.checkoutUrl,
+  starter: PLANS.founder.checkoutUrl,
+  pro: PLANS.growth.checkoutUrl,
 }
 
 export async function GET(req: NextRequest) {

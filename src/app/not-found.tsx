@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { ArrowRight, Sparkles } from "lucide-react"
 import { Navbar } from "@/components/layout/Navbar"
+import { Footer } from "@/components/layout/Footer"
 
 export default function NotFound() {
   return (
@@ -54,6 +55,7 @@ export default function NotFound() {
           </div>
         </div>
       </main>
+      <Footer />
     </>
   )
 }

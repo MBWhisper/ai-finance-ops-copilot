@@ -17,7 +17,7 @@ export function buildWelcomeEmail({ firstName }: WelcomeEmailProps = {}): string
         <div style="margin: 16px 0;">
           <p style="color: #4b5563; font-size: 16px; line-height: 1.6; margin: 4px 0;">• Connect your Stripe account</p>
           <p style="color: #4b5563; font-size: 16px; line-height: 1.6; margin: 4px 0;">• View your MRR &amp; ARR dashboard</p>
-          <p style="color: #4b5563; font-size: 16px; line-height: 1.6; margin: 4px 0;">• See your 30-day cash flow forecast</p>
+          <p style="color: #4b5563; font-size: 16px; line-height: 1.6; margin: 4px 0;">• Review 30 days of MRR &amp; ARR history</p>
         </div>
         <div style="margin: 28px 0; text-align: center;">
           <a href="https://aifinanceops.app/dashboard" style="background: #10b981; border-radius: 8px; color: #ffffff; font-size: 16px; font-weight: 600; padding: 12px 28px; text-decoration: none; display: inline-block;">

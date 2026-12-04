@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { PLAN_LIST } from '@/lib/plan-config'
 
 export const metadata: Metadata = {
   title: { absolute: 'AI Finance Tool for Bootstrapped Startups | AI Finance Ops' },
@@ -37,16 +38,21 @@ const softwareSchema = {
 
 const PAIN_POINTS = [
   { problem: 'You check Stripe manually every morning', solution: 'AI Finance Ops sends you a daily MRR digest automatically — with highlights and anomaly alerts.', metric: 'Daily digest' },
-  { problem: "You don't know your real burn rate", solution: 'Connect Stripe and your bank. Get a live burn dashboard that updates every 24 hours.', metric: 'Live burn tracking' },
-  { problem: 'Cash flow planning happens in a spreadsheet', solution: 'Get a 12-month AI forecast that recalculates automatically as your data changes.', metric: '12-month forecast' },
+  { problem: "You don't know your real burn rate", solution: 'Connect Stripe. Get a live burn dashboard that updates every 24 hours.', metric: 'Live burn tracking' },
+  { problem: 'Cash flow planning happens in a spreadsheet', solution: 'Get a 90-day P50/P80/P95 forecast that recalculates automatically as your data changes.', metric: '90-day forecast' },
   { problem: 'You find out about churn after it happens', solution: 'Churn prediction alerts you 7–14 days before a customer cancels, so you can intervene.', metric: '7–14 days early' },
 ]
 
-const PLANS = [
-  { name: 'Free', price: '$0', period: 'forever', highlight: false, features: ['MRR + ARR tracking', 'Up to 100 customers', 'Stripe integration', '7-day history'], cta: 'Start Free', href: '/register' },
-  { name: 'Starter', price: '$29', period: 'per month', highlight: false, features: ['Everything in Free', 'Cash flow overview', 'Churn alerts', 'AI insights', 'Priority support'], cta: 'Start Starter', href: '/register?plan=starter' },
-  { name: 'Growth', price: '$79', period: 'per month', highlight: true, features: ['Everything in Starter', '90-day AI forecast', 'Scenario planning', 'AI Copilot chat', 'Custom exports'], cta: 'Start Growth — Most Popular', href: '/register?plan=growth' },
-]
+// Names, prices and features come from the single canonical plan config.
+const PLANS = PLAN_LIST.map((plan) => ({
+  name: plan.name,
+  price: `$${plan.price}`,
+  period: plan.price === 0 ? 'forever' : 'per month',
+  highlight: plan.slug === 'growth',
+  features: plan.features,
+  cta: plan.price === 0 ? 'Start Free' : plan.slug === 'growth' ? `Start ${plan.name} — Most Popular` : `Start ${plan.name}`,
+  href: plan.price === 0 ? '/register' : `/register?plan=${plan.slug}`,
+}))
 
 const COPILOT_EXAMPLES = [
   '"What is my real burn rate this month?"',

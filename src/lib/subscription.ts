@@ -1,14 +1,14 @@
 import { createClient } from '@/lib/supabase/server'
+import { toPlanSlug, type PlanSlug } from '@/lib/plan-config'
 
-export type PlanId = 'free' | 'starter' | 'pro' | 'growth' | 'admin'
+export type PlanId = PlanSlug | 'admin'
 
 export interface SubscriptionInfo {
   plan: PlanId
   status: string | null
   isActive: boolean
   isFree: boolean
-  isStarter: boolean
-  isPro: boolean
+  isFounder: boolean
   isGrowth: boolean
   isAdmin: boolean
 }
@@ -26,8 +26,7 @@ export async function getUserSubscription(userId: string): Promise<SubscriptionI
       status: 'active',
       isActive: true,
       isFree: false,
-      isStarter: false,
-      isPro: false,
+      isFounder: false,
       isGrowth: false,
       isAdmin: true,
     }
@@ -42,7 +41,8 @@ export async function getUserSubscription(userId: string): Promise<SubscriptionI
     .limit(1)
     .single()
 
-  const plan = (subscription?.plan as PlanId) ?? 'free'
+  // Legacy database values are translated once, here, to canonical slugs.
+  const plan: PlanId = subscription?.plan === 'admin' ? 'admin' : toPlanSlug(subscription?.plan)
   const status = subscription?.status ?? null
   const isActive = ACTIVE_STATUSES.includes(status ?? '')
 
@@ -51,17 +51,18 @@ export async function getUserSubscription(userId: string): Promise<SubscriptionI
     status,
     isActive,
     isFree: plan === 'free' || !isActive,
-    isStarter: isActive && plan === 'starter',
-    isPro: isActive && plan === 'pro',
+    isFounder: isActive && plan === 'founder',
     isGrowth: isActive && plan === 'growth',
     isAdmin: false,
   }
 }
 
+// Derived from the canonical plan config — no team-member tier, workspaces
+// are the main unit.
 export const PLAN_FEATURES = {
-  stripeConnections: { free: 1, starter: 1, pro: 3, growth: 10, admin: 999 },
-  forecastDays:      { free: 30, starter: 30, pro: 90, growth: 90, admin: 365 },
-  aiCopilot:         { free: false, starter: false, pro: true, growth: true, admin: true },
-  csvExport:         { free: false, starter: true, pro: true, growth: true, admin: true },
-  teamMembers:       { free: 1, starter: 1, pro: 3, growth: 10, admin: 999 },
+  stripeConnections: { free: 2, founder: 1, growth: 3 },
+  forecastDays:      { free: 0, founder: 30, growth: 90 },
+  workspaces:        { free: 1, founder: 1, growth: 3 },
+  aiCopilot:         { free: false, founder: true, growth: true },
+  csvExport:         { free: false, founder: true, growth: true },
 } as const

@@ -23,9 +23,8 @@ cp .env.example .env.local
 | `LEMONSQUEEZY_API_KEY` | Lemon Squeezy API key | Lemon Squeezy Dashboard > Settings > API |
 | `LEMONSQUEEZY_STORE_ID` | Lemon Squeezy store ID | Lemon Squeezy Dashboard > Your Store > Settings |
 | `LEMONSQUEEZY_WEBHOOK_SECRET` | Secret for verifying LS webhooks | Lemon Squeezy Dashboard > Webhooks (set when creating the webhook) |
-| `LEMONSQUEEZY_STARTER_VARIANT_ID` | Variant ID for Starter plan | Lemon Squeezy Dashboard > Products > Starter > Variants |
+| `LEMONSQUEEZY_FOUNDER_VARIANT_ID` | Variant ID for Founder plan | Lemon Squeezy Dashboard > Products > Founder > Variants |
 | `LEMONSQUEEZY_GROWTH_VARIANT_ID` | Variant ID for Growth plan | Lemon Squeezy Dashboard > Products > Growth > Variants |
-| `LEMONSQUEEZY_SCALE_VARIANT_ID` | Variant ID for Scale plan | Lemon Squeezy Dashboard > Products > Scale > Variants |
 | `STRIPE_SECRET_KEY` | Stripe secret key (legacy, optional) | Stripe Dashboard > API Keys |
 | `STRIPE_WEBHOOK_SECRET` | Stripe webhook secret (legacy, optional) | Stripe Dashboard > Webhooks |
 | `STRIPE_PUBLISHABLE_KEY` | Stripe publishable key (legacy, optional) | Stripe Dashboard > API Keys |

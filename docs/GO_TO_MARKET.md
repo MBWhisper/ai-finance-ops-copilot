@@ -2,24 +2,25 @@
 
 ## Pricing Model
 
-Three B2B SaaS pricing tiers:
+Three plans: Free, Founder and Growth. Workspaces are the main unit.
 
-| Plan | Price | Users | Workspaces | Integrations | Key Feature |
-|---|---|---|---|---|---|
-| **Starter** | $29/mo | Up to 2 | 1 | 1 | Basic dashboard + 30d forecast |
-| **Growth** | $79/mo | Up to 5 | 3 | 3 | AI insights + 90d forecast |
-| **Scale** | $199/mo | Unlimited | Unlimited | Unlimited | AI copilot + SLA + dedicated manager |
+| Plan | Price | Workspaces | Integrations | Included |
+|---|---|---|---|---|
+| **Free** | $0/mo | 1 | Up to 2 connected accounts | MRR/ARR tracking, 30-day history, community support |
+| **Founder** | $29/mo (annual $23/mo, $278/year) | 1 | 1 | KPI dashboard (MRR, ARR, churn), 30-day cash-flow forecast, email support |
+| **Growth** | $79/mo (annual $63/mo, $758/year) | 3 | Multiple | Everything in Founder, 90-day P50/P80/P95 forecast, smart AR reminders, priority support |
 
-All plans include a **14-day free trial**. No credit card required.
+Annual billing saves 20%. Free does not include churn analytics, LTV, runway or cash-flow forecasting.
+A **14-day free trial** is available for paid plans. No credit card required.
 
-Plans are defined in `src/lib/plans.ts` — the single source of truth for pricing, features, and limits.
+Plans are defined in `src/lib/plan-config.ts` — the single source of truth for pricing, features, and limits.
 
 ## Onboarding Flow
 
 1. **Sign up** — User creates account via `/register`
 2. **Setup wizard** (`/setup`) — Multi-step wizard:
    - Step 1: Welcome screen with trial info
-   - Step 2: Plan selection (Starter/Growth/Scale)
+   - Step 2: Plan selection (Free/Founder/Growth)
    - Step 3: Redirect to Lemon Squeezy checkout OR skip to dashboard
 3. **Dashboard** — Redirects to `/dashboard/overview?welcome=true` with trial banner
 4. **Settings** — User can connect Stripe in Settings page
@@ -34,7 +35,7 @@ The webhook endpoint at `POST /api/webhooks/lemonsqueezy` handles:
 |---|---|
 | `subscription_created` | Creates/replaces subscription record in `subscriptions` table, updates `users.plan` |
 | `subscription_updated` | Updates subscription record (plan change, renewal, etc.) |
-| `subscription_cancelled` | Sets subscription status to `canceled`, reverts user plan to `starter` |
+| `subscription_cancelled` | Sets subscription status to `canceled`, reverts user plan to `free` |
 | `subscription_resumed` | Reactivates subscription |
 | `subscription_expired` | Sets status to `expired` |
 | `subscription_paused` | Sets status to `paused` |
@@ -50,11 +51,10 @@ The webhook endpoint at `POST /api/webhooks/lemonsqueezy` handles:
 
 ### Required Setup in Lemon Squeezy
 
-1. Create 3 products with monthly variants in Lemon Squeezy:
-   - Starter ($29/mo)
+1. Create 2 paid products with monthly variants in Lemon Squeezy:
+   - Founder ($29/mo)
    - Growth ($79/mo)
-   - Scale ($199/mo)
-2. Check the variant IDs (they are hardcoded in `src/lib/plans.ts` and `src/lib/lemonsqueezy.ts`)
+2. Check the variant IDs (they are defined in `src/lib/plan-config.ts` and `src/lib/lemonsqueezy.ts`)
 3. Create a webhook in Lemon Squeezy pointing to `https://your-domain.com/api/webhooks/lemonsqueezy`
 4. Set the webhook secret as `LEMONSQUEEZY_WEBHOOK_SECRET` env var
 5. Subscribe to all subscription events

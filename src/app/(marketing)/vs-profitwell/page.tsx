@@ -6,11 +6,11 @@ import { InternalLinks } from "@/components/InternalLinks"
 
 export const metadata: Metadata = {
   title: "AI Finance Ops vs ProfitWell | Free SaaS Alternative (2026)",
-  description: "Compare AI Finance Ops vs ProfitWell. See why SaaS founders choose AI Finance Ops — free plan, AI forecasting, and full MRR tracking without ProfitWell's limitations.",
+  description: "Compare AI Finance Ops vs ProfitWell. Free MRR/ARR tracking, with churn and cash-flow forecasting on paid plans — without ProfitWell's add-on pricing.",
   alternates: { canonical: "https://aifinanceops.app/vs-profitwell" },
   openGraph: {
     title: "AI Finance Ops vs ProfitWell | Free Alternative for SaaS Founders",
-    description: "Compare AI Finance Ops vs ProfitWell. Free plan, AI forecasting, real-time churn alerts — built for solo founders.",
+    description: "Compare AI Finance Ops vs ProfitWell. Free MRR/ARR tracking; churn alerts and forecasting on paid plans — built for solo founders.",
     url: "https://aifinanceops.app/vs-profitwell",
     siteName: "AI Finance Ops",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "AI Finance Ops vs ProfitWell" }],
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Finance Ops vs ProfitWell (2026)",
-    description: "Free ProfitWell alternative with AI forecasting. Connect Stripe in 2 minutes.",
+    description: "Free ProfitWell alternative for MRR/ARR tracking. Paid plans add AI forecasting. Connect Stripe in 2 minutes.",
     images: ["/og-image.png"],
   },
 }
@@ -40,7 +40,7 @@ const REASONS = [
   {
     number: "1",
     title: "ProfitWell's churn tools cost $200+/mo extra",
-    desc: "ProfitWell's 'Retain' product — which actually fights churn — is a separate paid add-on starting at $200/mo. AI Finance Ops includes churn alerts and at-risk customer identification in the base plan.",
+    desc: "ProfitWell's 'Retain' product — which actually fights churn — is a separate paid add-on starting at $200/mo. AI Finance Ops includes churn alerts and at-risk customer identification on paid plans.",
   },
   {
     number: "2",
@@ -64,7 +64,7 @@ export default function VsProfitWellPage() {
         name: "Is AI Finance Ops a free alternative to ProfitWell?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. AI Finance Ops offers a forever free tier with MRR tracking, churn analysis, and 90-day cash flow forecasting. ProfitWell's core metrics are free, but their churn-fighting tool Retain costs $200+/mo as a separate add-on.",
+          text: "Yes. AI Finance Ops offers a forever free tier with MRR/ARR tracking, 30-day history and community support. Churn analysis and cash-flow forecasting are paid features. ProfitWell's core metrics are free, but their churn-fighting tool Retain costs $200+/mo as a separate add-on.",
         },
       },
       {
@@ -72,7 +72,7 @@ export default function VsProfitWellPage() {
         name: "What does ProfitWell charge for churn reduction?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "ProfitWell's Retain product — which handles dunning and churn reduction — starts at $200/month as a separate paid add-on. AI Finance Ops includes churn alerts and at-risk customer identification in the base plan at no extra cost.",
+          text: "ProfitWell's Retain product — which handles dunning and churn reduction — starts at $200/month as a separate paid add-on. AI Finance Ops includes churn alerts and at-risk customer identification on paid plans.",
         },
       },
       {
@@ -109,7 +109,7 @@ export default function VsProfitWellPage() {
             </h1>
             <p className="mt-6 text-xl leading-8 text-gray-400 max-w-2xl mx-auto">
               ProfitWell is free for metrics — but the tools you actually need to reduce churn cost $200+/mo extra.
-              AI Finance Ops gives you everything in one free plan.
+              AI Finance Ops gives you MRR/ARR tracking free, with churn and forecasting on paid plans.
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-4">
               <Link
@@ -226,7 +226,7 @@ export default function VsProfitWellPage() {
             </div>
             <p className="text-center text-sm text-gray-500 mt-4">
               <AlertTriangle className="h-4 w-4 inline mr-1" />
-              ProfitWell's churn tools (Retain) cost $200+/mo extra. AI Finance Ops includes everything in the free plan.
+              ProfitWell's churn tools (Retain) cost $200+/mo extra. AI Finance Ops includes churn alerts and forecasting on paid plans.
             </p>
           </div>
         </section>
@@ -237,8 +237,8 @@ export default function VsProfitWellPage() {
             <h2 className="text-3xl font-bold text-white mb-12 text-center">Frequently Asked Questions</h2>
             <div className="space-y-6">
               {[
-                { q: "Is AI Finance Ops a free alternative to ProfitWell?", a: "Yes. AI Finance Ops offers a forever free tier with MRR tracking, churn analysis, and 90-day cash flow forecasting. ProfitWell's core metrics are free, but their churn-fighting tool Retain costs $200+/mo as a separate add-on." },
-                { q: "What does ProfitWell charge for churn reduction?", a: "ProfitWell's Retain product — which handles dunning and churn reduction — starts at $200/month as a separate paid add-on. AI Finance Ops includes churn alerts and at-risk customer identification in the base plan at no extra cost." },
+                { q: "Is AI Finance Ops a free alternative to ProfitWell?", a: "Yes. AI Finance Ops offers a forever free tier with MRR/ARR tracking, 30-day history and community support. Churn analysis and cash-flow forecasting are paid features. ProfitWell's core metrics are free, but their churn-fighting tool Retain costs $200+/mo as a separate add-on." },
+                { q: "What does ProfitWell charge for churn reduction?", a: "ProfitWell's Retain product — which handles dunning and churn reduction — starts at $200/month as a separate paid add-on. AI Finance Ops includes churn alerts and at-risk customer identification on paid plans." },
                 { q: "Can I migrate from ProfitWell to AI Finance Ops?", a: "Yes. Connect your Stripe account and AI Finance Ops automatically syncs your historical subscription data. No manual export or import is required. Setup takes about 2 minutes." },
                 { q: "Why did ProfitWell get acquired by Paddle?", a: "Paddle acquired ProfitWell in 2022 to add subscription analytics to their payment infrastructure. The free metrics dashboard still exists, but the focus has shifted to Paddle's enterprise billing platform." },
               ].map((item) => (
@@ -260,7 +260,7 @@ export default function VsProfitWellPage() {
         <section className="border-t border-gray-800 px-6 py-24">
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="text-4xl font-bold text-white">Try the free ProfitWell alternative</h2>
-            <p className="mt-4 text-lg text-gray-400">No add-ons. No hidden costs. Everything you need in one free plan.</p>
+            <p className="mt-4 text-lg text-gray-400">No add-ons. No hidden costs. Start free, upgrade when you need churn analytics and forecasts.</p>
             <Link href="/register" className="mt-10 inline-flex">
               <span className="group inline-flex items-center gap-2 rounded-lg bg-emerald-500 px-10 py-4 text-lg font-semibold text-white hover:bg-emerald-400 transition-all shadow-xl shadow-emerald-500/25">
                 Start Free Today <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
@@ -271,8 +271,8 @@ export default function VsProfitWellPage() {
       </main>
     </div>
     <FaqSchema items={[
-      { question: "Is AI Finance Ops a free alternative to ProfitWell?", answer: "Yes. AI Finance Ops offers a forever free tier with MRR tracking, churn analysis, and 90-day cash flow forecasting. ProfitWell's core metrics are free, but their churn-fighting tool Retain costs $200+/mo as a separate add-on." },
-      { question: "What does ProfitWell charge for churn reduction?", answer: "ProfitWell's Retain product — which handles dunning and churn reduction — starts at $200/month as a separate paid add-on. AI Finance Ops includes churn alerts and at-risk customer identification in the base plan at no extra cost." },
+      { question: "Is AI Finance Ops a free alternative to ProfitWell?", answer: "Yes. AI Finance Ops offers a forever free tier with MRR/ARR tracking, 30-day history and community support. Churn analysis and cash-flow forecasting are paid features. ProfitWell's core metrics are free, but their churn-fighting tool Retain costs $200+/mo as a separate add-on." },
+      { question: "What does ProfitWell charge for churn reduction?", answer: "ProfitWell's Retain product — which handles dunning and churn reduction — starts at $200/month as a separate paid add-on. AI Finance Ops includes churn alerts and at-risk customer identification on paid plans." },
       { question: "Can I migrate from ProfitWell to AI Finance Ops?", answer: "Yes. Connect your Stripe account and AI Finance Ops automatically syncs your historical subscription data. No manual export or import is required. Setup takes about 2 minutes." },
       { question: "Why did ProfitWell get acquired by Paddle?", answer: "Paddle acquired ProfitWell in 2022 to add subscription analytics to their payment infrastructure. The free metrics dashboard still exists, but the focus has shifted to Paddle's enterprise billing platform." },
     ]} />

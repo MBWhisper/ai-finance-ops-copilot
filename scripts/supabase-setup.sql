@@ -15,7 +15,7 @@ EXCEPTION WHEN duplicate_object THEN NULL;
 END $$;
 
 DO $$ BEGIN
-  CREATE TYPE "public"."plan" AS ENUM('starter', 'pro', 'scale');
+  CREATE TYPE "public"."plan" AS ENUM('free', 'founder', 'growth');
 EXCEPTION WHEN duplicate_object THEN NULL;
 END $$;
 
@@ -31,7 +31,7 @@ CREATE TABLE IF NOT EXISTS "users" (
   "name" text,
   "avatar_url" text,
   "trial_ends_at" date,
-  "plan" text DEFAULT 'starter',
+  "plan" text DEFAULT 'free',
   "created_at" timestamp DEFAULT now() NOT NULL,
   "updated_at" timestamp DEFAULT now() NOT NULL,
   CONSTRAINT "users_email_unique" UNIQUE("email")
@@ -50,7 +50,7 @@ CREATE TABLE IF NOT EXISTS "stripe_accounts" (
 CREATE TABLE IF NOT EXISTS "subscriptions" (
   "id" uuid PRIMARY KEY DEFAULT gen_random_uuid() NOT NULL,
   "user_id" uuid NOT NULL REFERENCES "users"("id") ON DELETE CASCADE,
-  "plan" text DEFAULT 'starter' NOT NULL,
+  "plan" text DEFAULT 'free' NOT NULL,
   "stripe_sub_id" text,
   "status" text NOT NULL,
   "mrr_cents" integer DEFAULT 0 NOT NULL,

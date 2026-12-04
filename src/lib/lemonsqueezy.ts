@@ -1,4 +1,5 @@
 import { lemonSqueezySetup, listProducts, listVariants } from '@lemonsqueezy/lemonsqueezy.js';
+import { PAID_PLANS } from './plan-config';
 
 export function configureLemonSqueezy() {
   const apiKey = process.env.LEMONSQUEEZY_API_KEY;
@@ -6,57 +7,17 @@ export function configureLemonSqueezy() {
   lemonSqueezySetup({ apiKey });
 }
 
-export const PLANS = [
-  {
-    name: 'Starter',
-    description: 'For solo founders getting started',
-    price: '$29',
-    period: '/month',
-    variantId: '1046512',
-    checkoutUrl: 'https://ai-finance-ops.lemonsqueezy.com/checkout/buy/8d014d41-35a8-4d91-87a8-fbd63080e700',
-    features: [
-      '1 workspace',
-      'KPI dashboard (MRR, ARR, Churn)',
-      '30-day cash flow forecast',
-      'Single billing integration',
-      'Email support',
-    ],
-    highlighted: false,
-  },
-  {
-    name: 'Growth',
-    description: 'For growing SaaS teams',
-    price: '$79',
-    period: '/month',
-    variantId: '1046520',
-    checkoutUrl: 'https://ai-finance-ops.lemonsqueezy.com/checkout/buy/4aa74f04-b732-410d-a862-d96573728dd4',
-    features: [
-      '3 workspaces',
-      'Everything in Starter',
-      '90-day P50/P80/P95 forecast',
-      'Multiple billing integrations',
-      'Smart AR reminders',
-      'Priority support',
-    ],
-    highlighted: true,
-  },
-  {
-    name: 'Scale',
-    description: 'For established businesses',
-    price: '$199',
-    period: '/month',
-    variantId: '1046525',
-    checkoutUrl: 'https://ai-finance-ops.lemonsqueezy.com/checkout/buy/6944b5a1-7fc9-4439-987c-d1e8d214877f',
-    features: [
-      'Unlimited workspaces',
-      'Everything in Growth',
-      'API access & webhooks',
-      'AI-powered insights',
-      'Custom integrations',
-      'Dedicated account manager',
-    ],
-    highlighted: false,
-  },
-];
+// Paid plan data comes from the single canonical config in @/lib/plan-config.
+// Legacy variant IDs are kept so existing checkouts keep working.
+export const PLANS = PAID_PLANS.map((plan) => ({
+  name: plan.name,
+  description: plan.description,
+  price: `$${plan.price}`,
+  period: '/month',
+  variantId: plan.variantId ?? '',
+  checkoutUrl: plan.checkoutUrl,
+  features: plan.features,
+  highlighted: plan.highlighted,
+}));
 
 export type Plan = typeof PLANS[0];

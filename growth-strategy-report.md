@@ -63,7 +63,7 @@ AI Finance Ops is a promising early-stage SaaS financial analytics platform with
 6. **No payment processing in-app** — External LemonSqueezy checkout (churn risk + UX friction)
 7. **Stripe Customer Portal is a placeholder** — links to `test_placeholder`
 8. **No email delivery engine** — "Send Email" is a `mailto:` link
-9. **Plan naming inconsistency** — Starter/Growth/Scale (pricing) vs Starter/Pro/Enterprise (billing)
+9. **Plan naming inconsistency** — canonical plans are now Free/Founder/Growth everywhere
 10. **Rate limiting is in-memory** — resets on server restart
 11. **No social login** — email/password and magic link only
 12. **Risk scoring is binary** — active = safe, canceled = critical
@@ -79,7 +79,7 @@ AI Finance Ops is a promising early-stage SaaS financial analytics platform with
 7. **No community** — No Discord, Slack, or forum
 8. **No email nurture sequences** — Onboarding, feature adoption, re-engagement all manual
 9. **No usage-based pricing tier** — Limits revenue from high-volume users
-10. **No API documentation** — API access is a Scale feature but has no docs
+10. **No API documentation** — API access is not part of any current plan
 
 ### Conversion Bottlenecks
 
@@ -116,7 +116,7 @@ AI Finance Ops is a promising early-stage SaaS financial analytics platform with
 | **AI Insights** | ✅ (Chat copilot) | ❌ | ❌ | ❌ | ❌ | ❌ |
 | **AR Management** | ✅ (Full invoicing) | ✅ (Dunning) | ❌ | ❌ | ❌ | ❌ |
 | **Early Warnings** | ✅ (Risk scoring) | ❌ | ❌ | ❌ | ❌ | ❌ |
-| **API Access** | Scale plan | ✅ | ✅ | Limited | ✅ | ❌ |
+| **API Access** | Not offered | ✅ | ✅ | Limited | ✅ | ❌ |
 | **Expense Tracking** | Estimated only | ❌ | ❌ | ❌ | ❌ | ✅ |
 | **Board Reports** | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ |
 | **Investor Updates** | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ |
@@ -192,17 +192,15 @@ AI Finance Ops is a promising early-stage SaaS financial analytics platform with
 
 ### New Pricing Copy
 
-**Starter — $29/mo (was: Basic metrics)**
+**Founder — $29/mo (annual $23/mo, $278/year)**
 > For solo founders who need the truth about their numbers.
-> MRR, ARR, churn, 30-day forecast, AR management. Everything you need to know if your business is healthy.
+> 1 workspace, KPI dashboard (MRR, ARR, churn), 30-day cash-flow forecast, single billing integration, email support.
 
-**Growth — $79/mo (was: Advanced)**
+**Growth — $79/mo (annual $63/mo, $758/year)**
 > For teams scaling with confidence.
-> Everything in Starter, plus 90-day P50/P80/P95 forecasts, multi-workspace, smart AR reminders, priority support.
+> 3 workspaces, everything in Founder, 90-day P50/P80/P95 forecast, multiple billing integrations, smart AR reminders, priority support.
 
-**Scale — $199/mo (was: Enterprise)**
-> For growing businesses that need total financial control.
-> Everything in Growth, plus API access, AI-powered custom insights, dedicated account manager.
+Annual billing saves 20%. Free ($0/mo) includes only up to 2 connected accounts, MRR/ARR tracking, 30-day history and community support.
 
 ### Feature Descriptions (Updated)
 
@@ -468,10 +466,9 @@ Drop-off points:
 
 | Plan | Price Monthly | Price Annual | Key Differentiator |
 |------|-------------|-------------|-------------------|
-| **Free** | $0 | $0 | MRR, Churn, 30-day forecast, 1 workspace |
-| **Starter** | $29/mo | $290/yr (save $58) | + AR Management, 90-day forecast, multi-workspace |
-| **Growth** | $79/mo | $790/yr (save $158) | + AI insights, Slack alerts, unlimited forecasts |
-| **Scale** | $199/mo | $1,990/yr (save $398) | + API access, white-label, dedicated support |
+| **Free** | $0 | $0 | Up to 2 connected accounts, MRR/ARR tracking, 30-day history, community support |
+| **Founder** | $29/mo | $23/mo ($278/year) | 1 workspace, KPI dashboard (MRR, ARR, churn), 30-day cash-flow forecast, email support |
+| **Growth** | $79/mo | $63/mo ($758/year) | 3 workspaces, 90-day P50/P80/P95 forecast, smart AR reminders, priority support |
 
 ### Annual Discount Strategy
 - 20% discount for annual billing (2 months free)
@@ -480,21 +477,19 @@ Drop-off points:
 
 ### Feature Gating Recommendations
 
-| Feature | Free | Starter | Growth | Scale |
-|---------|------|---------|--------|-------|
-| MRR/ARR Tracking | ✅ | ✅ | ✅ | ✅ |
-| Churn Analysis | ✅ | ✅ | ✅ | ✅ |
-| 30-Day Forecast | ✅ | ✅ | ✅ | ✅ |
-| 90-Day P50/P80/P95 Forecast | ❌ | ✅ | ✅ | ✅ |
-| AR Management (Basic) | ❌ | ✅ | ✅ | ✅ |
-| AR Management (Smart Reminders) | ❌ | ❌ | ✅ | ✅ |
-| AI Chat Copilot | ❌ | ❌ | ✅ | ✅ |
-| AI Board Reports | ❌ | ❌ | ✅ | ✅ |
-| Slack Integration | ❌ | ❌ | ✅ | ✅ |
-| API Access | ❌ | ❌ | ❌ | ✅ |
-| White-label | ❌ | ❌ | ❌ | ✅ |
-| Workspaces | 1 | 3 | 10 | Unlimited |
-| Custom Integrations | ❌ | ❌ | ❌ | ✅ |
+| Feature | Free | Founder | Growth |
+|---------|------|---------|--------|
+| MRR/ARR Tracking | ✅ | ✅ | ✅ |
+| Churn Analysis | ❌ | ✅ | ✅ |
+| LTV | ❌ | ✅ | ✅ |
+| Runway | ❌ | ✅ | ✅ |
+| 30-Day Forecast | ❌ | ✅ | ✅ |
+| 90-Day P50/P80/P95 Forecast | ❌ | ❌ | ✅ |
+| AR Management (Smart Reminders) | ❌ | ❌ | ✅ |
+| AI Chat Copilot | ❌ | ✅ | ✅ |
+| Workspaces | 1 | 1 | 3 |
+| Connected accounts | Up to 2 | 1 | Multiple |
+| Support | Community | Email | Priority |
 
 ### Trial Strategy
 
@@ -507,9 +502,9 @@ Drop-off points:
 
 ### Upsell Opportunities
 
-1. **Free → Starter:** User hits workspace limit or wants AR management
-2. **Starter → Growth:** User wants AI insights or 90-day forecast
-3. **Growth → Scale:** User wants API access or white-label
+1. **Free → Founder:** User wants churn analytics, runway or a 30-day forecast
+2. **Founder → Growth:** User wants 3 workspaces, a 90-day forecast or smart AR reminders
+3. **Growth:** Top tier — no further upgrade path today
 4. **Add-on 1:** Extra workspace ($10/mo each)
 5. **Add-on 2:** Board reports ($20/mo)
 6. **Add-on 3:** API access as standalone ($50/mo)
