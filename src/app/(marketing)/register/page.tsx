@@ -45,6 +45,7 @@ export default function RegisterPage() {
   const [name, setName] = useState("")
   const [email, setEmail] = useState("")
   const [password, setPassword] = useState("")
+  const [agreed, setAgreed] = useState(false)
   const [showPassword, setShowPassword] = useState(false)
   const strength = getStrength(password)
 
@@ -57,6 +58,13 @@ export default function RegisterPage() {
     e.preventDefault()
     setLoading(true)
     setError("")
+
+    if (!agreed) {
+      setError("Please agree to the Terms of Service and Privacy Policy to create your account.")
+      setLoading(false)
+      triggerShake()
+      return
+    }
 
     const { data, error: signUpError } = await supabase.auth.signUp({
       email,
@@ -204,7 +212,6 @@ export default function RegisterPage() {
 
   return (
     <>
-    <Head><meta name="robots" content="noindex, nofollow" /></Head>
     <div className="min-h-screen bg-gray-950 flex flex-col lg:flex-row">
       <div className="hidden lg:flex lg:w-1/2 relative overflow-hidden bg-gradient-to-br from-gray-950 via-gray-900 to-emerald-950/40 items-center justify-center p-12 min-h-screen">
         <div className="absolute inset-0 overflow-hidden">
@@ -303,6 +310,28 @@ export default function RegisterPage() {
                   </motion.div>
                 )}
                 <motion.div variants={{ hidden: { opacity: 0, y: 12 }, visible: { opacity: 1, y: 0 } }}>
+                  <label htmlFor="reg-terms" className="flex cursor-pointer items-start gap-3 rounded-xl border border-gray-800 bg-gray-900/40 px-4 py-3 transition-colors hover:border-gray-700">
+                    <input
+                      id="reg-terms"
+                      type="checkbox"
+                      checked={agreed}
+                      onChange={(e) => setAgreed(e.target.checked)}
+                      required
+                      className="mt-0.5 h-4 w-4 shrink-0 cursor-pointer rounded border-gray-700 bg-gray-900 text-emerald-500 accent-emerald-500 focus:ring-2 focus:ring-emerald-500 focus:ring-offset-0 focus:outline-none"
+                    />
+                    <span className="text-xs leading-relaxed text-gray-400">
+                      I agree to the{" "}
+                      <Link href="/terms" target="_blank" className="text-emerald-400 underline underline-offset-2 hover:text-emerald-300">
+                        Terms of Service
+                      </Link>{" "}
+                      and{" "}
+                      <Link href="/privacy" target="_blank" className="text-emerald-400 underline underline-offset-2 hover:text-emerald-300">
+                        Privacy Policy
+                      </Link>
+                    </span>
+                  </label>
+                </motion.div>
+                <motion.div variants={{ hidden: { opacity: 0, y: 12 }, visible: { opacity: 1, y: 0 } }}>
                   <button type="submit" disabled={loading}
                     className="group relative w-full h-12 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 text-sm font-semibold text-white hover:from-emerald-400 hover:to-teal-500 transition-all disabled:opacity-60 shadow-lg shadow-emerald-500/20">
                     {loading ? <Loader2 className="h-5 w-5 animate-spin mx-auto" /> : (
@@ -357,6 +386,12 @@ export default function RegisterPage() {
           <p className="text-center text-sm text-gray-500 mt-8">
             Already have an account?{" "}
             <Link href="/login" className="text-emerald-400 hover:text-emerald-300 font-medium transition-colors">Sign in</Link>
+          </p>
+
+          <p className="text-center text-xs text-gray-600 mt-4">
+            <Link href="/terms" className="text-gray-500 hover:text-gray-300 transition-colors">Terms of Service</Link>
+            <span className="mx-1.5 text-gray-700">&middot;</span>
+            <Link href="/privacy" className="text-gray-500 hover:text-gray-300 transition-colors">Privacy Policy</Link>
           </p>
         </motion.div>
       </div>

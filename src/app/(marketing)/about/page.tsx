@@ -271,7 +271,7 @@ export default function AboutPage() {
 
       {/* ── FOOTER ── */}
       <footer className="text-center py-8 text-xs text-gray-600 border-t border-gray-800">
-        <p>&copy; 2026 AI Finance Ops &middot; <a href="https://www.aifinanceops.app" className="text-gray-500 hover:text-white transition-colors">aifinanceops.app</a> &middot; Built with ❤️ in Morocco</p>
+        <p>&copy; 2026 AI Finance Ops &middot; <a href="https://aifinanceops.app" className="text-gray-500 hover:text-white transition-colors">aifinanceops.app</a> &middot; <Link href="/privacy" className="text-gray-500 hover:text-white transition-colors">Privacy</Link> &middot; <Link href="/terms" className="text-gray-500 hover:text-white transition-colors">Terms</Link> &middot; Built with ❤️ in Morocco</p>
       </footer>
     </div>
   )

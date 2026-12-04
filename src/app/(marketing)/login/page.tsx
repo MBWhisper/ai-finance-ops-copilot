@@ -288,6 +288,12 @@ export default function LoginPage() {
             Don&apos;t have an account?{" "}
             <Link href="/register" className="text-emerald-400 hover:text-emerald-300 font-medium transition-colors">Create one</Link>
           </p>
+
+          <p className="text-center text-xs text-gray-600 mt-4">
+            <Link href="/terms" className="text-gray-500 hover:text-gray-300 transition-colors">Terms of Service</Link>
+            <span className="mx-1.5 text-gray-700">&middot;</span>
+            <Link href="/privacy" className="text-gray-500 hover:text-gray-300 transition-colors">Privacy Policy</Link>
+          </p>
         </motion.div>
       </div>
     </div>
