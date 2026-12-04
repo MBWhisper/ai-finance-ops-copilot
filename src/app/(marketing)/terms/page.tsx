@@ -189,9 +189,6 @@ export default function TermsPage() {
             rules. Any dispute will be handled in the courts of that jurisdiction, subject to any mandatory
             consumer protections that apply where you live.
           </p>
-          <p className="mt-2 text-sm text-muted-foreground">
-            <em>Governing-law jurisdiction is a placeholder pending final confirmation.</em>
-          </p>
         </div>
 
         <div>

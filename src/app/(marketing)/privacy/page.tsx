@@ -40,11 +40,13 @@ export default function PrivacyPage() {
           <h2 className="text-xl font-semibold mb-2">2. Information We Collect</h2>
           <ul className="list-disc pl-5 space-y-1">
             <li><strong>Account info:</strong> Name, email, password (hashed — never stored in plaintext)</li>
-            <li><strong>Bank data via Plaid:</strong> Account balances, transaction history, institution name</li>
-            <li><strong>PayPal data:</strong> Revenue, payouts, transaction summaries</li>
+            <li><strong>Stripe billing data:</strong> Revenue, subscriptions, invoices and transaction summaries (read-only access)</li>
             <li><strong>Usage data:</strong> Pages visited, features used, session duration</li>
             <li><strong>Error logs:</strong> Anonymized crash reports via Sentry</li>
           </ul>
+          <p className="mt-2">
+            <strong>Coming soon / not yet available:</strong> bank account data via Plaid, PayPal data and LemonSqueezy data. We do not collect these today.
+          </p>
         </div>
 
         <div>
@@ -63,13 +65,14 @@ export default function PrivacyPage() {
           <h2 className="text-xl font-semibold mb-2">4. Data Sharing</h2>
           <p>We share data only with essential service providers:</p>
           <ul className="list-disc pl-5 space-y-1 mt-2">
-            <li><strong>Plaid</strong> — bank account connectivity (<a href="https://plaid.com/legal" className="underline" target="_blank" rel="noopener noreferrer">plaid.com/legal</a>)</li>
-            <li><strong>PayPal</strong> — transaction data retrieval</li>
-            <li><strong>LemonSqueezy</strong> — payment processing</li>
+            <li><strong>Stripe</strong> — billing data retrieval and payment processing (<a href="https://stripe.com/privacy" className="underline" target="_blank" rel="noopener noreferrer">stripe.com/privacy</a>)</li>
             <li><strong>Supabase</strong> — encrypted database storage</li>
             <li><strong>Vercel</strong> — hosting</li>
             <li><strong>Sentry</strong> — anonymized error monitoring</li>
           </ul>
+          <p className="mt-2">
+            <strong>Coming soon / not yet available:</strong> Plaid (bank account connectivity), PayPal (transaction data) and LemonSqueezy (payment processing). These integrations are not active today, so we do not share data with them.
+          </p>
         </div>
 
         <div>
@@ -77,7 +80,7 @@ export default function PrivacyPage() {
           <ul className="list-disc pl-5 space-y-1">
             <li>All data transmitted over <strong>TLS 1.3</strong></li>
             <li>Data at rest encrypted with <strong>AES-256</strong> via Supabase</li>
-            <li>Plaid tokens stored as encrypted environment variables</li>
+            <li>Stripe access tokens stored as encrypted environment variables</li>
             <li>MFA enforced for all internal system access</li>
           </ul>
         </div>
@@ -87,7 +90,7 @@ export default function PrivacyPage() {
           <ul className="list-disc pl-5 space-y-1">
             <li>Account data: until deletion + 30 days</li>
             <li>Financial reports: 12 months</li>
-            <li>Plaid transaction data: 90-day rolling window</li>
+            <li>Plaid transaction data (coming soon — not yet collected): 90-day rolling window once launched</li>
             <li>Billing records: 7 years (legal requirement)</li>
           </ul>
         </div>
@@ -98,8 +101,9 @@ export default function PrivacyPage() {
         </div>
 
         <div>
-          <h2 className="text-xl font-semibold mb-2">8. Third-Party Financial Data (Plaid)</h2>
-          <p>When you connect your bank via Plaid, we access only the data needed to generate your reports. We do not sell or share your financial data. You can disconnect at any time from Settings.</p>
+          <h2 className="text-xl font-semibold mb-2">8. Third-Party Financial Data (Stripe)</h2>
+          <p>When you connect Stripe, we request read-only access to the billing data needed to generate your reports. We do not initiate charges, refunds or payouts, and we do not sell or share your financial data. You can disconnect at any time from Settings or from your Stripe dashboard.</p>
+          <p className="mt-2"><strong>Coming soon / not yet available:</strong> Plaid bank connectivity, PayPal and LemonSqueezy integrations. They are not live today.</p>
         </div>
 
         <div>
