@@ -434,7 +434,7 @@ Submit to these directories immediately:
 
 | # | Change | Expected Impact | Effort |
 |---|--------|----------------|--------|
-| 1 | Add social proof near CTA (e.g., "200+ founders tracking MRR") | +15–25% conversion | Low |
+| 1 | Add verified social proof near CTA only when real data exists | +15–25% conversion | Low |
 | 2 | Add calculator result → CTA flow ("Your runway is 8 months → Fix it now") | +20–30% conversion | Medium |
 | 3 | Add exit-intent popup with free guide | +5–10% email capture | Low |
 | 4 | Add live chat / AI chatbot for instant Q&A | +10–15% engagement | Medium |
@@ -450,7 +450,7 @@ Submit to these directories immediately:
 [Input fields]
 [Calculate Button]
 ━━━━━━━━━━━━━━━━━━
-"200+ founders use AI Finance Ops to track this automatically → Start Free"
+"Track this automatically with AI Finance Ops → Start Free"
 ```
 
 ---

@@ -107,8 +107,18 @@ export default function PrivacyPage() {
         </div>
 
         <div>
-          <h2 id="cookies" className="text-xl font-semibold mb-2">9. Cookies</h2>
-          <p>We use essential cookies for authentication only. No advertising or tracking cookies are used.</p>
+          <h2 id="cookies" className="text-xl font-semibold mb-2">9. Cookies and analytics</h2>
+          <p>
+            We use essential cookies for authentication. We also use Google Analytics to measure usage and, where
+            enabled, Google AdSense for advertising. These third-party tags may load on a deferred basis, but all
+            analytics and advertising storage is <strong>denied by default</strong> through Google Consent Mode v2
+            until you choose <strong>Accept all</strong> in our cookie banner.
+          </p>
+          <p className="mt-2">
+            If you choose <strong>Decline</strong>, all optional storage stays denied. Your choice is remembered in
+            your browser&apos;s local storage (key: <code>cookieConsent</code>); clearing site data resets it. We do
+            not set advertising or tracking cookies based on analytics unless you have accepted them.
+          </p>
         </div>
 
         <div>

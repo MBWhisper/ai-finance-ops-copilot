@@ -18,7 +18,7 @@ AI Finance Ops is a free financial dashboard for SaaS founders that:
 - Forecasts your cash runway 90 days ahead
 - Connects to Stripe in 5 minutes — no spreadsheets needed
 
-Currently used by 200+ founders. Free forever for solo founders — no MRR caps, no surprise bills.
+Free forever for solo founders — no MRR caps, no surprise bills.
 
 Would love your feedback! 🙏
 

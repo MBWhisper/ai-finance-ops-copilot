@@ -41,21 +41,8 @@ export function MRRCalculatorClient() {
   const fmt = (n: number) => n.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 })
 
   return (
-    <div className="min-h-screen bg-gray-950 text-gray-100">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        name: "MRR Calculator",
-        applicationCategory: "BusinessApplication",
-        offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-      }) }} />
-
-      <div className="mx-auto max-w-3xl px-6 py-24">
-        <div className="mb-12 text-center">
-          <span className="inline-block rounded-full bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-400 mb-4">Free Tool</span>
-          <h1 className="text-4xl font-bold text-white mb-4">MRR Calculator</h1>
-          <p className="text-lg text-gray-400">Calculate your Monthly Recurring Revenue in seconds. Add your pricing plans and customer counts below.</p>
-        </div>
+    <div className="text-gray-100">
+      <div className="mx-auto max-w-3xl px-6 pb-16">
 
         {/* Results */}
         <div className="grid grid-cols-3 gap-4 mb-10">

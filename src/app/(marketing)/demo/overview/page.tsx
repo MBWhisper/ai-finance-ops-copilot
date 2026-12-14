@@ -6,9 +6,10 @@ import Link from "next/link"
 
 export default function DemoOverviewPage() {
   const metrics = getDemoMetrics()
-  const history = getDemoMetricsHistory(90)
+  // Last 30 days, generated relative to today; the final point matches the KPI card.
+  const history = getDemoMetricsHistory(30)
   const invoiceStats = getDemoInvoiceStats()
-  const prev = history.length > 30 ? history[30] : null
+  const prev = history[0] ?? null
   const changes = prev
     ? {
         mrr: prev.mrrCents > 0 ? ((metrics.mrrCents - prev.mrrCents) / prev.mrrCents) * 100 : 0,

@@ -44,25 +44,31 @@ export function getDemoMetrics(): DemoMetrics {
   }
 }
 
-export function getDemoMetricsHistory(days = 90): DemoMetricsHistory[] {
+export function getDemoMetricsHistory(days = 30): DemoMetricsHistory[] {
   const data: DemoMetricsHistory[] = []
-  const baseMrr = 3500000
-  const baseArr = 42000000
-  const baseChurn = 4.5
-  const baseLtv = 1200000
+  const metrics = getDemoMetrics()
+
+  // The series always ends at the exact MRR/ARR shown on the KPI card, so the
+  // demo dashboard cannot show two different numbers for the same metric.
+  const endGrowth = 1.3
+  const startMrr = metrics.mrrCents / endGrowth
+  const startArr = metrics.arrCents / endGrowth
+  const startLtv = metrics.ltvCents / endGrowth
 
   for (let i = days; i >= 0; i--) {
     const date = new Date()
     date.setDate(date.getDate() - i)
-    const growthFactor = 1 + ((days - i) / days) * 0.3
-    const noise = 1 + (Math.random() - 0.5) * 0.05
+    const progress = i / days // 1 = oldest day, 0 = today
+    const growthFactor = 1 + (1 - progress) * (endGrowth - 1)
+    // Deterministic gentle variation that fades to zero on the latest day.
+    const noise = 1 + Math.sin(i * 0.7) * 0.02 * progress
 
     data.push({
       date: date.toISOString().split("T")[0],
-      mrrCents: Math.round(baseMrr * growthFactor * noise),
-      arrCents: Math.round(baseArr * growthFactor * noise),
-      churnRate: Math.round((baseChurn - (days - i) * 0.015) * 10) / 10,
-      ltvCents: Math.round(baseLtv * growthFactor * noise),
+      mrrCents: Math.round(startMrr * growthFactor * noise),
+      arrCents: Math.round(startArr * growthFactor * noise),
+      churnRate: Math.round((metrics.churnRate + progress * 1.2) * 10) / 10,
+      ltvCents: Math.round(startLtv * growthFactor * noise),
     })
   }
   return data

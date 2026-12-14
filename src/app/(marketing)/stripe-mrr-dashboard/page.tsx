@@ -44,13 +44,6 @@ const softwareSchema = {
   url: 'https://aifinanceops.app/stripe-mrr-dashboard',
 }
 
-const METRICS = [
-  { value: '$2.4M+', label: 'MRR tracked' },
-  { value: '99.9%', label: 'Uptime SLA' },
-  { value: '60s', label: 'Setup time' },
-  { value: '4.9/5', label: 'Rating' },
-]
-
 const FEATURES = [
   {
     title: 'Live MRR & ARR tracking',
@@ -146,17 +139,6 @@ export default function StripeMRRDashboardPage() {
             </div>
           </div>
           <p className="mt-5 text-xs text-gray-600">Built for bootstrapped founders</p>
-        </div>
-      </section>
-
-      <section className="border-b border-white/8 bg-white/[0.02] py-8 px-4 sm:px-6">
-        <div className="mx-auto max-w-4xl grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-8 text-center">
-          {METRICS.map(({ value, label }) => (
-            <div key={label}>
-              <div className="text-xl sm:text-2xl font-bold tabular-nums text-white">{value}</div>
-              <div className="text-xs sm:text-sm text-gray-500 mt-1">{label}</div>
-            </div>
-          ))}
         </div>
       </section>
 

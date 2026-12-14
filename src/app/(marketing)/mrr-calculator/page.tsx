@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { InternalLinks } from "@/components/InternalLinks"
 import { Check } from "lucide-react"
+import { MRRCalculatorClient } from "./client"
 
 export const metadata: Metadata = {
   title: "MRR Calculator for SaaS — Monthly Recurring Revenue",
@@ -138,6 +139,9 @@ export default function MRRCalculatorPage() {
           Track MRR automatically — start free
         </Link>
       </section>
+
+      {/* Interactive calculator — customers × average monthly revenue = MRR */}
+      <MRRCalculatorClient />
 
       {/* What is MRR */}
       <section className="border-t border-gray-800 px-6 py-20">

@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { OptimizedImage } from "@/components/OptimizedImage"
+import { DashboardScreenshot } from "@/components/marketing/DashboardScreenshot"
 import { Check, TrendingUp, TrendingDown, BarChart3, AlertTriangle, ChevronDown } from "lucide-react"
 
 export const metadata: Metadata = {
@@ -161,19 +161,13 @@ export default function MrrTrackerPage() {
               Start free — no credit card
             </Link>
             <Link
-              href="/demo"
+              href="/demo/overview"
               className="inline-flex items-center gap-2 rounded-full border border-gray-700 px-8 py-3 text-base font-medium text-gray-300 hover:border-gray-500 hover:text-white transition-all hover:-translate-y-0.5"
             >
               See demo
             </Link>
           </div>
-          <OptimizedImage
-            src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=630&fit=crop"
-            alt="MRR tracking dashboard with charts and analytics"
-            className="w-full max-w-4xl mx-auto mt-12 rounded-xl aspect-video object-cover shadow-2xl"
-            width={1200}
-            height={630}
-          />
+          <DashboardScreenshot />
         </section>
 
         {/* MRR Formula */}

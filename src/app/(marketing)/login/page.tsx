@@ -232,6 +232,11 @@ export default function LoginPage() {
                     {showPassword ? <EyeOffSvg /> : <EyeSvg />}
                   </button>
                 </motion.div>
+                <div className="flex justify-end -mt-2">
+                  <Link href="/forgot-password" className="text-xs text-gray-500 hover:text-emerald-400 transition-colors">
+                    Forgot password?
+                  </Link>
+                </div>
                 <motion.div variants={{ hidden: { opacity: 0, y: 12 }, visible: { opacity: 1, y: 0 } }}>
                   <button type="submit" disabled={loading}
                     className="group relative w-full h-12 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 text-sm font-semibold text-white hover:from-emerald-400 hover:to-teal-500 transition-all disabled:opacity-60 shadow-lg shadow-emerald-500/20">

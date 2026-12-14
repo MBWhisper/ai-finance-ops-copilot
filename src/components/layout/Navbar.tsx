@@ -71,7 +71,9 @@ export function Navbar() {
       </div>
 
       <header
-        className={`sticky top-0 z-50 transition-all duration-300 ${
+        className={`sticky z-50 transition-all duration-300 ${
+          announcementDismissed ? "top-0" : "top-9 sm:top-10"
+        } ${
           scrolled
             ? "border-b border-gray-800/80 bg-gray-950/95 backdrop-blur-2xl"
             : "bg-gray-950/80 backdrop-blur-md"
