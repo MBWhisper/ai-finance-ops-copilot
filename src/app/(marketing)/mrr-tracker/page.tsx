@@ -310,7 +310,7 @@ export default function MrrTrackerPage() {
                   <tr className="border-b border-gray-800/50">
                     <td className="py-3 px-4 font-medium text-white">Price</td>
                     <td className="py-3 px-4">Free</td>
-                    <td className="py-3 px-4">From ~$50/mo</td>
+                    <td className="py-3 px-4">$49/mo (Launch, up to $360K ARR)</td>
                     <td className="py-3 px-4 text-emerald-400">Free to start</td>
                   </tr>
                   <tr>

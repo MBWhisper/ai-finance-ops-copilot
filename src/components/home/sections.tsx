@@ -378,7 +378,7 @@ export function TestimonialsSection() {
       role: "Co-founder @ PingDesk",
       initials: "TN",
       color: "from-blue-500 to-indigo-600",
-      text: "Baremetrics wanted $129/mo for features I don't need. AI Finance Ops gives me everything I actually use — for free.",
+      text: "Baremetrics was too expensive for features I don't need. AI Finance Ops gives me everything I actually use — for free.",
       via: "via Indie Hackers",
     },
     {

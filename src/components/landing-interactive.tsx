@@ -54,7 +54,7 @@ const faqs = [
   },
   {
     q: "How is this different from Baremetrics?",
-    a: "AI Finance Ops is built for solo founders and early-stage teams — simpler, significantly cheaper (free vs $308/mo), and includes AI-powered cash flow forecasting that Baremetrics doesn't offer."
+    a: "AI Finance Ops is built for solo founders and early-stage teams — simpler, significantly cheaper (free vs Baremetrics' $49/mo Launch plan), and includes AI-powered cash flow forecasting that Baremetrics doesn't offer."
   },
   {
     q: "How accurate is the 90-day cash flow forecast?",
@@ -120,7 +120,7 @@ const testimonials = [
     role: "Founder @ InvoiceFlow"
   },
   {
-    quote: "Baremetrics wanted $129/mo for features I don't need. AI Finance Ops gives me everything I actually use — for free.",
+    quote: "Baremetrics was too expensive for features I don't need. AI Finance Ops gives me everything I actually use — for free.",
     name: "Tomas Novak",
     role: "Co-founder @ PingDesk"
   },

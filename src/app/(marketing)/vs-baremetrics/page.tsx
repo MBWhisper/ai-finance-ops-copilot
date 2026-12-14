@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 }
 
 const COMPARISON_ROWS = [
-  { label: "Starting Price", ours: "Free (paid from $29/mo)", theirs: "$308/mo" },
+  { label: "Starting Price", ours: "Free (paid from $29/mo)", theirs: "$49/mo (Launch, up to $360K ARR)" },
   { label: "Free Plan", ours: "✅ Forever free tier", theirs: "❌ 14-day trial only" },
   { label: "AI-Powered Insights", ours: "✅ AI copilot included", theirs: "❌" },
   { label: "90-Day Cash Flow Forecast", ours: "✅ Included", theirs: "✅ Paid only" },
@@ -41,7 +41,7 @@ const REASONS = [
   {
     number: "1",
     title: "Fraction of the price",
-    desc: "Baremetrics starts at $308/month. AI Finance Ops is free for solo founders, with paid plans from $29/month — the same core analytics without the enterprise price tag.",
+    desc: "Baremetrics starts at $49/mo (Launch, up to $360K ARR). AI Finance Ops is free for solo founders, with paid plans from $29/month — the same core analytics without the enterprise price tag.",
   },
   {
     number: "2",
@@ -72,7 +72,7 @@ const FAQ_SCHEMA = {
       name: "How does AI Finance Ops compare to Baremetrics on price?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Baremetrics starts at $308/month with no free plan. AI Finance Ops is free for solo founders and starts at $29/month for paid plans — roughly 10x cheaper for comparable features.",
+        text: "Baremetrics starts at $49/mo (Launch, up to $360K ARR) with no free plan. AI Finance Ops is free for solo founders and starts at $29/month for paid plans — a lower-cost option for comparable features.",
       },
     },
     {
@@ -117,7 +117,7 @@ export default function VsBaremetricsPage() {
                 AI Finance Ops vs Baremetrics
               </h1>
               <p className="mt-6 text-xl leading-8 text-gray-400 max-w-2xl mx-auto">
-                Baremetrics costs $308/month and has no AI features. AI Finance Ops gives early-stage SaaS founders{" "}
+                Baremetrics starts at $49/mo (Launch, up to $360K ARR) and has no AI features. AI Finance Ops gives early-stage SaaS founders{" "}
                 <Link href="/mrr-tracker" className="text-emerald-400 hover:underline">MRR tracking</Link>,{" "}
                 <Link href="/churn-rate-calculator" className="text-emerald-400 hover:underline">churn analysis</Link>,{" "}
                 <Link href="/cash-flow-tracker" className="text-emerald-400 hover:underline">90-day cash flow forecasting</Link>,
@@ -169,6 +169,9 @@ export default function VsBaremetricsPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="mt-4 text-center text-xs text-gray-500">
+                Source: Baremetrics pricing page, checked Dec 2026.
+              </p>
             </div>
           </section>
 

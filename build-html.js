@@ -1,8 +1,9 @@
 const fs = require('fs');
-const path = 'D:\\ai finance ops copilot\\aifinanceops-dashboard.html';
-const append = (html) => fs.appendFileSync(path, html, 'utf8');
+const path = require('path');
+const filePath = path.join(__dirname, 'aifinanceops-dashboard.html');
+const append = (html) => fs.appendFileSync(filePath, html, 'utf8');
 
-fs.writeFileSync(path, '', 'utf8');
+fs.writeFileSync(filePath, '', 'utf8');
 
 // ── HEAD ──
 append(`<!DOCTYPE html>
@@ -244,9 +245,9 @@ append(`
     <button id="pa-btn" class="btn btn-ghost btn-sm" onclick="setPricing('annual')">Annual <span style="color:var(--primary);font-weight:600">Save 20%</span></button>
   </div>
   <div class="pricing-grid">
-    <div class="card"><p style="font-size:var(--fs-lg);font-weight:600;margin-bottom:4px">Starter</p><p style="font-size:var(--fs-3xl);font-weight:700" class="tnum" id="price-starter">$49<span style="font-size:var(--fs-base);font-weight:400;color:var(--muted)">/mo</span></p><p style="font-size:var(--fs-xs);color:var(--muted);margin:4px 0 var(--s5)">For solo founders</p><a href="#signup" class="btn btn-ghost" style="width:100%" onclick="navigate('#signup')">Start free trial</a></div>
-    <div class="card" style="border-color:var(--primary);box-shadow:0 0 0 1px var(--primary);position:relative"><span style="position:absolute;top:var(--s3);right:var(--s3);background:var(--primary);color:#fff;font-size:11px;font-weight:600;padding:4px 12px;border-radius:999px">Most Popular</span><p style="font-size:var(--fs-lg);font-weight:600;margin-bottom:4px">Pro</p><p style="font-size:var(--fs-3xl);font-weight:700" class="tnum" id="price-pro">$149<span style="font-size:var(--fs-base);font-weight:400;color:var(--muted)">/mo</span></p><p style="font-size:var(--fs-xs);color:var(--muted);margin:4px 0 var(--s5)">For growing teams</p><a href="#signup" class="btn btn-primary" style="width:100%" onclick="navigate('#signup')">Start free trial</a></div>
-    <div class="card"><p style="font-size:var(--fs-lg);font-weight:600;margin-bottom:4px">Enterprise</p><p style="font-size:var(--fs-3xl);font-weight:700" id="price-enterprise">Custom</p><p style="font-size:var(--fs-xs);color:var(--muted);margin:4px 0 var(--s5)">For large orgs</p><a href="#" class="btn btn-ghost" style="width:100%">Contact sales</a></div>
+    <div class="card"><p style="font-size:var(--fs-lg);font-weight:600;margin-bottom:4px">Free</p><p style="font-size:var(--fs-3xl);font-weight:700" class="tnum">$0<span style="font-size:var(--fs-base);font-weight:400;color:var(--muted)">/mo</span></p><p style="font-size:var(--fs-xs);color:var(--muted);margin:4px 0 var(--s5)">MRR/ARR tracking, 30-day history, community support</p><a href="#signup" class="btn btn-ghost" style="width:100%" onclick="navigate('#signup')">Start free</a></div>
+    <div class="card" style="border-color:var(--primary);box-shadow:0 0 0 1px var(--primary);position:relative"><span style="position:absolute;top:var(--s3);right:var(--s3);background:var(--primary);color:#fff;font-size:11px;font-weight:600;padding:4px 12px;border-radius:999px">Most Popular</span><p style="font-size:var(--fs-lg);font-weight:600;margin-bottom:4px">Founder</p><p style="font-size:var(--fs-3xl);font-weight:700" class="tnum" id="price-founder">$29<span style="font-size:var(--fs-base);font-weight:400;color:var(--muted)">/mo</span></p><p style="font-size:var(--fs-xs);color:var(--muted);margin:4px 0 var(--s5)">1 workspace, 30-day cash-flow forecast, email support</p><a href="#signup" class="btn btn-primary" style="width:100%" onclick="navigate('#signup')">Start free trial</a></div>
+    <div class="card"><p style="font-size:var(--fs-lg);font-weight:600;margin-bottom:4px">Growth</p><p style="font-size:var(--fs-3xl);font-weight:700" class="tnum" id="price-growth">$79<span style="font-size:var(--fs-base);font-weight:400;color:var(--muted)">/mo</span></p><p style="font-size:var(--fs-xs);color:var(--muted);margin:4px 0 var(--s5)">3 workspaces, 90-day forecast, priority support</p><a href="#signup" class="btn btn-ghost" style="width:100%" onclick="navigate('#signup')">Start free trial</a></div>
   </div>
 </div>
 
@@ -375,7 +376,7 @@ append(`
   <div class="sidebar-bottom" style="padding:var(--s3);border-top:1px solid var(--divider)">
     <div style="display:flex;align-items:center;gap:var(--s3);padding:var(--s2) var(--s3)">
       <div style="width:36px;height:36px;border-radius:50%;background:var(--highlight);color:var(--primary);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:14px;flex-shrink:0">JD</div>
-      <div style="flex:1;min-width:0"><p style="font-size:var(--fs-xs);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">john@saas.co</p><span style="font-size:10px;color:var(--faint)">Pro Plan</span></div>
+      <div style="flex:1;min-width:0"><p style="font-size:var(--fs-xs);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">john@saas.co</p><span style="font-size:10px;color:var(--faint)">Founder Plan</span></div>
       <button onclick="signOut()" style="color:var(--faint);padding:8px;border-radius:8px;min-height:44px;display:flex;align-items:center" aria-label="Sign out"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/></svg></button>
     </div>
   </div>
@@ -419,11 +420,11 @@ append(`
 <div class="dash-right">
 <div class="card"><p style="font-weight:600;font-size:var(--fs-sm);margin-bottom:var(--s3)">Recent Activity</p>
   <div class="activity-feed">
-    <div class="activity-item" style="display:flex;align-items:flex-start;gap:var(--s3);padding:var(--s3) 0;border-bottom:1px solid var(--divider)"><span style="width:8px;height:8px;border-radius:50%;background:var(--primary);margin-top:6px;flex-shrink:0"></span><div><p style="font-size:var(--fs-sm)">New subscription — Pro Plan</p><span style="font-size:var(--fs-xs);color:var(--faint)">2 min ago</span></div></div>
+    <div class="activity-item" style="display:flex;align-items:flex-start;gap:var(--s3);padding:var(--s3) 0;border-bottom:1px solid var(--divider)"><span style="width:8px;height:8px;border-radius:50%;background:var(--primary);margin-top:6px;flex-shrink:0"></span><div><p style="font-size:var(--fs-sm)">New subscription — Founder Plan</p><span style="font-size:var(--fs-xs);color:var(--faint)">2 min ago</span></div></div>
     <div class="activity-item" style="display:flex;align-items:flex-start;gap:var(--s3);padding:var(--s3) 0;border-bottom:1px solid var(--divider)"><span style="width:8px;height:8px;border-radius:50%;background:var(--primary);margin-top:6px;flex-shrink:0"></span><div><p style="font-size:var(--fs-sm)">Invoice #004 marked as paid</p><span style="font-size:var(--fs-xs);color:var(--faint)">1 hr ago</span></div></div>
     <div class="activity-item" style="display:flex;align-items:flex-start;gap:var(--s3);padding:var(--s3) 0;border-bottom:1px solid var(--divider)"><span style="width:8px;height:8px;border-radius:50%;background:var(--err);margin-top:6px;flex-shrink:0"></span><div><p style="font-size:var(--fs-sm)">1 user cancelled subscription</p><span style="font-size:var(--fs-xs);color:var(--faint)">3 hrs ago</span></div></div>
     <div class="activity-item" style="display:flex;align-items:flex-start;gap:var(--s3);padding:var(--s3) 0;border-bottom:1px solid var(--divider)"><span style="width:8px;height:8px;border-radius:50%;background:var(--blue);margin-top:6px;flex-shrink:0"></span><div><p style="font-size:var(--fs-sm)">Invoice #005 sent to client</p><span style="font-size:var(--fs-xs);color:var(--faint)">Yesterday</span></div></div>
-    <div class="activity-item" style="display:flex;align-items:flex-start;gap:var(--s3);padding:var(--s3) 0"><span style="width:8px;height:8px;border-radius:50%;background:var(--warn);margin-top:6px;flex-shrink:0"></span><div><p style="font-size:var(--fs-sm)">Plan upgrade — Starter → Pro</p><span style="font-size:var(--fs-xs);color:var(--faint)">2 days ago</span></div></div>
+    <div class="activity-item" style="display:flex;align-items:flex-start;gap:var(--s3);padding:var(--s3) 0"><span style="width:8px;height:8px;border-radius:50%;background:var(--warn);margin-top:6px;flex-shrink:0"></span><div><p style="font-size:var(--fs-sm)">Plan upgrade — Free → Founder</p><span style="font-size:var(--fs-xs);color:var(--faint)">2 days ago</span></div></div>
   </div>
   <div style="text-align:center;margin-top:var(--s3)"><a href="#" style="font-size:var(--fs-xs);color:var(--primary);font-weight:500">View all activity →</a></div>
 </div>
@@ -507,7 +508,7 @@ append(`
   <button class="st" data-tab="api" onclick="switchTab('api',this)" style="padding:var(--s3) var(--s4);font-size:var(--fs-sm);font-weight:500;color:var(--muted);white-space:nowrap;min-height:44px">API</button>
 </div>
 <div class="ss active" id="ss-profile"><div class="card"><div style="display:flex;align-items:center;gap:var(--s4);margin-bottom:var(--s6)"><div style="width:64px;height:64px;border-radius:50%;background:var(--highlight);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:600">JD</div><div><p style="font-weight:500">John Doe</p><p style="font-size:var(--fs-xs);color:var(--muted)">john@saas.co</p></div></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--s4)"><div class="form-group"><label>Full name</label><input type="text" value="John Doe"></div><div class="form-group"><label>Email</label><input type="email" value="john@saas.co"></div></div><div style="display:flex;justify-content:space-between;margin-top:var(--s4)"><button class="btn btn-primary">Save</button><button class="btn btn-danger" onclick="if(confirm('Delete account?')){}">Delete</button></div></div></div>
-<div class="ss" id="ss-billing"><div class="card"><p style="font-weight:600;margin-bottom:var(--s4)">Current Plan</p><div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:var(--s3)"><div><p style="font-size:var(--fs-lg);font-weight:600">Pro Plan</p><p style="color:var(--muted);font-size:var(--fs-sm)">$149/mo · Next: June 17, 2026</p><p style="color:var(--muted);font-size:var(--fs-xs)">Visa ending 4242</p></div><div style="display:flex;gap:var(--s3)"><button class="btn btn-primary btn-sm">Upgrade</button><button class="btn btn-ghost btn-sm">Cancel</button></div></div></div></div>
+<div class="ss" id="ss-billing"><div class="card"><p style="font-weight:600;margin-bottom:var(--s4)">Current Plan</p><div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:var(--s3)"><div><p style="font-size:var(--fs-lg);font-weight:600">Founder Plan</p><p style="color:var(--muted);font-size:var(--fs-sm)">$29/mo · Next: June 17, 2026</p><p style="color:var(--muted);font-size:var(--fs-xs)">Visa ending 4242</p></div><div style="display:flex;gap:var(--s3)"><button class="btn btn-primary btn-sm">Upgrade</button><button class="btn btn-ghost btn-sm">Cancel</button></div></div></div></div>
 <div class="ss" id="ss-notifications"><div class="card"><p style="font-weight:600;margin-bottom:var(--s4)">Notification Preferences</p>
   <div style="display:flex;flex-direction:column;gap:var(--s4)"><label class="toggle"><input type="checkbox" checked><div class="toggle-track"></div><span class="toggle-label">New invoice paid</span></label><label class="toggle"><input type="checkbox" checked><div class="toggle-track"></div><span class="toggle-label">Subscription cancelled</span></label><label class="toggle"><input type="checkbox" checked><div class="toggle-track"></div><span class="toggle-label">Trial ending reminder</span></label><label class="toggle"><input type="checkbox" checked><div class="toggle-track"></div><span class="toggle-label">Weekly MRR report</span></label><label class="toggle"><input type="checkbox" checked><div class="toggle-track"></div><span class="toggle-label">Churn alert</span></label></div></div></div>
 <div class="ss" id="ss-api"><div class="card"><p style="font-weight:600;margin-bottom:var(--s4)">API Keys</p><div style="display:flex;align-items:center;gap:var(--s3);background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:var(--s3)"><code style="flex:1;font-size:var(--fs-sm)">sk_live_••••••••••••••</code><button class="btn btn-sm btn-ghost" onclick="alert('Copied!')">Copy</button><button class="btn btn-sm btn-ghost" onclick="alert('Regenerated!')">Regenerate</button></div></div></div>
@@ -701,11 +702,11 @@ function setPricing(mode) {
   document.getElementById('pm-btn').className = mode === 'monthly' ? 'btn btn-primary btn-sm' : 'btn btn-ghost btn-sm';
   document.getElementById('pa-btn').className = mode === 'annual' ? 'btn btn-primary btn-sm' : 'btn btn-ghost btn-sm';
   if (mode === 'annual') {
-    document.getElementById('price-starter').innerHTML = '$39<span style="font-size:var(--fs-base);font-weight:400;color:var(--muted)">/mo</span>';
-    document.getElementById('price-pro').innerHTML = '$119<span style="font-size:var(--fs-base);font-weight:400;color:var(--muted)">/mo</span>';
+    document.getElementById('price-founder').innerHTML = '$23<span style="font-size:var(--fs-base);font-weight:400;color:var(--muted)">/mo</span>';
+    document.getElementById('price-growth').innerHTML = '$63<span style="font-size:var(--fs-base);font-weight:400;color:var(--muted)">/mo</span>';
   } else {
-    document.getElementById('price-starter').innerHTML = '$49<span style="font-size:var(--fs-base);font-weight:400;color:var(--muted)">/mo</span>';
-    document.getElementById('price-pro').innerHTML = '$149<span style="font-size:var(--fs-base);font-weight:400;color:var(--muted)">/mo</span>';
+    document.getElementById('price-founder').innerHTML = '$29<span style="font-size:var(--fs-base);font-weight:400;color:var(--muted)">/mo</span>';
+    document.getElementById('price-growth').innerHTML = '$79<span style="font-size:var(--fs-base);font-weight:400;color:var(--muted)">/mo</span>';
   }
 }
 
@@ -900,7 +901,7 @@ function initAnalyticsCharts() {
   new Chart(document.getElementById('mrr-chart'), { type: 'line', data: { labels: ['Jul','Aug','Sep','Oct','Nov','Dec','Jan','Feb','Mar','Apr','May','Jun'], datasets: [{ data: [32000,35800,38900,41200,44500,48900,52300,55600,58900,61300,65800,72600], borderColor: '#10b981', tension: .4 }] }, options: chartOpts });
   new Chart(document.getElementById('churn-chart'), { type: 'bar', data: { labels: ['Jul','Aug','Sep','Oct','Nov','Dec','Jan','Feb','Mar','Apr','May','Jun'], datasets: [{ data: [6.2,5.8,5.1,4.8,4.5,3.9,3.5,3.2,2.8,2.5,2.0,0.8], backgroundColor: '#ef4444' }] }, options: chartOpts });
   new Chart(document.getElementById('users-chart'), { type: 'bar', data: { labels: ['Jan','Feb','Mar','Apr','May','Jun'], datasets: [{ label: 'New', data: [12,15,10,18,22,14], backgroundColor: '#10b981' }, { label: 'Churned', data: [3,4,2,5,3,2], backgroundColor: '#ef4444' }] }, options: chartOpts });
-  new Chart(document.getElementById('plan-chart'), { type: 'doughnut', data: { labels: ['Starter','Pro','Enterprise'], datasets: [{ data: [35,55,10], backgroundColor: ['#3b82f6','#10b981','#8b5cf6'] }] }, options: chartOpts });
+  new Chart(document.getElementById('plan-chart'), { type: 'doughnut', data: { labels: ['Free','Founder','Growth'], datasets: [{ data: [35,55,10], backgroundColor: ['#3b82f6','#10b981','#8b5cf6'] }] }, options: chartOpts });
 }
 
 // ─── SIGN OUT ───
@@ -909,7 +910,7 @@ function signOut() { navigate('#landing'); }
 // ─── AI CHAT ───
 let chatLoading = false;
 const chatResponses = {
-  mrr: 'Based on your data, your **MRR is $72,600** — up 12.4% month-over-month. ARR stands at **$871,200**. Growth is driven by 5 new Pro subscriptions this month.',
+  mrr: 'Based on your data, your **MRR is $72,600** — up 12.4% month-over-month. ARR stands at **$871,200**. Growth is driven by 5 new Founder subscriptions this month.',
   churn: 'I\'ve identified **3 at-risk accounts**:\n\n1. **StartupXYZ** — Critical (87% risk). No login in 14 days.\n2. **TechFlow Inc** — Watch (55% risk). Usage dropped 40%.\n3. **GrowthLab** — Watch (48% risk). Payment failed.\n\nWould you like me to draft retention emails?',
   cohort: 'Your **cohort retention**:\n\n| Cohort | Month-1 | Month-3 |\n|--------|---------|--------|\n| Jan 2026 | 72% | 48% |\n| Feb 2026 | 68% | 38% |\n| Mar 2026 | 75% | — |\n\nMonth-1 retention of **72%** is above the SaaS benchmark of 60%.',
   pmf: 'Your **PMF Status: Strong ✅** (score: 72/100). Key drivers:\n- Strong Month-1 retention (72%)\n- Low churn rate (0.8%)\n- Healthy expansion revenue\n\nFocus on improving Month-3 retention (48%) to push higher.',
@@ -1045,4 +1046,4 @@ document.addEventListener('DOMContentLoaded', () => {
 </html>
 `);
 
-console.log('Final size:', fs.statSync(path).size, 'bytes');
+console.log('Final size:', fs.statSync(filePath).size, 'bytes');

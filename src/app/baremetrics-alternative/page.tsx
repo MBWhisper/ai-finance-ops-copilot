@@ -34,7 +34,7 @@ const faqSchema = {
       name: "Is there a free Baremetrics alternative?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. AI Finance Ops has a free plan with no credit card required. It includes MRR/ARR tracking, 30-day history and community support. Churn analytics, runway and cash-flow forecasting require a paid plan. Baremetrics starts at $108/month with no free plan.",
+        text: "Yes. AI Finance Ops has a free plan with no credit card required. It includes MRR/ARR tracking, 30-day history and community support. Churn analytics, runway and cash-flow forecasting require a paid plan. Baremetrics starts at $49/mo (Launch, up to $360K ARR) with no free plan.",
       },
     },
     {
@@ -42,7 +42,7 @@ const faqSchema = {
       name: "What is the cheapest Baremetrics alternative?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "AI Finance Ops is free to start and paid plans begin at a fraction of Baremetrics' $108/month starting price. For bootstrapped SaaS founders under $10k MRR, AI Finance Ops is the most cost-effective option with comparable core metrics.",
+        text: "AI Finance Ops is free to start and paid plans begin at a fraction of Baremetrics' $49/mo starting price. For bootstrapped SaaS founders under $10k MRR, AI Finance Ops is the most cost-effective option with comparable core metrics.",
       },
     },
     {
@@ -66,7 +66,7 @@ const faqSchema = {
       name: "Why would a founder switch from Baremetrics to AI Finance Ops?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The main reasons founders switch are price (Baremetrics charges $108+/month which is too expensive for early-stage), complexity (Baremetrics has features most solo founders never use), and AI features (AI Finance Ops adds cash flow forecasting and AI insights that Baremetrics lacks).",
+        text: "The main reasons founders switch are price (Baremetrics starts at $49/mo which is too expensive for some early-stage teams), complexity (Baremetrics has features most solo founders never use), and AI features (AI Finance Ops adds cash flow forecasting and AI insights that Baremetrics lacks).",
       },
     },
     {
@@ -106,7 +106,7 @@ export default function BaremetricsAlternativePage() {
               </span>
             </h1>
             <p className="mt-6 text-xl leading-8 text-gray-400 max-w-2xl mx-auto">
-              Baremetrics is a great product — but it starts at <strong className="text-white">$108/month</strong> and is priced for funded teams. AI Finance Ops gives you MRR/ARR tracking with a{" "}
+              Baremetrics is a great product — but it starts at <strong className="text-white">$49/mo (Launch, up to $360K ARR)</strong> and is priced for funded teams. AI Finance Ops gives you MRR/ARR tracking with a{" "}
               <strong className="text-emerald-400">free plan</strong> and a Stripe connection in under 5 minutes. Churn, runway and cash-flow forecasting are available on paid plans.
             </p>
             <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -139,9 +139,9 @@ export default function BaremetricsAlternativePage() {
             <div className="grid gap-6 md:grid-cols-3">
               <div className="rounded-xl border border-gray-800 bg-gray-900/60 p-6">
                 <div className="text-2xl mb-3">💸</div>
-                <h3 className="text-lg font-semibold text-white mb-2">$108/month before you have $1k MRR</h3>
+                <h3 className="text-lg font-semibold text-white mb-2">$49/mo before you have $1k MRR</h3>
                 <p className="text-sm text-gray-400 leading-relaxed">
-                  Baremetrics&apos; starter plan is $108/month. For a founder at $500 MRR, that&apos;s 20% of revenue gone to analytics. AI Finance Ops has a free plan — and paid plans that scale with you.
+                  Baremetrics&apos; Launch plan starts at $49/mo (up to $360K ARR). For a founder at $500 MRR, that&apos;s 20% of revenue gone to analytics. AI Finance Ops has a free plan — and paid plans that scale with you.
                 </p>
               </div>
               <div className="rounded-xl border border-gray-800 bg-gray-900/60 p-6">
@@ -182,7 +182,7 @@ export default function BaremetricsAlternativePage() {
                 </thead>
                 <tbody className="divide-y divide-gray-800">
                   {[
-                    ["Starting price", "Free forever plan", "$108/month"],
+                    ["Starting price", "Free forever plan", "$49/mo (Launch)"],
                     ["Stripe integration", "yes", "yes"],
                     ["Real-time MRR tracking", "yes", "yes"],
                     ["ARR, churn rate, LTV, ARPU", "yes", "yes"],
@@ -220,7 +220,7 @@ export default function BaremetricsAlternativePage() {
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-gray-600 mt-3 text-center">Baremetrics pricing as of June 2026. Subject to change.</p>
+            <p className="text-xs text-gray-600 mt-3 text-center">Source: Baremetrics pricing page, checked Dec 2026. Subject to change.</p>
           </div>
         </section>
 

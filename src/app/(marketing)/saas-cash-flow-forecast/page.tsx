@@ -111,7 +111,7 @@ const COMPARISON = [
   { feature: 'Scenario planning', us: true, baremetrics: false, chartmogul: false },
   { feature: 'AI Copilot chat', us: true, baremetrics: false, chartmogul: false },
   { feature: 'MRR + ARR tracking', us: true, baremetrics: true, chartmogul: true },
-  { feature: 'Starting price', us: '$0', baremetrics: '$129/mo', chartmogul: '$199/mo' },
+  { feature: 'Starting price', us: '$0', baremetrics: '$49/mo (Launch)', chartmogul: '$199/mo' },
 ]
 
 const FAQS = [

@@ -156,7 +156,7 @@ Create these files in `public/og/`:
 
 | Dimension | Baremetrics | ChartMogul | Paddle | ProfitWell | **AI Finance Ops** |
 |-----------|-------------|------------|--------|------------|-------------------|
-| **Price** | $108–308/mo | Free–$99/mo | 5% + $0.50/tx | Free (Paddle) | **Free / $29 / $79 per month** |
+| **Price** | $49/mo (Launch, up to $360K ARR) | Free–$99/mo | 5% + $0.50/tx | Free (Paddle) | **Free / $29 / $79 per month** |
 | **Free Tier** | ❌ Trial only | ✅ Up to $120K ARR | N/A | ✅ Core free | **✅ Forever free** |
 | **AI Insights** | ❌ | ❌ | ❌ | ❌ | **✅ AI Copilot** |
 | **Forecasting** | ✅ Paid | ✅ Pro+ | ❌ | ❌ | **✅ 90-day P50/P80/P95** |
@@ -169,7 +169,7 @@ Create these files in `public/og/`:
 
 | Competitor | Top Complaints | Your Angle |
 |------------|---------------|------------|
-| Baremetrics | $308/mo, no AI, slow refresh | Free tier + AI copilot + 5-min setup |
+| Baremetrics | $49/mo, no AI, slow refresh | Free tier + AI copilot + 5-min setup |
 | ChartMogul | Expensive at scale, no forecasting for small | 30-day forecast on Founder, 90-day P50/P80/P95 on Growth |
 | Paddle | 5% fee steep, locked ecosystem | No transaction fees |
 | ProfitWell | Discontinued as standalone | Migration landing page |
@@ -177,8 +177,8 @@ Create these files in `public/og/`:
 ### 3.3 Your Unique Differentiators (Amplify These)
 
 1. **AI Copilot** — NO competitor explains *why* metrics changed. You do.
-2. **Free Forever Plan** — Baremetrics charges $108/mo minimum.
-3. **Cash Flow + Runway** — Baremetrics charges $308/mo for forecasting.
+2. **Free Forever Plan** — Baremetrics starts at $49/mo.
+3. **Cash Flow + Runway** — Baremetrics starts at $49/mo for forecasting.
 4. **Founder-First Positioning** — "Built by a founder, for founders."
 5. **5-Minute Setup** — No sales calls, no implementation team.
 

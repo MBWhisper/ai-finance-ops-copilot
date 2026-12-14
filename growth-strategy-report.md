@@ -108,7 +108,7 @@ AI Finance Ops is a promising early-stage SaaS financial analytics platform with
 
 | Feature | AI Finance Ops | Baremetrics | ChartMogul | ProfitWell | Mosaic | Finmark |
 |---------|---------------|-------------|------------|------------|--------|---------|
-| **Starting Price** | Free | $308/mo | $119/mo | Free | Free | $0 (pilot) |
+| **Starting Price** | Free | $49/mo (Launch, up to $360K ARR) | $119/mo | Free | Free | $0 (pilot) |
 | **MRR/ARR Tracking** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Churn Analysis** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Cohort Analysis** | ✅ | ✅ Basic | ✅ Advanced | Limited | ✅ | ✅ |
@@ -126,7 +126,7 @@ AI Finance Ops is a promising early-stage SaaS financial analytics platform with
 | Company | Free Tier | Paid Starts At | Annual Discount | Target |
 |---------|-----------|---------------|-----------------|--------|
 | **AI Finance Ops** | ✅ (limited) | $29/mo | ❌ | Pre-seed to Series A |
-| **Baremetrics** | ❌ | $308/mo | 17% | Growth-stage |
+| **Baremetrics** | ❌ | $49/mo | 17% | Growth-stage |
 | **ChartMogul** | ❌ | $119/mo | 17% | Growth-stage |
 | **ProfitWell** | ✅ (full metrics) | Free (acquired by Paddle) | N/A | All stages |
 | **Mosaic** | ✅ (limited) | Contact sales | Custom | Mid-market |
@@ -138,7 +138,7 @@ AI Finance Ops is a promising early-stage SaaS financial analytics platform with
 2. **Cash flow forecasting with confidence bands** — Unique feature no competitor has at this price
 3. **AR management integrated with analytics** — Baremetrics has dunning, but not full AR workflow
 4. **Early warning system** — No competitor has proactive churn risk detection
-5. **Price: feature ratio** — $29/mo for what Baremetrics charges $308/mo for
+5. **Price: feature ratio** — $29/mo versus Baremetrics' $49/mo starting price
 6. **Free tier with forecasting** — ProfitWell is free but has no forecasting
 7. **90-day P50/P80/P95 forecasts** — More sophisticated than Baremetrics basic forecast
 8. **Multi-currency support** — USD, EUR, GBP, CAD, AED, SAR — rare for early-stage tools

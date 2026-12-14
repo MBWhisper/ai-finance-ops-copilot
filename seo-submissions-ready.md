@@ -10,7 +10,7 @@
 
 Hey Product Hunt! 👋
 
-I built AI Finance Ops because I was tired of paying $200/mo for Baremetrics just to see my MRR and churn rate.
+I built AI Finance Ops because I was tired of paying $49/mo for Baremetrics just to see my MRR and churn rate.
 
 AI Finance Ops is a free financial dashboard for SaaS founders that:
 - Tracks MRR, ARR, churn rate, LTV, and cash flow in real time
@@ -98,7 +98,7 @@ Free for solo founders. No MRR caps.
 AI Finance Ops is a free AI-powered financial dashboard for SaaS founders. It tracks MRR, ARR, churn rate, LTV, cash flow, and runway automatically from Stripe. Includes an AI copilot that explains metrics in plain English. Free for solo founders with no MRR limits.
 
 **Why it's better:**
-• Free forever (Baremetrics charges $108+/mo, ChartMogul $59+/mo)
+• Free forever (Baremetrics starts at $49/mo, ChartMogul $59+/mo)
 • AI copilot included free (competitors charge extra or don't offer it)
 • 90-day cash flow forecasting built-in
 • Setup in 5 minutes vs 30+ minutes
@@ -140,7 +140,7 @@ AI Finance Ops is a free AI-powered financial dashboard for SaaS founders. It tr
 **Product Name:** AI Finance Ops
 **URL:** https://aifinanceops.app
 **Tagline:** Free AI-powered financial dashboard for SaaS founders
-**Description:** I built this because I was paying $200/mo for Baremetrics and it was overkill for my needs. AI Finance Ops connects to Stripe and gives you MRR, churn, LTV, cash flow, and runway — all calculated automatically. The AI copilot answers financial questions in plain English. Free for solo founders.
+**Description:** I built this because I was paying $49/mo for Baremetrics and it was overkill for my needs. AI Finance Ops connects to Stripe and gives you MRR, churn, LTV, cash flow, and runway — all calculated automatically. The AI copilot answers financial questions in plain English. Free for solo founders.
 **Revenue:** Pre-revenue / Early stage
 
 ---
@@ -150,7 +150,7 @@ AI Finance Ops is a free AI-powered financial dashboard for SaaS founders. It tr
 ### r/SaaS
 **Title:** I built a free alternative to Baremetrics for solo SaaS founders
 **Body:**
-I was paying $200/mo for Baremetrics and realized most of the features I needed were just MRR and churn tracking.
+I was paying $49/mo for Baremetrics and realized most of the features I needed were just MRR and churn tracking.
 
 So I built AI Finance Ops — a free financial dashboard for SaaS founders that:
 - Tracks MRR, ARR, churn rate, LTV automatically from Stripe
@@ -165,7 +165,7 @@ Would love feedback from the community: https://aifinanceops.app
 ### r/startups
 **Title:** Free tool I built: AI-powered SaaS financial dashboard (replaces Baremetrics/ChartMogul)
 **Body:**
-Hey r/startups — I'm a solo founder who got tired of paying $200/mo for financial analytics tools.
+Hey r/startups — I'm a solo founder who got tired of paying $49/mo for financial analytics tools.
 
 I built AI Finance Ops as a free alternative. It connects to Stripe and gives you:
 - MRR/ARR tracking with component breakdown
@@ -192,13 +192,13 @@ Free forever for solo founders. Would love your feedback: https://aifinanceops.a
 
 **Title:** Show HN: AI Finance Ops – Free AI-powered SaaS financial dashboard
 **URL:** https://aifinanceops.app
-**Comment:** I built this because I was tired of paying $200/mo for Baremetrics. AI Finance Ops connects to Stripe and gives you MRR, churn, LTV, cash flow, and runway — all calculated automatically. The AI copilot answers financial questions in plain English. Free for solo founders with no MRR caps. Would love your feedback.
+**Comment:** I built this because I was tired of paying $49/mo for Baremetrics. AI Finance Ops connects to Stripe and gives you MRR, churn, LTV, cash flow, and runway — all calculated automatically. The AI copilot answers financial questions in plain English. Free for solo founders with no MRR caps. Would love your feedback.
 
 ---
 
 ## Dev.to Article Title Ideas
 
 1. "How I Built a Free Baremetrics Alternative with Next.js and AI"
-2. "Stop Paying $200/mo for SaaS Analytics — Build Your Own Dashboard"
+2. "Stop Paying $49/mo for SaaS Analytics — Build Your Own Dashboard"
 3. "The 7 SaaS Metrics Every Founder Should Track (and a Free Tool to Track Them)"
 4. "How to Calculate MRR, Churn, and LTV Without a Spreadsheet"
