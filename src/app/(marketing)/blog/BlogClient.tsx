@@ -43,6 +43,9 @@ const PAGE_SIZE = 6
 export default function BlogClient({ posts }: { posts: Post[] }) {
   const [activeTag, setActiveTag] = useState("All")
   const [shown, setShown] = useState(PAGE_SIZE)
+  const avgRead = posts.length
+    ? Math.round(posts.reduce((sum, p) => sum + p.readTime, 0) / posts.length)
+    : 0
 
   const filtered = activeTag === "All"
     ? posts
@@ -64,8 +67,8 @@ export default function BlogClient({ posts }: { posts: Post[] }) {
         <div className="relative mx-auto max-w-6xl px-6 py-20 md:py-28">
           <div className="mb-5">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-3 py-1 text-xs font-medium text-indigo-400">
-              <span className="h-1.5 w-1.5 rounded-full bg-indigo-400 animate-pulse" />
-              Updated weekly
+              <span className="h-1.5 w-1.5 rounded-full bg-indigo-400" />
+              Founder-written guides
             </span>
           </div>
           <h1 className="text-5xl sm:text-6xl font-extrabold tracking-tight leading-[1.05]">
@@ -77,7 +80,11 @@ export default function BlogClient({ posts }: { posts: Post[] }) {
             MRR guides, churn playbooks, and financial clarity for founders building in public.
           </p>
           <div className="mt-10 flex flex-wrap gap-10">
-            {[{ value: `${posts.length}+`, label: "Articles" }, { value: "Free", label: "Always" }, { value: "5 min", label: "Avg read" }].map(s => (
+            {[
+              { value: `${posts.length}`, label: "Articles" },
+              { value: "Free", label: "Always" },
+              { value: `${avgRead} min`, label: "Avg read" },
+            ].map(s => (
               <div key={s.label}>
                 <p className="text-3xl font-bold text-white">{s.value}</p>
                 <p className="text-xs text-slate-500 uppercase tracking-widest mt-1">{s.label}</p>
@@ -144,8 +151,10 @@ export default function BlogClient({ posts }: { posts: Post[] }) {
                       {hero.title}
                     </h2>
                     <p className="mt-4 text-slate-400 leading-relaxed line-clamp-3">{hero.excerpt}</p>
-                    <div className="mt-6 flex items-center gap-4 text-xs text-slate-500">
-                      <span>{formatDate(hero.date)}</span>
+                    <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-500">
+                      <span className="text-slate-300 font-medium">{hero.author}</span>
+                      <span>Published {formatDate(hero.date)}</span>
+                      {hero.updated && <span>Updated {formatDate(hero.updated)}</span>}
                       <span className="flex items-center gap-1"><Clock className="h-3 w-3" />{hero.readTime} min read</span>
                     </div>
                     <div className="mt-7 inline-flex items-center gap-1.5 text-sm font-bold text-indigo-400 group-hover:text-indigo-300 transition-colors">
@@ -198,13 +207,19 @@ export default function BlogClient({ posts }: { posts: Post[] }) {
                         {post.title}
                       </h3>
                       <p className="mt-1.5 text-xs text-slate-500 line-clamp-2 leading-relaxed flex-1">{post.excerpt}</p>
-                      <div className="mt-3 flex items-center justify-between">
-                        <span className="text-xs text-slate-600 flex items-center gap-1">
-                          <Clock className="h-3 w-3" />{post.readTime} min
-                        </span>
-                        <span className="flex items-center gap-0.5 text-xs font-semibold text-indigo-400 group-hover:text-indigo-300 transition-colors">
-                          Read <ArrowUpRight className="h-3 w-3" />
-                        </span>
+                      <div className="mt-3 space-y-1">
+                        <p className="text-[11px] text-slate-500">
+                          {post.author} &middot; {formatDate(post.date)}
+                          {post.updated ? ` · Updated ${formatDate(post.updated)}` : ""}
+                        </p>
+                        <div className="flex items-center justify-between">
+                          <span className="text-xs text-slate-600 flex items-center gap-1">
+                            <Clock className="h-3 w-3" />{post.readTime} min
+                          </span>
+                          <span className="flex items-center gap-0.5 text-xs font-semibold text-indigo-400 group-hover:text-indigo-300 transition-colors">
+                            Read <ArrowUpRight className="h-3 w-3" />
+                          </span>
+                        </div>
                       </div>
                     </div>
                   </Link>

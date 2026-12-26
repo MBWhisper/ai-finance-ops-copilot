@@ -62,6 +62,8 @@ function estimateReadTime(content: string): number {
 export type Post = {
   title: string
   date: string
+  updated?: string
+  author: string
   tag: string
   excerpt: string
   href: string
@@ -69,6 +71,8 @@ export type Post = {
   cover: string
   readTime: number
 }
+
+const AUTHOR = "Mo, Founder"
 
 function getPosts(): Post[] {
   const postsDir = path.join(process.cwd(), "src/app/(marketing)/blog/_posts")
@@ -80,6 +84,8 @@ function getPosts(): Post[] {
     return {
       title: data.title as string,
       date: data.date as string,
+      updated: data.updated ? (data.updated as string) : undefined,
+      author: AUTHOR,
       tag: (data.tags?.[0] ?? "saas") as string,
       excerpt: data.description as string,
       href: `/blog/${slug}`,

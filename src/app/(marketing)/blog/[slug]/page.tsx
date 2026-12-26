@@ -112,7 +112,8 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
 
   const formatDate = (d: string) =>
     new Date(d).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
-  const readTime = Math.max(1, Math.round(mdxContent.split(/\s+/).length / 200))
+  // Same formula as the blog index so cards and article pages never disagree.
+  const readTime = Math.max(1, Math.ceil(mdxContent.split(/\s+/).length / 200))
 
   return (
     <div className="min-h-screen bg-gray-950 text-gray-100">
@@ -126,7 +127,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
             datePublished: frontmatter.date,
             dateModified: frontmatter.updated || frontmatter.date,
             image: coverUrl,
-            author: { "@type": "Person", name: "Mo" },
+            author: { "@type": "Person", name: "Mo, Founder" },
             publisher: { "@type": "Organization", name: "AI Finance Ops", url: "https://aifinanceops.app", logo: { "@type": "ImageObject", url: "https://aifinanceops.app/favicon.svg", width: 32, height: 32 } },
             mainEntityOfPage: { "@type": "WebPage", "@id": `https://aifinanceops.app/blog/${slug}` },
           }),
@@ -144,7 +145,11 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                 {tag.replace(/-/g, ' ')}
               </span>
             ))}
-            <span className="text-xs text-slate-500">{formatDate(frontmatter.date)}</span>
+            <span className="text-xs text-slate-300 font-medium">By Mo, Founder</span>
+            <span className="text-xs text-slate-500">&middot; Published {formatDate(frontmatter.date)}</span>
+            {frontmatter.updated && (
+              <span className="text-xs text-slate-500">&middot; Updated {formatDate(frontmatter.updated)}</span>
+            )}
             <span className="text-xs text-slate-500">&middot; {readTime} min read</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-4 leading-tight">{frontmatter.title}</h1>
