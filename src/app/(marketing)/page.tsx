@@ -21,7 +21,6 @@ export const metadata: Metadata = {
     title: 'AI Finance Ops — SaaS Financial Dashboard & AI Copilot',
     description: 'Free SaaS financial dashboard for founders. Track MRR, ARR, churn, runway, and cash flow in real time.',
     images: ['https://aifinanceops.app/og-image.png'],
-    creator: '@MbtechE80106',
   },
 }
 import { OptimizedImage } from "@/components/OptimizedImage"
@@ -368,11 +367,6 @@ export default function LandingPage() {
                   <h3 className="text-xl font-bold text-white text-center">Mo</h3>
                   <p className="text-sm text-gray-400 text-center">System Architect & SaaS Builder</p>
                   <p className="text-xs text-gray-400 text-center mt-1">📍 Agadir, Morocco 🇲🇦</p>
-                  <div className="flex gap-3 mt-4">
-                    <a href="https://www.linkedin.com/in/mo-systemarchitect" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-emerald-400 transition-colors text-sm">💼 LinkedIn</a>
-                    <a href="https://www.youtube.com/@AIKnowlidgi" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-emerald-400 transition-colors text-sm">▶️ YouTube</a>
-                    <a href="https://twitter.com/MbtechE80106" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-emerald-400 transition-colors text-sm">🐦 X</a>
-                  </div>
                 </div>
               </ScrollReveal>
 
@@ -397,12 +391,7 @@ export default function LandingPage() {
                   <p className="text-sm text-gray-400">
                     AI Finance Ops tracks real MRR data for founders who are tired of spreadsheets.
                   </p>
-                  <div className="flex items-center gap-3 pt-2">
-                    <span className="text-xs text-gray-400">Follow the journey:</span>
-                    <a href="https://www.linkedin.com/in/mo-systemarchitect" target="_blank" rel="noopener noreferrer" className="text-xs text-emerald-400 hover:text-emerald-300 transition-colors">LinkedIn</a>
-                    <span className="text-gray-700">·</span>
-                    <a href="https://www.youtube.com/@AIKnowlidgi" target="_blank" rel="noopener noreferrer" className="text-xs text-emerald-400 hover:text-emerald-300 transition-colors">YouTube</a>
-                    <span className="text-gray-700">·</span>
+                  <div className="pt-2">
                     <Link href="/about" className="text-xs text-emerald-400 hover:text-emerald-300 transition-colors">Full story →</Link>
                   </div>
                 </div>

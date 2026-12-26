@@ -64,7 +64,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title: `${frontmatter.title} | AI Finance Ops`,
       description: frontmatter.description,
       images: [coverUrl],
-      creator: '@MbtechE80106',
     },
   }
 }

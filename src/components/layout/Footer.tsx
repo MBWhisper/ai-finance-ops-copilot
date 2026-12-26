@@ -66,16 +66,6 @@ export function Footer() {
               <Link href="/privacy" className="text-xs text-gray-400 hover:text-white transition-colors">Privacy Policy</Link>
               <Link href="/privacy#cookies" className="text-xs text-gray-400 hover:text-white transition-colors">Cookie Policy</Link>
               <Link href="/terms" className="text-xs text-gray-400 hover:text-white transition-colors">Terms of Service</Link>
-              <a href="https://www.linkedin.com/in/mo-systemarchitect" target="_blank" rel="noopener noreferrer" className="text-xs text-gray-400 hover:text-white transition-colors">LinkedIn</a>
-              <a href="https://twitter.com/MbtechE80106" target="_blank" rel="noopener noreferrer" className="text-xs text-gray-400 hover:text-white transition-colors">Twitter / X</a>
-            </div>
-          </div>
-          <div>
-            <p className="text-xs text-gray-400 mb-3">Follow Mo</p>
-            <div className="flex flex-wrap gap-4">
-              <a href="https://www.youtube.com/@AIKnowlidgi" target="_blank" rel="noopener noreferrer" className="text-xs text-gray-400 hover:text-white transition-colors">▶ YouTube</a>
-              <a href="https://www.tiktok.com/@aiknowleedge" target="_blank" rel="noopener noreferrer" className="text-xs text-gray-400 hover:text-white transition-colors">🎵 TikTok</a>
-              <a href="https://www.instagram.com/aiknowleedge" target="_blank" rel="noopener noreferrer" className="text-xs text-gray-400 hover:text-white transition-colors">📸 Instagram</a>
             </div>
           </div>
         </div>

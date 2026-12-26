@@ -20,7 +20,6 @@ export const metadata: Metadata = {
     title: 'About Mo — Founder of AI Finance Ops',
     description: 'The bootstrapped founder who built AI Finance Ops from Morocco.',
     images: ['https://aifinanceops.app/og-image.png'],
-    creator: '@MbtechE80106',
   },
 }
 
@@ -245,27 +244,6 @@ export default function AboutPage() {
             </Link>
           </div>
 
-          {/* Social Links */}
-          <div className="flex flex-wrap items-center justify-center gap-3 mt-10">
-            {[
-              { label: "LinkedIn", href: "https://www.linkedin.com/in/mo-systemarchitect" },
-              { label: "YouTube", href: "https://www.youtube.com/@AIKnowlidgi" },
-              { label: "Twitter / X", href: "https://twitter.com/MbtechE80106" },
-              { label: "Instagram", href: "https://www.instagram.com/aiknowleedge" },
-              { label: "TikTok", href: "https://www.tiktok.com/@aiknowleedge" },
-              { label: "Facebook", href: "https://www.facebook.com/opsssimoo" },
-            ].map((link) => (
-              <a
-                key={link.label}
-                href={link.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-sm text-gray-500 hover:text-white border border-gray-800 hover:border-gray-600 rounded-full px-4 py-2 transition-colors"
-              >
-                {link.label}
-              </a>
-            ))}
-          </div>
         </div>
       </section>
 

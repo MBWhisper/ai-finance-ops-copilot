@@ -19,7 +19,6 @@ export const metadata: Metadata = {
     title: "SaaS Finance Blog | AI Finance Ops",
     description: "MRR guides, churn playbooks, and financial clarity for founders.",
     images: ["https://aifinanceops.app/og-image.png"],
-    creator: '@MbtechE80106',
   },
 }
 

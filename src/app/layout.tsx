@@ -65,8 +65,6 @@ export const metadata: Metadata = {
     title: 'AI Finance Ops — SaaS Financial Dashboard & AI Copilot',
     description: 'Free SaaS financial dashboard for founders. Track MRR, ARR, churn, runway, and cash flow in real time.',
     images: [`${SITE_URL}/og-image.png`],
-    creator: '@MbtechE80106',
-    site: '@MbtechE80106',
   },
   robots: {
     index: true,
@@ -212,11 +210,6 @@ export default function RootLayout({
                 jobTitle: 'Founder & CEO',
                 url: `${SITE_URL}/about`,
               },
-              sameAs: [
-                'https://www.linkedin.com/in/mo-systemarchitect',
-                'https://www.youtube.com/@AIKnowlidgi',
-                'https://twitter.com/MbtechE80106',
-              ],
             }),
           }}
         />

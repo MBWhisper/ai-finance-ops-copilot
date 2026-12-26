@@ -125,9 +125,6 @@ Annual billing saves 20%. Plan data lives in `src/lib/plan-config.ts`. Free does
 Built by **Mo** — a full-stack developer and SaaS founder from Morocco 🇲🇦.
 
 - 🌐 [aifinanceops.app](https://aifinanceops.app)
-- 💼 [LinkedIn](https://www.linkedin.com/in/mo-systemarchitect)
-- 🐦 [Twitter / X](https://twitter.com/MbtechE80106)
-- ▶️ [YouTube](https://www.youtube.com/@AIKnowlidgi)
 
 ---
 
