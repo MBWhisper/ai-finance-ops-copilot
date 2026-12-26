@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/blog`,                          lastModified: new Date(), changeFrequency: 'daily',   priority: 0.9 },
     { url: `${BASE}/about`,                         lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${BASE}/terms`,                         lastModified: new Date(), changeFrequency: 'yearly',  priority: 0.3 },
+    { url: `${BASE}/contact`,                       lastModified: new Date(), changeFrequency: 'yearly',  priority: 0.3 },
     { url: `${BASE}/baremetrics-alternative`,       lastModified: new Date(), changeFrequency: 'monthly', priority: 0.85 },
     // Free Tools (high search intent)
     { url: `${BASE}/runway-calculator`,             lastModified: new Date(), changeFrequency: 'monthly', priority: 0.95 },

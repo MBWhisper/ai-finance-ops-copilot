@@ -61,7 +61,7 @@ export function Footer() {
             <p className="text-xs text-gray-400 mb-3">Company</p>
             <div className="flex flex-wrap gap-4">
               <Link href="/about" className="text-xs text-gray-400 hover:text-white transition-colors">About</Link>
-              <a href="mailto:hello@aifinanceops.app" className="text-xs text-gray-400 hover:text-white transition-colors">Contact</a>
+              <Link href="/contact" className="text-xs text-gray-400 hover:text-white transition-colors">Contact</Link>
               <a href="mailto:hello@aifinanceops.app" className="text-xs text-gray-400 hover:text-white transition-colors">Support</a>
               <Link href="/privacy" className="text-xs text-gray-400 hover:text-white transition-colors">Privacy Policy</Link>
               <Link href="/privacy#cookies" className="text-xs text-gray-400 hover:text-white transition-colors">Cookie Policy</Link>

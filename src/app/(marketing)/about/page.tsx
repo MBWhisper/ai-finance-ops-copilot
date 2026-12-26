@@ -170,14 +170,14 @@ export default function AboutPage() {
           <div className="relative pl-8 space-y-8">
             <div className="absolute left-[7px] top-2 bottom-2 w-px bg-gray-800" />
             {[
-              { year: "Day 1", title: "The Frustration Point", desc: "Another Monday morning lost to spreadsheet chaos. Decided enough was enough." },
-              { year: "Week 1", title: "First Working Prototype", desc: "Basic dashboard: MRR, ARR, cash flow. Connected to Stripe. Finally — answers in seconds." },
-              { year: "Week 3", title: "Shared With Friends", desc: "Sent to 5 founder friends. All 5 said 'I need this.' Product validation achieved." },
-              { year: "Today", title: "Public Launch", desc: "AI Finance Ops is live. Built for every founder who deserves better than spreadsheets." },
+              { step: "Day 1", title: "The Frustration Point", desc: "Another Monday morning lost to spreadsheet chaos. Decided enough was enough." },
+              { step: "Week 1", title: "First Working Prototype", desc: "Basic dashboard: MRR, ARR, cash flow. Connected to Stripe. Finally — answers in seconds." },
+              { step: "Week 3", title: "Shared With Friends", desc: "Sent to 5 founder friends. All 5 said 'I need this.' Product validation achieved." },
+              { step: "Today", title: "Public Launch", desc: "AI Finance Ops is live. Built for every founder who deserves better than spreadsheets." },
             ].map((item) => (
-              <div key={item.year} className="relative">
+              <div key={item.step} className="relative">
                 <div className="absolute -left-8 top-1.5 h-[9px] w-[9px] rounded-full bg-emerald-500 border-2 border-gray-950" />
-                <div className="text-xs font-semibold text-emerald-400 uppercase tracking-widest mb-1">{item.year}</div>
+                <div className="text-xs font-semibold text-emerald-400 uppercase tracking-widest mb-1">{item.step}</div>
                 <div className="text-base font-semibold text-white mb-1">{item.title}</div>
                 <div className="text-sm text-gray-500 max-w-sm">{item.desc}</div>
               </div>
