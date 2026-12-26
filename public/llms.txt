@@ -10,6 +10,9 @@
 - [Register](https://aifinanceops.app/register): Create a free account and connect Stripe.
 - [Login](https://aifinanceops.app/login): Sign in to your AI Finance Ops dashboard.
 - [About](https://aifinanceops.app/about): Company background, mission, and founding story.
+- [Contact](https://aifinanceops.app/contact): Get in touch with the team.
+- [Terms of Service](https://aifinanceops.app/terms): Terms governing use of the service.
+- [Privacy Policy](https://aifinanceops.app/privacy): How we handle your data and cookies.
 
 ## Free SaaS Finance Tools
 
@@ -58,5 +61,5 @@
 
 ## Contact & Support
 
-- Support: support@aifinanceops.app
+- Support: hello@aifinanceops.app
 - Website: https://aifinanceops.app

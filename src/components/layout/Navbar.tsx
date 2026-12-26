@@ -56,9 +56,9 @@ export function Navbar() {
         aria-hidden={announcementDismissed}
       >
         <span className="inline-flex items-center gap-1">
-          AI Finance Ops is live &mdash; early adopters get 50% off their first 3 months.{" "}
+          AI Finance Ops is live &mdash; connect Stripe and start free.{" "}
           <Link href="/register" className="font-bold underline underline-offset-2 hover:no-underline">
-            Claim the launch offer
+            Start free
           </Link>
         </span>
         <button

@@ -26,7 +26,7 @@ export function PhoneMockupPreview() {
                 <span className="text-emerald-400">Always up to date.</span>
               </h2>
               <p className="text-gray-400 text-base mb-8 leading-relaxed">
-                Connect PayPal + your bank in 60 seconds.
+                Connect Stripe in 60 seconds.
                 AI Finance Ops tracks your MRR, cash flow,
                 and runway — automatically.
               </p>

@@ -1,7 +1,7 @@
 "use client"
 
-import { useEffect, useState, useCallback, useRef } from "react"
-import { ChevronDown, ChevronUp, ArrowUp, Star, Quote } from "lucide-react"
+import { useEffect, useState, useCallback } from "react"
+import { ChevronDown, ChevronUp, ArrowUp } from "lucide-react"
 
 /* ─── Shared IntersectionObserver for all ScrollReveal instances ─── */
 let sharedObserver: IntersectionObserver | null = null
@@ -108,73 +108,6 @@ export function FaqAccordion() {
           </div>
         </div>
       ))}
-    </div>
-  )
-}
-
-/* ─── Testimonial Carousel ─── */
-const testimonials = [
-  {
-    quote: "I was spending 6 hours a month building MRR reports in Sheets. Now I open AI Finance Ops and it's all there. Game changer.",
-    name: "Rami Al-Hassan",
-    role: "Founder @ InvoiceFlow"
-  },
-  {
-    quote: "Baremetrics was too expensive for features I don't need. AI Finance Ops gives me everything I actually use — for free.",
-    name: "Tomas Novak",
-    role: "Co-founder @ PingDesk"
-  },
-  {
-    quote: "The 90-day cash flow forecast changed how I make decisions. I can see a churn problem coming 8 weeks before it hits.",
-    name: "Layla Okonkwo",
-    role: "CEO @ Trackr.io"
-  },
-]
-
-export function TestimonialCarousel() {
-  const [active, setActive] = useState(0)
-  const [isPaused, setIsPaused] = useState(false)
-  const timerRef = useRef<ReturnType<typeof setInterval>>(null)
-
-  useEffect(() => {
-    if (isPaused) {
-      if (timerRef.current) clearInterval(timerRef.current)
-      return
-    }
-    timerRef.current = setInterval(() => setActive((a) => (a + 1) % testimonials.length), 4000)
-    return () => { if (timerRef.current) clearInterval(timerRef.current) }
-  }, [isPaused])
-
-  const t = testimonials[active]
-
-  return (
-    <div
-      className="relative rounded-2xl border border-gray-800 bg-gray-900/50 p-8 md:p-10 min-h-[240px]"
-      onMouseEnter={() => setIsPaused(true)}
-      onMouseLeave={() => setIsPaused(false)}
-    >
-      <div className="mb-4 flex gap-1" aria-hidden="true">
-        {[...Array(5)].map((_, i) => <Star key={i} className="h-5 w-5 fill-amber-500 text-amber-500" aria-hidden="true" />)}
-      </div>
-      <Quote aria-hidden="true" className="mb-4 h-8 w-8 text-gray-600" />
-      <p className="text-gray-200 text-lg leading-relaxed mb-6 transition-opacity duration-300">&ldquo;{t.quote}&rdquo;</p>
-      <div>
-        <p className="text-sm font-semibold text-white">{t.name}</p>
-        <p className="text-xs text-gray-400">{t.role}</p>
-      </div>
-
-      <div className="flex justify-center gap-2 mt-8" role="tablist" aria-label="Testimonials navigation">
-        {testimonials.map((_, i) => (
-          <button
-            key={i}
-            role="tab"
-            aria-selected={i === active}
-            onClick={() => setActive(i)}
-            className={`h-2 rounded-full transition-all duration-300 ${i === active ? "w-8 bg-emerald-500" : "w-2 bg-gray-700 hover:bg-gray-600"}`}
-            aria-label={`Go to testimonial ${i + 1}`}
-          />
-        ))}
-      </div>
     </div>
   )
 }

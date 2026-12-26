@@ -103,10 +103,7 @@ export async function sendTrialExpired(user: UserInfo) {
         <div style="font-size: 32px; margin-bottom: 16px;">😢</div>
         <h1 style="color: #111; font-size: 24px; margin-bottom: 8px;">Your trial has ended, ${name}</h1>
         <p style="color: #555; line-height: 1.6; margin-bottom: 24px;">
-          Your 14-day free trial of AI Finance Ops has ended. But it's not too late — upgrade today and get <strong>20% off</strong> your first 3 months.
-        </p>
-        <p style="color: #555; line-height: 1.6; margin-bottom: 24px;">
-          Use code: <strong style="background: #f3f4f6; padding: 4px 8px; border-radius: 4px;">WELCOME20</strong>
+          Your 14-day free trial of AI Finance Ops has ended. You can upgrade to keep your dashboard, forecasts, and AR management active — or stay on the free plan.
         </p>
         <a href="${process.env.NEXT_PUBLIC_APP_URL}/dashboard/settings/billing" style="display: inline-block; background: #10b981; color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; margin-bottom: 24px;">
           Upgrade with 20% Off →

@@ -82,25 +82,6 @@ const PLANS = PLAN_LIST.map((plan) => ({
   href: plan.price === 0 ? '/register' : `/register?plan=${plan.slug}`,
 }))
 
-const TESTIMONIALS = [
-  {
-    quote:
-      'I replaced Baremetrics with AI Finance Ops and saved $150/mo. The MRR dashboard is cleaner and the AI forecasts are scarily accurate.',
-    name: 'Alex R.',
-    role: 'Founder, SaaS tool — $12k MRR',
-  },
-  {
-    quote: 'Finally an MRR dashboard that does not require a data team. Setup took 4 minutes.',
-    name: 'Maria S.',
-    role: 'Solo founder — $4k MRR',
-  },
-  {
-    quote: 'The churn alerts alone saved me two customers last month. Absolute no-brainer.',
-    name: 'Tom K.',
-    role: 'Co-founder, B2B SaaS',
-  },
-]
-
 export default function StripeMRRDashboardPage() {
   return (
     <main className="min-h-screen bg-[#0d0f12] text-white">
@@ -217,29 +198,6 @@ export default function StripeMRRDashboardPage() {
                   {plan.cta}
                 </Link>
               </div>
-            ))}
-          </div>
-          <p className="mt-6 text-center text-xs text-gray-500">
-            50% off your first 3 months — code{' '}
-            <code className="rounded bg-white/8 px-1.5 py-0.5 font-mono">LAUNCH50</code>
-          </p>
-        </div>
-      </section>
-
-      <section className="px-4 sm:px-6 py-16 sm:py-20">
-        <div className="mx-auto max-w-5xl">
-          <h2 className="text-2xl sm:text-3xl font-bold mb-10 sm:mb-14">Loved by founders</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
-            {TESTIMONIALS.map((t) => (
-              <figure key={t.name} className="rounded-2xl border border-white/8 bg-white/[0.02] p-5 sm:p-6">
-                <blockquote>
-                  <p className="text-gray-300 text-sm leading-relaxed mb-4">&ldquo;{t.quote}&rdquo;</p>
-                </blockquote>
-                <figcaption>
-                  <div className="text-sm font-semibold">{t.name}</div>
-                  <div className="text-xs text-gray-500">{t.role}</div>
-                </figcaption>
-              </figure>
             ))}
           </div>
         </div>

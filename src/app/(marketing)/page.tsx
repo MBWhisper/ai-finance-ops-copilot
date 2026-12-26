@@ -38,7 +38,6 @@ import {
   ProblemSection,
   ComparisonTableSection,
   PricingSection,
-  TestimonialsSection,
   FAQSection,
 } from "@/components/home/LandingSections"
 
@@ -416,10 +415,6 @@ export default function LandingPage() {
           <PricingSection />
         </Suspense>
 
-        <Suspense fallback={<div className="h-64 animate-pulse bg-gray-900/50" />}>
-          <TestimonialsSection />
-        </Suspense>
-
         <WhyFoundersSwitch />
 
         <Suspense fallback={<div className="h-48 animate-pulse bg-gray-900/50" />}>
@@ -451,16 +446,16 @@ export default function LandingPage() {
             </div>
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4 xl:grid-cols-5">
               {[
-                { title: "How to Calculate Burn Rate", desc: "Formula + 2026 benchmarks by stage. Fix high burn fast.", href: "/blog/how-to-calculate-burn-rate", img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=340&fit=crop" },
-                { title: "LTV:CAC Ratio for SaaS", desc: "Calculate LTV and CAC correctly. 2026 benchmarks included.", href: "/blog/ltv-cac-ratio-saas", img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=340&fit=crop" },
-                { title: "Startup Runway Calculator", desc: "Months of cash left + how to extend with pricing tweaks.", href: "/blog/startup-runway-calculator", img: "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&h=340&fit=crop" },
-                { title: "SaaS MRR Dashboard", desc: "Track MRR from Stripe automatically — no spreadsheet chaos.", href: "/blog/saas-mrr-dashboard", img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=340&fit=crop" },
-                { title: "How to Reduce Churn Rate", desc: "5 actionable tactics: activation, exit surveys, annual discounts.", href: "/blog/how-to-reduce-saas-churn", img: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=340&fit=crop" },
-                { title: "SaaS Pricing Models Compared", desc: "Per-seat vs usage vs flat vs hybrid — which fits your stage.", href: "/blog/saas-pricing-models-comparison", img: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=340&fit=crop" },
-                { title: "What Is Net New MRR?", desc: "Formula + 5 components: New, Expansion, Contraction, Churned, Reactivation.", href: "/blog/what-is-net-new-mrr", img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=340&fit=crop" },
-                { title: "ARR vs MRR: Difference & Conversion", desc: "When to use ARR for investors vs MRR for internal growth tracking.", href: "/blog/arr-vs-mrr-difference", img: "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&h=340&fit=crop" },
-                { title: "SaaS Cohort Analysis Guide", desc: "Build retention curves by signup month and fix activation gaps.", href: "/blog/saas-cohort-analysis-guide", img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=340&fit=crop" },
-                { title: "How to Calculate Customer LTV", desc: "LTV formula + common mistakes (gross vs net, ignoring churn).", href: "/blog/how-to-calculate-customer-lifetime-value-saas", img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=340&fit=crop" },
+                { title: "How to Calculate SaaS MRR", desc: "The complete formula, worked examples, and common mistakes to avoid.", href: "/blog/how-to-calculate-saas-mrr", img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=340&fit=crop" },
+                { title: "SaaS Churn Rate Guide", desc: "Customer vs revenue churn, benchmarks, and how to reduce both.", href: "/blog/saas-churn-rate-guide", img: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=340&fit=crop" },
+                { title: "What Is a Good MRR Growth Rate?", desc: "Growth benchmarks by stage and what to fix when you fall below them.", href: "/blog/what-is-good-mrr-growth-rate", img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=340&fit=crop" },
+                { title: "SaaS Annual Recurring Revenue Formula", desc: "How to calculate ARR correctly from monthly and annual plans.", href: "/blog/saas-annual-recurring-revenue-formula", img: "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&h=340&fit=crop" },
+                { title: "SaaS Burn Rate Guide", desc: "Gross vs net burn, runway math, and how to extend your cash.", href: "/blog/saas-burn-rate-guide", img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=340&fit=crop" },
+                { title: "SaaS Cash Flow Management", desc: "Build a cash-flow forecast and avoid surprises before they hit.", href: "/blog/saas-cash-flow-management", img: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=340&fit=crop" },
+                { title: "Net Revenue Retention for SaaS", desc: "Why NRR matters to investors and how expansion offsets churn.", href: "/blog/net-revenue-retention-saas", img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=340&fit=crop" },
+                { title: "SaaS Unit Economics Guide", desc: "CAC, LTV, payback period, and gross margin explained.", href: "/blog/saas-unit-economics-guide", img: "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&h=340&fit=crop" },
+                { title: "How to Build a SaaS Financial Model", desc: "From revenue assumptions to a founder-friendly forecast.", href: "/blog/how-to-build-saas-financial-model", img: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=340&fit=crop" },
+                { title: "How to Track MRR Without Stripe", desc: "Manual and CSV workflows for PayPal, Gumroad and other processors.", href: "/blog/how-to-track-mrr-without-stripe", img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=340&fit=crop" },
               ].map((item) => (
                 <Link key={item.href} href={item.href} className="group rounded-2xl border border-gray-800 bg-gray-900/50 overflow-hidden hover:border-emerald-500/40 transition-all backdrop-blur-sm">
                   <div className="aspect-video overflow-hidden">

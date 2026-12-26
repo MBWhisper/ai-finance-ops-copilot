@@ -304,7 +304,7 @@ export default function SaasCashFlowForecastPage() {
         <div className="mx-auto max-w-2xl flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
           <div>
             <h2 className="text-xl sm:text-2xl font-bold mb-1">Know your runway. Plan your growth.</h2>
-            <p className="text-gray-400 text-sm">Free plan. Connect Stripe in 60 seconds. Use code <code className="rounded bg-white/8 px-1.5 py-0.5 font-mono">LAUNCH50</code> for 50% off.</p>
+            <p className="text-gray-400 text-sm">Free plan. Connect Stripe in 60 seconds. No credit card required.</p>
           </div>
           <Link href="/register" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-3.5 text-sm font-semibold text-black hover:bg-gray-100 active:bg-gray-200 transition-colors min-h-[44px] shrink-0">Get Started Free</Link>
         </div>

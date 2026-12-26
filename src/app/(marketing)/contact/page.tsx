@@ -45,7 +45,7 @@ export default function ContactPage() {
           <Clock className="h-5 w-5 text-emerald-400 shrink-0 mt-0.5" />
           <div>
             <p className="text-sm font-semibold text-white">Expected reply time</p>
-            <p className="text-sm text-gray-400">Within 2 business days <em className="text-gray-500">(placeholder — owner to confirm)</em></p>
+            <p className="text-sm text-gray-400">Within 2 business days</p>
           </div>
         </div>
       </div>

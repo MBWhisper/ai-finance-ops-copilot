@@ -63,12 +63,14 @@ export default function PrivacyPage() {
 
         <div>
           <h2 className="text-xl font-semibold mb-2">4. Data Sharing</h2>
-          <p>We share data only with essential service providers:</p>
+          <p>We share data only with the service providers listed below, and never sell your personal or financial data:</p>
           <ul className="list-disc pl-5 space-y-1 mt-2">
             <li><strong>Stripe</strong> — billing data retrieval and payment processing (<a href="https://stripe.com/privacy" className="underline" target="_blank" rel="noopener noreferrer">stripe.com/privacy</a>)</li>
             <li><strong>Supabase</strong> — encrypted database storage</li>
             <li><strong>Vercel</strong> — hosting</li>
             <li><strong>Sentry</strong> — anonymized error monitoring</li>
+            <li><strong>Google Analytics / Google AdSense</strong> — optional analytics and advertising, only when you accept non-essential cookies (see §9)</li>
+            <li><strong>Affiliate partners</strong> — clicking a recommended-tool link sends you to that partner&apos;s site, which may record the referral</li>
           </ul>
           <p className="mt-2">
             <strong>Coming soon / not yet available:</strong> Plaid (bank account connectivity), PayPal (transaction data) and LemonSqueezy (payment processing). These integrations are not active today, so we do not share data with them.

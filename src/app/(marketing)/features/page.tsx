@@ -56,7 +56,7 @@ const FEATURES = [
     icon: '💳',
     title: 'Multi-processor Support',
     description:
-      'Connect Stripe, LemonSqueezy, and PayPal. All revenue sources are unified into a single dashboard — no more switching between tabs.',
+      'Connect Stripe today for a unified revenue dashboard. PayPal and LemonSqueezy integrations are coming soon.',
   },
   {
     icon: '🤖',

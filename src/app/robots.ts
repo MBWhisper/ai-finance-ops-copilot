@@ -24,25 +24,7 @@ export default function robots(): MetadataRoute.Robots {
           '/calculators',
         ],
       },
-      {
-        // Block AI training crawlers
-        userAgent: [
-          'GPTBot',
-          'ChatGPT-User',
-          'Google-Extended',
-          'CCBot',
-          'anthropic-ai',
-          'ClaudeBot',
-          'Omgilibot',
-          'FacebookBot',
-        ],
-        disallow: '/',
-      },
     ],
     sitemap: 'https://aifinanceops.app/sitemap.xml',
   }
 }
-
-export const sitemap: MetadataRoute.Sitemap = [
-  { url: 'https://aifinanceops.app/feed.xml', lastModified: new Date() },
-]
