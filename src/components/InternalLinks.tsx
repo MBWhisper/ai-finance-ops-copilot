@@ -30,6 +30,9 @@ const allBlogPosts: LinkItem[] = [
   { href: "/blog/saas-financial-metrics-founders",  label: "SaaS Financial Metrics Guide",          description: "The 12 metrics every SaaS founder must track",            emoji: "📖" },
   { href: "/blog/saas-cash-flow-forecast",          label: "90-Day Cash Flow Forecast",             description: "How to forecast SaaS cash flow for 90 days",          emoji: "📖" },
   { href: "/blog/startup-runway-calculator",         label: "SaaS Runway Guide",                     description: "How to calculate and extend your startup runway",      emoji: "📖" },
+  { href: "/blog/what-is-net-new-mrr",               label: "Net New MRR Explained",                 description: "Formula and all five MRR movement components",        emoji: "📖" },
+  { href: "/blog/arr-vs-mrr-difference",             label: "ARR vs MRR",                            description: "When to use each metric and how to convert",          emoji: "📖" },
+  { href: "/blog/ltv-cac-ratio-saas",                label: "LTV:CAC Ratio",                         description: "Calculate and improve SaaS unit economics",          emoji: "📖" },
 ]
 
 type Variant = "tools" | "comparisons" | "blog" | "mixed"

@@ -3,15 +3,54 @@ title: "What Is Net New MRR? Formula + Components Explained (2026)"
 description: "Net New MRR = New + Expansion - Contraction - Churned + Reactivation. Learn each component and how AI Finance Ops calculates them automatically from Stripe."
 date: "2026-10-13"
 slug: what-is-net-new-mrr
-author: "AI Finance Ops"
+author: "Mo, Founder"
 tags: ["mrr", "net-new", "formula", "components"]
 coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=630&fit=crop"
 ---
 
-Net New MRR is the only number that tells you if you are actually growing.
+Ending MRR tells you where you are; **Net New MRR** tells you whether you are moving forward and why. It is the single best number for diagnosing growth, because it separates money earned from new customers, money gained from existing ones, and money lost.
 
-Formula: New MRR + Expansion MRR - Contraction MRR - Churned MRR + Reactivation MRR.
+## The formula
 
-Most founders miss the contraction component — downgrades hide growth problems. Track all 5 automatically.
+```
+Net New MRR = New MRR + Expansion MRR + Reactivation MRR
+              − Contraction MRR − Churned MRR
+```
 
-Use the [MRR tracker](/mrr-tracker) for real-time decomposition.
+Each component has a precise meaning:
+
+| Component | What happened |
+|---|---|
+| **New MRR** | Brand-new paying customers in the period |
+| **Expansion MRR** | Existing customers upgraded, added seats, or increased usage |
+| **Reactivation MRR** | Previously cancelled customers came back |
+| **Contraction MRR** | Existing customers downgraded or reduced seats |
+| **Churned MRR** | Customers cancelled completely |
+
+**Worked example:** $2,000 new + $600 expansion + $100 reactivation − $300 contraction − $500 churned = **$1,900 Net New MRR**. If starting MRR was $10,000, ending MRR is $11,900.
+
+## Why decomposition matters
+
+Two companies can both add $1,900 of Net New MRR with completely different health:
+
+- Company A: $2,000 new, almost no expansion, $100 churn.
+- Company B: $500 new, $1,500 expansion, $100 churn.
+
+Company B is growing mostly from customers who already trust the product — usually a stronger signal than constantly replacing churned accounts. Conversely, high new MRR paired with high churned MRR is a leaky bucket: acquisition spend is masking a retention problem.
+
+## The component founders forget
+
+**Contraction** is the most commonly ignored line. Downgrades rarely show up as dramatic cancellation alerts, yet they quietly erode MRR month after month. Tracking contraction separately tells you whether your pricing tiers or product usage are failing for smaller accounts. See [SaaS pricing models compared](/blog/saas-pricing-models-comparison) for how tier design affects downgrades.
+
+## Tracking rules that keep the numbers honest
+
+- Use the **same MRR definition** across all five components, with annual contracts normalised to monthly.
+- Exclude one-time fees, refunds, and trials. See [how to calculate SaaS MRR](/blog/how-to-calculate-saas-mrr).
+- Assign each change to the period in which it took effect, not when the invoice was issued.
+- Review **Net New MRR as a percentage of starting MRR** alongside the raw dollar amount, so growth is comparable as the business scales.
+
+## Where it fits with other metrics
+
+Net New MRR feeds directly into [ARR](/blog/arr-vs-mrr-difference) and explains the revenue side of your [cash-flow forecast](/saas-cash-flow-forecast). For the retention view by signup month, see [cohort analysis](/blog/saas-cohort-analysis-guide).
+
+Use the [free MRR tracker](/mrr-tracker) for real-time decomposition from Stripe, or the [MRR calculator](/mrr-calculator) to model scenarios. Free includes MRR/ARR tracking and 30-day history; churn analytics and forecasting are paid features (see [pricing](/pricing)).

@@ -3,13 +3,44 @@ title: "Free SaaS Metrics Dashboard: Track MRR Without a Spreadsheet"
 description: "Why spreadsheets break at scale. How a free dashboard connects Stripe, calculates MRR/churn/runway, and gives you investor-ready charts in minutes."
 date: "2026-10-13"
 slug: saas-mrr-dashboard
-author: "AI Finance Ops"
+author: "Mo, Founder"
 tags: ["mrr-tracker", "dashboard", "stripe", "free-tool"]
 coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=630&fit=crop"
 ---
 
-Spreadsheets work until you have 50+ customers. Then formulas break silently.
+Spreadsheets are a fine first tool. They break quietly: a copied formula misses a row, an annual plan is counted as a single month, or a cancellation is forgotten. By the time the numbers look wrong, you may already have made a decision on them.
 
-A dashboard connects Stripe directly — no CSV exports, no manual updates. See MRR, new/expansion/churned, and net new in one screen.
+## Why a spreadsheet stops working
 
-Start with the [free MRR tracker](/mrr-tracker) — under 2 minutes, no credit card.
+1. **Manual exports go stale the moment you close the file.** MRR changes every day with new signups, upgrades, downgrades, and cancellations.
+2. **Annual plans are easy to miscount.** A $1,200 annual payment is $100/month of MRR, not $1,200 in one month. See [how to calculate SaaS MRR](/blog/how-to-calculate-saas-mrr).
+3. **Refunds, trials, and one-time fees distort totals.** They need explicit rules, not ad-hoc cell edits.
+4. **Decomposition gets hard.** Knowing your MRR is not enough; you need [new, expansion, contraction, churned and reactivation MRR](/blog/what-is-net-new-mrr) in one view.
+5. **No history you can trust.** Month-over-month comparisons depend on the same rule being applied every single time.
+
+## What a Stripe-connected dashboard gives you
+
+A dashboard reads your billing data through **read-only OAuth**: it can see subscriptions and invoices, but cannot charge customers or change anything in your Stripe account. That removes CSV exports entirely and applies the same calculation rules to every month.
+
+A useful MRR dashboard should show:
+
+- Current **MRR** and **ARR**, with the last 30 days of history
+- **MRR movement**: what was added, expanded, contracted, or churned
+- **Churn** and **LTV** once you move past the basics
+- **Runway and cash-flow forecast** on paid plans
+- A clear label on illustrative or sample data so you never mistake a demo for your real numbers
+
+## What is actually included in the Free plan
+
+Be careful with "free dashboard" claims. AI Finance Ops Free ($0/month) includes **up to 2 connected accounts, MRR/ARR tracking, 30-day history, and community support**. It does **not** include churn analytics, LTV, runway, or cash-flow forecasting — those are reasons to upgrade.
+
+- **Founder — $29/mo**: 1 workspace, KPI dashboard (MRR, ARR, churn), 30-day cash-flow forecast, single billing integration, email support.
+- **Growth — $79/mo**: 3 workspaces, everything in Founder, 90-day P50/P80/P95 forecast, multiple billing integrations, smart AR reminders, priority support.
+
+Annual billing saves 20%. Full details on [pricing](/pricing).
+
+## Getting started
+
+Connect Stripe, verify that the MRR shown matches your own calculation of active recurring subscriptions (annual plans normalised to monthly, trials and one-time fees excluded), and check the movement breakdown before trusting the trend line.
+
+You can try the [free MRR tracker](/mrr-tracker) or explore the [read-only live demo](/demo/overview) first. Stripe is the live integration today; PayPal and LemonSqueezy as customer-data integrations are coming soon.

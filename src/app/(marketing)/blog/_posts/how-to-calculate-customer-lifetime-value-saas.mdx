@@ -3,13 +3,52 @@ title: "How to Calculate Customer Lifetime Value (LTV) for SaaS"
 description: "LTV formula, average LTV by stage, and common mistakes (using gross instead of net, ignoring churn). Free template included."
 date: "2026-10-13"
 slug: how-to-calculate-customer-lifetime-value-saas
-author: "AI Finance Ops"
+author: "Mo, Founder"
 tags: ["ltv", "formula", "calculation", "free-template"]
 coverImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&h=630&fit=crop"
 ---
 
-LTV = (Average Monthly Revenue per Customer × Gross Margin %) / Monthly Churn Rate
+Customer Lifetime Value (LTV) estimates the gross profit you will earn from one customer before they cancel. It tells you how much you can afford to spend to acquire a customer, and whether your unit economics work at all.
 
-Common mistake: using gross revenue instead of net. Always use gross margin (after COGS and payment processing).
+## The standard SaaS LTV formula
 
-Calculate automatically with the [LTV calculator](/ltv-calculator).
+```
+LTV = (ARPU × Gross Margin) / Monthly Churn Rate
+```
+
+Where:
+
+- **ARPU** = average monthly revenue per paying customer (`MRR / active customers`).
+- **Gross Margin** = revenue minus the direct cost of serving that customer, divided by revenue (hosting, support, payment fees). Express it as a decimal, e.g. 0.80 for 80%.
+- **Monthly Churn Rate** = percentage of recurring revenue or customers lost in a month, as a decimal (0.03 for 3%).
+
+**Worked example:** ARPU $100, gross margin 80%, monthly churn 3%.
+
+```
+LTV = ($100 × 0.80) / 0.03 = $2,667
+```
+
+The inverse of churn (`1 / 0.03`) is the average lifetime in months — about 33 months here. That is why a small change in churn has a large effect on LTV.
+
+## Why gross margin matters
+
+A common mistake is using gross revenue instead of gross profit. A $100/month customer does not contribute $100 toward acquisition cost if hosting, payment processing, and support consume $20. Using margin makes LTV comparable with CAC, which is also a cost figure. If you ignore margin, you will overestimate how much you can spend on growth.
+
+## Revenue churn vs customer churn
+
+Use **revenue churn** when your plans vary widely in price, and **customer churn** when most customers pay similar amounts. Mixing the two distorts ARPU and lifetime. Expansion revenue complicates things further: when existing customers upgrade, simple LTV formulas understate the true value of a cohort. For that, track [Net Revenue Retention](/blog/net-revenue-retention-saas) alongside LTV.
+
+## Common mistakes
+
+- **Dividing by annual churn while using monthly ARPU** — units must match.
+- **Using a single blended churn rate** across very different customer segments.
+- **Ignoring gross margin** or treating one-time setup fees as recurring revenue.
+- **Trusting a 2-month churn sample** — short windows are noisy. Look at several months of data before making budget decisions.
+
+## Putting LTV to work
+
+Compare LTV with [CAC](/blog/ltv-cac-ratio-saas) to get the ratio investors examine, and check how long it takes to recover acquisition cost in cash. If LTV is healthy but churn is high, fixing [onboarding and retention](/blog/how-to-reduce-saas-churn) raises LTV faster than acquiring more customers.
+
+## Calculate it automatically
+
+Use the [LTV calculator](/ltv-calculator) to test how margin and churn change the result, or explore the [live demo dashboard](/demo/overview) to see how MRR, churn and LTV fit together. Track your real numbers from Stripe with AI Finance Ops — Free includes MRR/ARR tracking and 30-day history; LTV and churn analytics are paid features (see [pricing](/pricing)).

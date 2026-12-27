@@ -3,27 +3,76 @@ title: "How to Calculate Burn Rate: The Formula + Benchmark (2026)"
 description: "Calculate your SaaS burn rate in 3 steps: net burn, gross burn, and burn multiple. 2026 benchmarks by stage and how to fix high burn."
 date: "2026-10-13"
 slug: how-to-calculate-burn-rate
-author: "AI Finance Ops"
+author: "Mo, Founder"
 tags: ["burn-rate", "cash-flow", "metrics", "founders"]
 coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=630&fit=crop"
 ---
 
-Burn rate tells you how fast you are spending cash before revenue covers it.
+Burn rate tells you how fast cash is leaving the business before revenue covers it. It is the companion metric to [runway](/blog/startup-runway-calculator): burn is the speed, runway is the distance you can travel at that speed.
 
-## The Formula
+## Three numbers, three questions
 
-**Net Burn = Total Expenses - Revenue**
-**Gross Burn = Total Expenses (before revenue)**
-**Burn Multiple = Net Burn / Net New ARR**
+**1. Gross burn** — total monthly expenses before revenue:
 
-## 2026 Benchmarks
+```
+Gross Burn = Total Monthly Expenses
+```
 
-| Stage | Good Burn Multiple |
+Answers: *how expensive is it to run the company?*
+
+**2. Net burn** — expenses minus recurring revenue:
+
+```
+Net Burn = Total Monthly Expenses - Monthly Revenue
+```
+
+Answers: *how much cash do we actually lose each month?* If revenue exceeds expenses, net burn is negative — you are cash-flow positive.
+
+**3. Burn multiple** — cash burned per dollar of new ARR added:
+
+```
+Burn Multiple = Net Burn / Net New ARR
+```
+
+Answers: *are we buying growth efficiently?* For example, burning $24,000 in a quarter while adding $16,000 of Net New ARR gives a burn multiple of 1.5. See [Net New MRR](/blog/what-is-net-new-mrr) for how to calculate the revenue side consistently.
+
+## Common rules of thumb
+
+These are rough guidelines, not fixed standards — stage, margin, and funding conditions matter:
+
+| Stage | Common burn multiple range |
 |---|---|
-| Pre-seed | < 3.0 |
-| Seed | 1.5 - 2.5 |
-| Series A | 1.0 - 1.5 |
+| Pre-seed | under 3.0 while finding product-market fit |
+| Seed | 1.5 – 2.5 |
+| Series A | 1.0 – 1.5 |
 
-If your burn multiple is above 3, cut non-essential tools or raise a bridge round.
+## A worked example
 
-Track it automatically with [AI Finance Ops](/register).
+Cash on hand: $120,000. Monthly expenses: $25,000. Monthly recurring revenue: $13,000.
+
+```
+Gross Burn = $25,000
+Net Burn   = $25,000 - $13,000 = $12,000
+Runway     = $120,000 / $12,000 = 10 months
+```
+
+If you hire someone costing $6,000/month with no immediate revenue effect, net burn becomes $18,000 and runway drops to about 6.7 months. This is why every fixed hire should be evaluated against runway, not just against the budget for that month.
+
+## How to reduce burn without slowing growth
+
+1. **Audit recurring software** — unused seats and duplicate tools are the easiest savings.
+2. **Delay fixed commitments** until revenue covers them; prefer variable contractors for uncertain work.
+3. **Improve revenue per customer** — pricing tests and annual plans improve cash sooner than cuts. See [SaaS pricing models](/blog/saas-pricing-models-comparison).
+4. **Reduce churn** — lost revenue raises net burn every month. See [how to reduce churn](/blog/how-to-reduce-saas-churn).
+5. **Watch payment timing** — annual prepay changes cash flow even when MRR is unchanged; see [ARR vs MRR](/blog/arr-vs-mrr-difference).
+
+## Common mistakes
+
+- **Using gross burn to compute runway**, which understates how long cash lasts.
+- **Including one-time revenue** in the monthly figure, making burn look artificially low.
+- **Ignoring taxes and payroll liabilities** sitting in the bank account.
+- **Looking at a single month** instead of the trend — burn usually drifts up with hiring.
+
+## Track burn and runway
+
+Use the [runway calculator](/runway-calculator) for a quick snapshot and a [cash-flow forecast](/saas-cash-flow-forecast) for the forward-looking view. AI Finance Ops shows runway and cash-flow projections on paid plans alongside MRR from Stripe; Free includes MRR/ARR tracking and 30-day history. Explore the [live demo](/demo/overview) or see [pricing](/pricing).

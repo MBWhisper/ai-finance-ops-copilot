@@ -3,13 +3,69 @@ title: "Startup Runway Calculator: How Many Months of Cash Left?"
 description: "Calculate months of runway from current cash and burn rate. See how to extend runway with pricing, churn reduction, and feature cuts."
 date: "2026-10-13"
 slug: startup-runway-calculator
-author: "AI Finance Ops"
+author: "Mo, Founder"
 tags: ["runway", "cash-flow", "startup", "metrics"]
 coverImage: "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=1200&h=630&fit=crop"
 ---
 
-Runway = Cash / Monthly Burn.
+Runway answers one question every founder eventually asks: **how many months can we keep operating before the cash runs out?** It is simpler to calculate than a full cash-flow model, and far more useful than guessing from your bank balance.
 
-If your runway is under 6 months, act now: cut tools, raise, or accelerate revenue.
+## The runway formula
 
-Use the [runway calculator](/runway-calculator) to see exactly where you stand.
+```
+Runway (months) = Cash on hand / Net monthly burn
+```
+
+**Cash on hand** is the money you could actually spend: operating account balance plus short-term reserves, minus money already committed to payroll, taxes, or incoming obligations. Do not include unpaid invoices as cash.
+
+**Net monthly burn** is what leaves the business minus what comes in:
+
+```
+Net Burn = Total Monthly Expenses - Total Monthly Revenue
+```
+
+If expenses are $20,000 and recurring revenue is $12,000, your net burn is $8,000/month. With $64,000 in the bank, your runway is 8 months.
+
+## Gross burn vs net burn
+
+Founders often mix these up:
+
+- **Gross burn** = all expenses before revenue ($20,000 in the example above). Useful for understanding your cost base.
+- **Net burn** = expenses minus revenue ($8,000). This is the number that determines runway.
+
+If your revenue grows while costs stay flat, net burn shrinks automatically and runway extends even without cutting anything. That is why tracking revenue trend matters as much as tracking spend.
+
+## Step-by-step calculation
+
+1. List your real cash balance today (bank + payment processor balances, excluding funds held in reserve).
+2. Add up fixed monthly costs: salaries, rent, software, hosting, accounting.
+3. Add variable costs that recur: payment processing fees, support, contractors.
+4. Subtract recurring revenue from the previous month — not a projected number.
+5. Divide cash by net burn. If net burn is zero or negative, you are cash-flow positive and runway is not a constraint.
+6. Recalculate monthly, and again whenever you hire or change pricing.
+
+Our [runway calculator](/runway-calculator) walks through these inputs and gives you the number immediately.
+
+## What a healthy runway looks like
+
+There is no universal target, but the useful question is *what decision does the number force?* A short runway means you need to cut costs, raise, or accelerate revenue now — not next quarter. A long runway gives you room to test pricing and retention without panic.
+
+Remember that runway is a snapshot, not a forecast. If churn accelerates or a large annual renewal does not arrive, the real number can drop fast. For a forward-looking view, use a [cash-flow forecast](/saas-cash-flow-forecast) instead of a static division.
+
+## Four ways to extend runway
+
+1. **Cut non-essential spend first** — unused seats, overlapping tools, and contractors with no clear deliverable. This improves runway immediately without touching product quality.
+2. **Increase revenue from existing customers** — annual plans improve cash timing; reducing churn compounds every month. See [how to reduce churn](/blog/how-to-reduce-saas-churn).
+3. **Test a price increase on new cohorts** — existing customers do not have to be repriced overnight. See [SaaS pricing models compared](/blog/saas-pricing-models-comparison).
+4. **Delay fixed commitments** — hiring and annual contracts turn flexible costs into fixed burn.
+
+## Common mistakes
+
+- **Counting ARR as cash.** Annual recurring revenue is a run-rate metric, not money in the bank. See [ARR vs MRR](/blog/arr-vs-mrr-difference).
+- **Using gross burn** when calculating runway, which understates how long cash lasts.
+- **Ignoring payment timing.** Annual prepay and monthly billing produce very different cash curves at the same MRR.
+- **Forgetting taxes and payroll obligations** sitting in your account but already owed.
+
+## Track it automatically
+
+AI Finance Ops connects to Stripe and shows your runway and [cash-flow forecast](/demo/overview) alongside MRR and churn. Free includes MRR/ARR tracking and 30-day history; runway and cash-flow forecasting are paid features. See [pricing](/pricing) for plan details, or start with the [free MRR tracker](/mrr-tracker).

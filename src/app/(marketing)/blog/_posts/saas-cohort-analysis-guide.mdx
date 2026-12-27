@@ -3,13 +3,53 @@ title: "SaaS Cohort Analysis Guide: Retention by Acquisition Month"
 description: "How to build cohort retention tables for SaaS. Understand retention curves, identify when customers drop, and improve onboarding accordingly."
 date: "2026-10-13"
 slug: saas-cohort-analysis-guide
-author: "AI Finance Ops"
+author: "Mo, Founder"
 tags: ["cohort", "retention", "analysis", "metrics"]
 coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=630&fit=crop"
 ---
 
-Cohort analysis groups customers by signup month and tracks retention over time.
+Averages hide problems. If half your customers cancel in week one while the other half stay for years, a single "churn rate" tells you almost nothing. **Cohort analysis** fixes that by grouping customers by when they signed up and tracking each group separately over time.
 
-If your Month-3 retention is below 70%, the problem is onboarding — not pricing.
+## What is a cohort?
 
-Build cohorts automatically with [AI Finance Ops](/register) — Stripe integration pulls subscription dates for you.
+A cohort is a set of customers that share a starting event — usually their signup or first paid month. A January cohort includes everyone who started paying in January; a February cohort is tracked independently. Each cohort is then measured at Month 0, Month 1, Month 2, and so on.
+
+## Building a retention table
+
+| Cohort | Size | Month 0 | Month 1 | Month 2 | Month 3 |
+|---|---|---|---|---|---|
+| Jan | 40 | 100% | 85% | 78% | 72% |
+| Feb | 50 | 100% | 88% | 82% | — |
+| Mar | 45 | 100% | 91% | — | — |
+
+Read **across** a row to see how one group decays over time. Read **down** a column to see whether newer cohorts are improving. If Month 1 retention climbs from 85% to 91% across cohorts, your onboarding changes are working — even if overall churn has not caught up yet because old cohorts are still cancelling.
+
+## Revenue retention vs logo retention
+
+You can build cohorts for two different questions:
+
+- **Logo retention**: how many customers from the cohort are still active? Answers "are we keeping accounts?"
+- **Revenue (dollar) retention**: how much of that cohort's original MRR remains, including upgrades and downgrades? Answers "are we keeping or growing revenue?"
+
+Revenue retention can exceed 100% when expansion outpaces churn; logo retention never can. Track both — see [Net Revenue Retention](/blog/net-revenue-retention-saas).
+
+## How to interpret the curve
+
+Most SaaS products show a steep early drop, then a flatter long tail. That shape points to where to intervene:
+
+- **Drop in the first weeks** → onboarding, activation, or expectation mismatch. Look at [time-to-value](/blog/how-to-reduce-saas-churn).
+- **Steady decline every month** → ongoing value delivery, support, or competitive pressure.
+- **Sudden drop in one cohort** → a specific release, price change, or support incident that month.
+
+Compare cohorts from the same acquisition channel when possible; mixing paid and organic signups can hide which source brings customers who stay.
+
+## Common mistakes
+
+- **Comparing incomplete cohorts** (a cohort that has only existed for one month against one with six months of history).
+- **Using signup date instead of first paid date**, which mixes free trials with paying customers.
+- **Ignoring expansion**, which makes healthy accounts look like churn in logo-only tables.
+- **Drawing conclusions from tiny cohorts** — a few cancellations move percentages sharply.
+
+## Getting the data
+
+You need subscription start dates, cancellation dates, and revenue amounts by customer. Stripe already stores these; the hard part is slicing them consistently. AI Finance Ops reads that data via read-only Stripe OAuth — see the [live demo](/demo/overview) for the dashboard, and [MRR decomposition](/blog/what-is-net-new-mrr) for the related monthly view. Free includes MRR/ARR tracking and 30-day history; cohort and churn analytics are paid features (see [pricing](/pricing)).

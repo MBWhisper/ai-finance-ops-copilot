@@ -3,13 +3,46 @@ title: "ARR vs MRR: When to Use Each + How to Convert"
 description: "ARR = MRR × 12. Learn when investors want ARR vs MRR for internal tracking, and how to convert without errors."
 date: "2026-10-13"
 slug: arr-vs-mrr-difference
-author: "AI Finance Ops"
+author: "Mo, Founder"
 tags: ["arr", "mrr", "conversion", "investors"]
 coverImage: "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=1200&h=630&fit=crop"
 ---
 
-MRR tracks monthly momentum. ARR is MRR annualized for investor reporting.
+MRR and ARR are the same recurring revenue expressed on different time scales. Confusing them — or calculating them with different rules — is one of the fastest ways to lose credibility with investors.
 
-Key difference: ARR is not annual revenue — it is current MRR × 12, a projection based on your run rate.
+## The conversion
 
-Convert easily with the [ARR calculator](/arr-calculator) — enter MRR once, see growth and milestone timelines.
+```
+ARR = MRR × 12
+MRR = ARR / 12
+```
+
+If your MRR is $10,000, your ARR is $120,000. That does **not** mean you earned $120,000 last year. ARR is a **run rate**: what your current recurring revenue would produce over twelve months if nothing changed. Actual revenue can be higher or lower depending on growth, churn, and expansion during the year.
+
+## When to use each
+
+| Context | Metric | Why |
+|---|---|---|
+| Weekly founder check-in | MRR | Shows this month's momentum quickly |
+| MRR decomposition | MRR | New, expansion, contraction and churn are monthly movements |
+| Investor decks and fundraising | ARR | Standard scale for comparing SaaS companies |
+| Board reporting | Both | MRR for trend, ARR for headline size |
+| Pricing and packaging tests | MRR | Changes show up in the next billing cycle |
+
+## What counts — and what does not
+
+Both metrics should use the **same definition of recurring revenue**:
+
+- **Include:** monthly and annual subscription revenue, with annual contracts normalised to a monthly equivalent (`annual amount / 12`).
+- **Exclude:** one-time setup fees, consulting, usage overages that are not contracted, refunds, and free trials.
+- **Be consistent:** choose either revenue churn or customer churn when comparing periods, and do not switch definitions mid-year.
+
+A common error is counting a $1,200 annual payment as $1,200 of MRR in the month it lands. That single invoice inflates MRR by $1,100 and ARR by $13,200. Normalise it to $100/month instead. See [how to calculate SaaS MRR](/blog/how-to-calculate-saas-mrr) for worked examples.
+
+## ARR is not a cash-flow forecast
+
+Because ARR is a projection of today's run rate, it says nothing about cash timing. A company with $120,000 ARR billed monthly has different cash flow from one with the same ARR billed annually in advance. For cash decisions, use a [cash-flow forecast](/saas-cash-flow-forecast) and [runway](/blog/startup-runway-calculator) rather than ARR alone.
+
+## Convert and track automatically
+
+Use the [ARR calculator](/arr-calculator) to convert MRR, see the annual total, and model milestone timelines. To track your real numbers from Stripe without spreadsheets, try the [free MRR tracker](/mrr-tracker) or the [live demo](/demo/overview). Free includes MRR/ARR tracking and 30-day history; cash-flow forecasting is a paid feature (see [pricing](/pricing)).

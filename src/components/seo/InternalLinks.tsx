@@ -101,6 +101,12 @@ export const BLOG_LINKS: InternalLink[] = [
   { href: '/blog/net-revenue-retention-saas', label: 'Net Revenue Retention Guide' },
   { href: '/blog/how-to-reduce-saas-churn', label: 'How to Reduce SaaS Churn' },
   { href: '/blog/baremetrics-alternative-2026', label: 'Baremetrics Alternative 2026' },
+  { href: '/blog/startup-runway-calculator', label: 'Startup Runway Calculator Guide' },
+  { href: '/blog/how-to-calculate-burn-rate', label: 'How to Calculate Burn Rate' },
+  { href: '/blog/arr-vs-mrr-difference', label: 'ARR vs MRR Explained' },
+  { href: '/blog/what-is-net-new-mrr', label: 'What Is Net New MRR?' },
+  { href: '/blog/ltv-cac-ratio-saas', label: 'LTV:CAC Ratio for SaaS' },
+  { href: '/blog/saas-cohort-analysis-guide', label: 'SaaS Cohort Analysis Guide' },
 ]
 
 export const FEATURE_LINKS: InternalLink[] = [
