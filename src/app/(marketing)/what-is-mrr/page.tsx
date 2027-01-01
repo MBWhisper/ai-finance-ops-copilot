@@ -487,6 +487,16 @@ export default function WhatIsMRRPage() {
                   <Link href="/mrr-tracker" className="text-sm text-emerald-400 hover:underline">
                     Start tracking MRR automatically →
                   </Link>
+                  <div className="mt-2">
+                    <Link href="/stripe-mrr-dashboard" className="text-sm text-emerald-400 hover:underline">
+                      See the Stripe MRR dashboard →
+                    </Link>
+                  </div>
+                  <div className="mt-2">
+                    <Link href="/vs-stripe-sigma" className="text-sm text-emerald-400 hover:underline">
+                      AI Finance Ops vs Stripe Sigma →
+                    </Link>
+                  </div>
                 </div>
               </div>
             </div>
