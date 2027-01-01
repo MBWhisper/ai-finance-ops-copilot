@@ -30,7 +30,7 @@ const COMPARISON_ROWS = [
   { label: "LTV", ours: "✅ Automatic per-customer and cohort", theirs: "❌ Must calculate manually" },
   { label: "Cash flow forecasting", ours: "✅ 90-day AI-powered forecasts (Growth)", theirs: "❌ Not available" },
   { label: "AI insights", ours: "✅ Churn prediction + recommendations", theirs: "❌ None" },
-  { label: "Setup time", ours: "Under 2 minutes (OAuth)", theirs: "Minutes (but limited metrics)" },
+  { label: "Setup time", ours: "~5 minutes (restricted API key)", theirs: "Minutes (but limited metrics)" },
   { label: "Built for", ours: "SaaS founders & operators", theirs: "All Stripe businesses" },
 ]
 
@@ -68,7 +68,7 @@ const FAQ_ITEMS = [
   },
   {
     question: "What metrics does AI Finance Ops track from Stripe?",
-    answer: "MRR, ARR, churn rate, LTV, cash flow, runway, expansion MRR, and contraction MRR — all calculated automatically when you connect your Stripe account via OAuth.",
+    answer: "MRR, ARR, churn rate, LTV, cash flow, runway, expansion MRR, and contraction MRR — all calculated automatically once you connect your Stripe account with a restricted, read-only API key.",
   },
   {
     question: "Is AI Finance Ops a replacement for Stripe?",
@@ -76,7 +76,7 @@ const FAQ_ITEMS = [
   },
   {
     question: "How long does setup take?",
-    answer: "Under 2 minutes. Connect your Stripe account via OAuth and your dashboard is live immediately. No CSV exports, no SQL queries, no configuration required.",
+    answer: "About 5 minutes. Create a restricted, read-only Stripe API key, paste it in, and your dashboard populates automatically. No CSV exports, no SQL queries.",
   },
 ]
 

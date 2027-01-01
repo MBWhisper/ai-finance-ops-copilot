@@ -58,7 +58,7 @@ const COMPARISON_ROWS = [
   { label: "Churn alerts", ours: "✅ Built-in", theirs: "⚠️ Manual setup" },
   { label: "Setup time", ours: "5 minutes", theirs: "30+ minutes" },
   { label: "Built for", ours: "Pre-seed & seed founders", theirs: "Series A+ companies" },
-  { label: "Stripe integration", ours: "✅ One-click", theirs: "✅" },
+  { label: "Stripe integration", ours: "✅ Restricted read-only key", theirs: "✅" },
   { label: "MRR / ARR / Churn", ours: "✅", theirs: "✅" },
 ]
 
@@ -269,7 +269,7 @@ export default function ChartmogulAlternativePage() {
                 <div className="flex items-start gap-3">
                   <Check className="mt-0.5 h-5 w-5 flex-shrink-0 text-emerald-400" />
                   <span className="text-gray-300 text-sm">
-                    One-click Stripe sync, live in 5 minutes
+                    Restricted read-only Stripe key, live in about 5 minutes
                   </span>
                 </div>
               </div>

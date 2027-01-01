@@ -185,7 +185,7 @@ export default function AutomateReportingPage() {
           </h2>
           <div className="space-y-8">
             {[
-              { step: "1", title: "Connect Stripe", desc: "Authorize read-only access to your Stripe account. Takes 60 seconds. No API keys to manage." },
+              { step: "1", title: "Connect Stripe", desc: "Create a restricted, read-only Stripe API key and paste it in. Takes about 5 minutes." },
               { step: "2", title: "Configure Preferences", desc: "Choose which reports you want, how often, and who should receive them. Default settings work great for most founders." },
               { step: "3", title: "Receive Reports", desc: "Get automated reports delivered to your inbox or dashboard. Review insights in 30 seconds instead of 3 hours." },
             ].map((item) => (

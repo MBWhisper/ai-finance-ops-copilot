@@ -73,7 +73,7 @@ const faqSchema = {
       "name": "How does AI Finance Ops connect to Stripe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "AI Finance Ops connects to Stripe via OAuth -- you authorize read-only access in under 60 seconds. No API keys to copy. Once connected, it automatically pulls your subscription data and calculates MRR, churn rate, LTV, and all related metrics in real time."
+        "text": "AI Finance Ops connects to Stripe with a restricted, read-only API key you create in your Stripe dashboard and paste in -- setup takes about 5 minutes. Once connected, it automatically pulls your subscription data and calculates MRR, churn rate, LTV, and all related metrics in real time."
       }
     },
     {
@@ -121,7 +121,7 @@ const FAQS = [
   },
   {
       q: "How does it connect to Stripe?",
-      a: "Via OAuth in under 60 seconds. You authorize read-only access — no API keys needed. AI Finance Ops automatically pulls your subscription data and calculates all MRR components in real time."
+      a: "In about 5 minutes: create a restricted, read-only Stripe API key and paste it in. AI Finance Ops then automatically pulls your subscription data and calculates all MRR components in real time."
     },
   {
       q: "What is the best free MRR tracker for SaaS?",

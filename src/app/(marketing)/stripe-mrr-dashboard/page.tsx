@@ -101,7 +101,7 @@ export default function StripeMRRDashboardPage() {
           </h1>
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8">
             <p className="text-base sm:text-lg text-gray-400 leading-relaxed max-w-lg">
-              Connect Stripe in 60 seconds. Get live MRR, ARR, churn rate, and
+              Connect Stripe in about 5 minutes with a restricted, read-only API key. Get live MRR, ARR, churn rate, and
               AI-powered revenue forecasts — all in one clean dashboard.
             </p>
             <div className="flex flex-col xs:flex-row gap-3 shrink-0">
@@ -224,7 +224,7 @@ export default function StripeMRRDashboardPage() {
         <div className="mx-auto max-w-2xl flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
           <div>
             <h2 className="text-xl sm:text-2xl font-bold mb-1">Start tracking your MRR today</h2>
-            <p className="text-gray-400 text-sm">Free plan. No credit card. Setup in 60 seconds.</p>
+            <p className="text-gray-400 text-sm">Free plan. No credit card. Setup in about 5 minutes.</p>
           </div>
           <Link href="/register" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-3.5 text-sm font-semibold text-black hover:bg-gray-100 active:bg-gray-200 transition-colors min-h-[44px] shrink-0">
             Get Started Free

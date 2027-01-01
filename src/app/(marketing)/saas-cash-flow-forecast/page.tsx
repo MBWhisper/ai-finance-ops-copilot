@@ -86,7 +86,7 @@ const STEPS = [
   {
     n: '01',
     title: 'Connect Stripe',
-    desc: 'One OAuth click. We pull your revenue history, active subscriptions, and churn events automatically.',
+    desc: 'Paste in a restricted, read-only Stripe API key (about 5 minutes). We pull your revenue history, active subscriptions, and churn events automatically.',
   },
   {
     n: '02',
@@ -304,7 +304,7 @@ export default function SaasCashFlowForecastPage() {
         <div className="mx-auto max-w-2xl flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
           <div>
             <h2 className="text-xl sm:text-2xl font-bold mb-1">Know your runway. Plan your growth.</h2>
-            <p className="text-gray-400 text-sm">Free plan. Connect Stripe in 60 seconds. No credit card required.</p>
+            <p className="text-gray-400 text-sm">Free plan. Connect Stripe in about 5 minutes. No credit card required.</p>
           </div>
           <Link href="/register" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-3.5 text-sm font-semibold text-black hover:bg-gray-100 active:bg-gray-200 transition-colors min-h-[44px] shrink-0">Get Started Free</Link>
         </div>

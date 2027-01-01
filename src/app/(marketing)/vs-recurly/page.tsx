@@ -241,7 +241,7 @@ export default function VsRecurlyPage() {
                 <ul className="space-y-3 text-sm text-gray-400">
                   <li className="flex items-start gap-2">
                     <span className="text-emerald-400">•</span>
-                    Connect Stripe via OAuth (read-only)
+                    Connect Stripe with a restricted, read-only API key
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-emerald-400">•</span>

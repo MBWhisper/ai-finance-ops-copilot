@@ -72,7 +72,7 @@ export default function VsStripeSigmaPage() {
         name: "Do I need to know SQL to use AI Finance Ops?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "No. AI Finance Ops connects to Stripe via OAuth and automatically calculates all SaaS metrics. No SQL, no code, no queries. Stripe Sigma requires you to write and maintain SQL queries for every report.",
+          text: "No. AI Finance Ops connects to Stripe with a restricted, read-only API key you paste in, and automatically calculates all SaaS metrics. No SQL, no code, no queries. Stripe Sigma requires you to write and maintain SQL queries for every report.",
         },
       },
       {
@@ -267,7 +267,7 @@ Runway:     18 months`}</pre>
             <div className="space-y-6">
               {[
                 { q: "Is AI Finance Ops a free alternative to Stripe Sigma?", a: "Yes. AI Finance Ops is free to start with MRR/ARR tracking and 30-day history. Churn, LTV, runway and cash-flow forecasting are paid features. Stripe Sigma requires a paid Stripe plan and you must write all SQL queries yourself." },
-                { q: "Do I need to know SQL to use AI Finance Ops?", a: "No. AI Finance Ops connects to Stripe via OAuth and automatically calculates all SaaS metrics. No SQL, no code, no queries. Stripe Sigma requires you to write and maintain SQL queries for every report." },
+                { q: "Do I need to know SQL to use AI Finance Ops?", a: "No. AI Finance Ops connects to Stripe with a restricted, read-only API key you paste in, and automatically calculates all SaaS metrics. No SQL, no code, no queries. Stripe Sigma requires you to write and maintain SQL queries for every report." },
                 { q: "What metrics does AI Finance Ops track that Stripe Sigma doesn't?", a: "AI Finance Ops tracks MRR/ARR on the free plan, and churn, LTV, runway and 90-day cash-flow forecasts on paid plans. Stripe Sigma is a raw data tool — you must build every metric yourself via SQL." },
                 { q: "Can I use both AI Finance Ops and Stripe Sigma?", a: "Yes, but it's redundant. AI Finance Ops provides everything Sigma offers (and more) without writing SQL. Most founders replace Sigma entirely with AI Finance Ops." },
               ].map((item) => (
@@ -301,7 +301,7 @@ Runway:     18 months`}</pre>
     </div>
     <FaqSchema items={[
       { question: "Is AI Finance Ops a free alternative to Stripe Sigma?", answer: "Yes. AI Finance Ops is free to start with MRR/ARR tracking and 30-day history. Churn, LTV, runway and cash-flow forecasting are paid features. Stripe Sigma requires a paid Stripe plan and you must write all SQL queries yourself." },
-      { question: "Do I need to know SQL to use AI Finance Ops?", answer: "No. AI Finance Ops connects to Stripe via OAuth and automatically calculates all SaaS metrics. No SQL, no code, no queries. Stripe Sigma requires you to write and maintain SQL queries for every report." },
+      { question: "Do I need to know SQL to use AI Finance Ops?", answer: "No. AI Finance Ops connects to Stripe with a restricted, read-only API key you paste in, and automatically calculates all SaaS metrics. No SQL, no code, no queries. Stripe Sigma requires you to write and maintain SQL queries for every report." },
       { question: "What metrics does AI Finance Ops track that Stripe Sigma doesn't?", answer: "AI Finance Ops tracks MRR/ARR on the free plan, and churn, LTV, runway and 90-day cash-flow forecasts on paid plans. Stripe Sigma is a raw data tool — you must build every metric yourself via SQL." },
       { question: "Can I use both AI Finance Ops and Stripe Sigma?", answer: "Yes, but it's redundant. AI Finance Ops provides everything Sigma offers (and more) without writing SQL. Most founders replace Sigma entirely with AI Finance Ops." },
     ]} />

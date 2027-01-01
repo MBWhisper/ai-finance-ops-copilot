@@ -45,7 +45,7 @@ const FAQ_DATA = [
   {
     question: "Does AI Finance Ops work with Stripe?",
     answer:
-      "Yes — Stripe connects with a read-only restricted API key in 2 minutes and syncs your historical subscription data automatically. PayPal and LemonSqueezy integrations are coming soon.",
+      "Yes — Stripe connects with a read-only restricted API key in about 5 minutes and syncs your historical subscription data automatically. PayPal and LemonSqueezy integrations are coming soon.",
   },
 ]
 
@@ -54,7 +54,7 @@ const COMPARISON_ROWS = [
   { label: "MRR Tracking", ours: "✅ Full tracking, free", theirs: "✅ Basic metrics free" },
   { label: "AI Forecasting", ours: "✅ 90-day cash flow AI", theirs: "❌ Not available" },
   { label: "Churn Alerts", ours: "✅ Real-time spike alerts", theirs: "❌ Retain add-on only ($200+/mo)" },
-  { label: "Setup time", ours: "2 minutes (OAuth)", theirs: "15–30 minutes" },
+  { label: "Setup time", ours: "~5 minutes (restricted API key)", theirs: "15–30 minutes" },
   { label: "LTV Calculator", ours: "✅ Automatic from Stripe", theirs: "✅ Basic" },
   { label: "Paddle Account Required", ours: "No", theirs: "Yes (after acquisition)" },
   { label: "Built for", ours: "Solo founders & early-stage", theirs: "Growth-stage & enterprise" },

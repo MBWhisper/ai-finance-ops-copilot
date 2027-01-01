@@ -73,7 +73,7 @@ export default function AiFinanceBootstrappedStartupsPage() {
           <p className="text-base sm:text-lg text-gray-500 font-normal mb-6 max-w-2xl">Your AI-powered CFO — without the $15k/month price tag</p>
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8">
             <p className="text-base sm:text-lg text-gray-400 leading-relaxed max-w-lg">
-              Connects to Stripe in 60 seconds. Gives you real-time MRR, 12-month cash flow forecasts, churn alerts 7–14 days early, and AI insights — on autopilot.
+              Connects to Stripe in about 5 minutes with a restricted, read-only API key. Gives you real-time MRR, 12-month cash flow forecasts, churn alerts 7–14 days early, and AI insights — on autopilot.
             </p>
             <div className="flex flex-col xs:flex-row gap-3 shrink-0">
               <Link href="/register" className="inline-flex items-center justify-center rounded-lg bg-white px-6 py-3.5 text-sm font-semibold text-black hover:bg-gray-100 active:bg-gray-200 transition-colors min-h-[44px]">Start Free — No credit card</Link>
@@ -170,7 +170,7 @@ export default function AiFinanceBootstrappedStartupsPage() {
         <div className="mx-auto max-w-2xl flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
           <div>
             <h2 className="text-xl sm:text-2xl font-bold mb-1">The AI CFO you always needed</h2>
-            <p className="text-gray-400 text-sm">Free plan. No credit card. Setup in 60 seconds.</p>
+            <p className="text-gray-400 text-sm">Free plan. No credit card. Setup in about 5 minutes.</p>
           </div>
           <Link href="/register" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-3.5 text-sm font-semibold text-black hover:bg-gray-100 active:bg-gray-200 transition-colors min-h-[44px] shrink-0">Get Started Free</Link>
         </div>

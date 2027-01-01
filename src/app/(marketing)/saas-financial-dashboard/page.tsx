@@ -163,7 +163,7 @@ const STEPS = [
   {
     n: "01",
     title: "Connect Stripe",
-    desc: "One OAuth click. We pull your revenue history, active subscriptions, and churn events — read-only, never write.",
+    desc: "Paste in a restricted, read-only Stripe API key (about 5 minutes). We pull your revenue history, active subscriptions, and churn events — read-only, never write.",
   },
   {
     n: "02",

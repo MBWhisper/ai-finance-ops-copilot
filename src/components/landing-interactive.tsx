@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: "How long does setup take?",
-    a: "Under 5 minutes. Connect your Stripe account via OAuth, and your MRR dashboard populates immediately with historical data going back up to 24 months."
+    a: "About 5 minutes. Create a restricted, read-only Stripe API key, paste it in, and your MRR dashboard populates with historical data going back up to 24 months."
   },
   {
     q: "Do you move money or change my Stripe account?",

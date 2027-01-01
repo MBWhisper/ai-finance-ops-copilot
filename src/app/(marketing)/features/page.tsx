@@ -148,7 +148,7 @@ export default function FeaturesPage() {
           <h2 className="text-3xl font-bold text-white text-center mb-12">How It Works</h2>
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              { step: "1", title: "Connect Stripe", desc: "Authorize read-only access to your Stripe account. Takes 60 seconds. We can never move money or modify your account." },
+              { step: "1", title: "Connect Stripe", desc: "Create a restricted, read-only Stripe API key and paste it in — about 5 minutes. We can never move money or modify your account." },
               { step: "2", title: "Auto-Sync Data", desc: "AI Finance Ops automatically pulls your subscription data, calculates all metrics, and builds your dashboard. No manual setup." },
               { step: "3", title: "Get Insights", desc: "See your MRR, churn, runway, and cash flow in real time. Get AI-powered recommendations for growing your revenue." },
             ].map((item) => (
@@ -185,7 +185,7 @@ export default function FeaturesPage() {
           <h2 className="text-3xl font-bold text-white text-center mb-12">Frequently Asked Questions</h2>
           <div className="max-w-3xl mx-auto space-y-6">
             {[
-              { q: "How long does it take to set up?", a: "About 5 minutes. Connect Stripe via OAuth, and AI Finance Ops automatically pulls your data and builds your dashboard. No manual configuration needed." },
+              { q: "How long does it take to set up?", a: "About 5 minutes. Create a restricted, read-only Stripe API key, paste it in, and AI Finance Ops automatically pulls your data and builds your dashboard." },
               { q: "Is my Stripe data safe?", a: "Yes. You connect with an API key you control — we recommend a restricted key with read access only — and our sync only reads subscriptions and invoices. All data is encrypted in transit and at rest." },
               { q: "What if I have multiple Stripe accounts?", a: "You can connect multiple Stripe accounts and view all your metrics in a single dashboard. Each account is tracked separately." },
               { q: "Do I need to know SQL or Excel?", a: "No. AI Finance Ops calculates everything automatically. Connect Stripe and your metrics are ready in minutes." },
@@ -207,7 +207,7 @@ export default function FeaturesPage() {
 
       </div>
       <FaqSchema items={[
-        { question: "How long does it take to set up?", answer: "About 5 minutes. Connect Stripe via OAuth, and AI Finance Ops automatically pulls your data and builds your dashboard. No manual configuration needed." },
+        { question: "How long does it take to set up?", answer: "About 5 minutes. Create a restricted, read-only Stripe API key, paste it in, and AI Finance Ops automatically pulls your data and builds your dashboard." },
         { question: "Is my Stripe data safe?", answer: "Yes. You connect with an API key you control — we recommend a restricted key with read access only — and our sync only reads subscriptions and invoices. All data is encrypted in transit and at rest." },
         { question: "What if I have multiple Stripe accounts?", answer: "You can connect multiple Stripe accounts and view all your metrics in a single dashboard. Each account is tracked separately." },
         { question: "Do I need to know SQL or Excel?", answer: "No. AI Finance Ops calculates everything automatically. Connect Stripe and your metrics are ready in minutes." },
