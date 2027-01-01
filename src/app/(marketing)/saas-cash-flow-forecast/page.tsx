@@ -59,7 +59,7 @@ const faqSchema = {
       name: 'Is my financial data safe?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. We use read-only Stripe OAuth — we can never initiate charges. Data is encrypted at rest and in transit.',
+        text: 'Yes. You connect Stripe with an API key you control — we recommend a restricted key with read access only — and we never initiate charges. Data is encrypted at rest and in transit.',
       },
     },
   ],
@@ -129,7 +129,7 @@ const FAQS = [
   },
   {
     q: 'Is my financial data safe?',
-    a: 'Yes. We use read-only Stripe OAuth — we can never initiate charges. Data is encrypted at rest and in transit.',
+    a: 'Yes. You connect Stripe with an API key you control — we recommend a restricted key with read access only — and we never initiate charges. Data is encrypted at rest and in transit.',
   },
 ]
 

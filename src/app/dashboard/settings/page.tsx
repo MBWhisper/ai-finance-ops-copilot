@@ -1041,12 +1041,12 @@ function StripeKeyFormInline() {
       <input
         name="stripeKey"
         type="password"
-        placeholder="sk_live_..."
+        placeholder="rk_live_..."
         required
-        aria-label="Stripe Secret Key"
+        aria-label="Stripe API Key"
         className="w-full rounded-md border border-gray-300 px-3 py-2 font-mono text-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
       />
-      <p className="text-xs text-gray-500">Find this in Stripe Dashboard → Developers → API keys</p>
+      <p className="text-xs text-gray-500">Recommended: create a restricted key in Stripe Dashboard → Developers → API keys with read access to Subscriptions, Invoices and Prices. A standard secret key also works. See /security.</p>
       <Button type="submit" disabled={status === 'loading'} size="sm">
         {status === 'loading' ? <Loader2 className="h-4 w-4 animate-spin mr-1" /> : null}
         {status === 'loading' ? 'Saving...' : 'Save & Sync'}

@@ -25,7 +25,7 @@ interface MetricRow {
 
 interface MrrHistoryChartProps {
   data: MetricRow[]
-  /** data is expected DESC from DB — we reverse internally */
+  /** data may arrive ASC (demo) or DESC (DB) — sorted by date internally */
   className?: string
 }
 
@@ -102,8 +102,12 @@ export function MrrHistoryChart({ data, className }: MrrHistoryChartProps) {
   const [period, setPeriod] = useState<Period>(30)
   const [showArr, setShowArr] = useState(false)
 
-  // data comes DESC from DB — reverse to ASC for chart
-  const ascending = useMemo(() => [...data].reverse(), [data])
+  // Sort chronologically regardless of source order, so the latest point
+  // (and the headline MRR) is always the most recent day.
+  const ascending = useMemo(
+    () => [...data].sort((a, b) => a.date.localeCompare(b.date)),
+    [data]
+  )
 
   const sliced = useMemo(
     () => ascending.slice(-period),

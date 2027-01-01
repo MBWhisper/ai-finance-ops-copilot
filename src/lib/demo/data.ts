@@ -87,28 +87,39 @@ export function getDemoInvoices(): DemoInvoice[] {
 
 export function getDemoInvoiceStats() {
   const invoices = getDemoInvoices()
+  // Outstanding = issued but unpaid (sent + overdue). Drafts are not yet
+  // receivable and paid invoices are settled, so neither counts.
+  const outstanding = invoices.filter(
+    (i) => i.status === "sent" || i.status === "overdue"
+  )
   return {
     total: invoices.length,
     paid: invoices.filter((i) => i.status === "paid").length,
     totalAmountCents: invoices.reduce((sum, i) => sum + i.amountCents, 0),
+    outstandingCents: outstanding.reduce((sum, i) => sum + i.amountCents, 0),
+    outstandingCount: outstanding.length,
   }
 }
 
 export function getDemoForecasts(days = 90): DemoForecast[] {
   const data: DemoForecast[] = []
-  const baseRevenue = 150000
-  const baseExpense = 120000
-  const growthRate = 0.02
+  // Anchor the forecast to the same demo MRR as the overview KPI card:
+  // daily revenue starts at MRR/30 and grows gently; expenses run at 70%.
+  // Deterministic variation (no Math.random) so server/client renders match
+  // and the chart does not reshuffle on every render.
+  const baseRevenue = Math.round(getDemoMetrics().mrrCents / 30)
+  const baseExpense = Math.round(baseRevenue * 0.7)
+  const growthRate = 0.002
 
   for (let i = 0; i < days; i++) {
     const date = new Date()
     date.setDate(date.getDate() + i)
     const dateStr = date.toISOString().split("T")[0]
     const growth = 1 + growthRate * i
-    const noise = 1 + (Math.random() - 0.5) * 0.1
+    const noise = 1 + Math.sin(i * 0.9) * 0.04
 
     const revenueAmount = Math.round(baseRevenue * growth * noise)
-    const expenseAmount = Math.round(baseExpense * growth * (1 + (Math.random() - 0.5) * 0.05))
+    const expenseAmount = Math.round(baseExpense * growth * (1 + Math.cos(i * 0.7) * 0.02))
     const stdDev = revenueAmount * 0.1 * Math.sqrt(1 + i / 30)
 
     data.push({

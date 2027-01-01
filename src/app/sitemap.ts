@@ -32,6 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/about`,                         changeFrequency: 'monthly', priority: 0.7 },
     { url: `${BASE}/terms`,                         changeFrequency: 'yearly',  priority: 0.3 },
     { url: `${BASE}/privacy`,                       changeFrequency: 'yearly',  priority: 0.3 },
+    { url: `${BASE}/security`,                      changeFrequency: 'yearly',  priority: 0.5 },
     { url: `${BASE}/demo/overview`,                 changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/contact`,                       changeFrequency: 'yearly',  priority: 0.3 },
     // Free Tools (high search intent)

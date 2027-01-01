@@ -24,7 +24,7 @@ export default function PrivacyPage() {
     <main className="max-w-3xl mx-auto px-6 py-16">
       <h1 className="text-3xl font-bold mb-2">Privacy Policy</h1>
       <p className="text-sm text-muted-foreground mb-10">
-        Last updated: June 02, 2026
+        Last updated: January 01, 2027
       </p>
 
       <section className="space-y-8 text-base leading-relaxed">
@@ -69,6 +69,8 @@ export default function PrivacyPage() {
             <li><strong>Vercel</strong> — hosting</li>
             <li><strong>Sentry</strong> — anonymized error monitoring</li>
             <li><strong>Google Analytics / Google AdSense</strong> — optional analytics and advertising, only when you accept non-essential cookies (see §9)</li>
+            <li><strong>OpenAI</strong> — powers the AI Copilot. When you use it, your question and a summary of your metrics (such as MRR, churn, runway and forecast figures) are sent to OpenAI to generate the answer</li>
+            <li><strong>Resend</strong> — transactional email delivery (account, alert and contact-form emails)</li>
             <li><strong>Affiliate partners</strong> — clicking a recommended-tool link sends you to that partner&apos;s site, which may record the referral</li>
           </ul>
           <p className="mt-2">
@@ -81,7 +83,7 @@ export default function PrivacyPage() {
           <ul className="list-disc pl-5 space-y-1">
             <li>All data transmitted over <strong>TLS 1.3</strong></li>
             <li>Data at rest encrypted with <strong>AES-256</strong> via Supabase</li>
-            <li>Stripe access tokens stored as encrypted environment variables</li>
+            <li>Connected API keys (such as your Stripe key) are encrypted with AES-256-GCM before being stored in the database; the encryption key is held separately as a server environment variable</li>
             <li>MFA enforced for all internal system access</li>
           </ul>
         </div>
@@ -103,7 +105,7 @@ export default function PrivacyPage() {
 
         <div>
           <h2 className="text-xl font-semibold mb-2">8. Third-Party Financial Data (Stripe)</h2>
-          <p>When you connect Stripe, we request read-only access to the billing data needed to generate your reports. We do not initiate charges, refunds or payouts, and we do not sell or share your financial data. You can disconnect at any time from Settings or from your Stripe dashboard.</p>
+          <p>When you connect Stripe, you provide an API key you create in your Stripe dashboard. We recommend a restricted key with read access to subscriptions, invoices and prices, so the key itself cannot make changes. Our sync only reads subscription and invoice data to generate your reports. We do not initiate charges, refunds or payouts, and we do not sell or share your financial data. You can disconnect at any time from Settings, and revoke the key in your Stripe dashboard. See our <a href="/security" className="underline">Security page</a> for details.</p>
           <p className="mt-2"><strong>Coming soon / not yet available:</strong> Plaid bank connectivity, PayPal and LemonSqueezy integrations. They are not live today.</p>
         </div>
 

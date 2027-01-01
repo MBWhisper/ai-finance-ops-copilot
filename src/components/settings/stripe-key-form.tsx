@@ -48,18 +48,21 @@ export function StripeKeyForm() {
       )}
       <div>
         <label htmlFor="stripeKey" className="mb-1 block text-sm font-medium">
-          Stripe Secret Key
+          Stripe API Key (restricted, read-only recommended)
         </label>
         <input
           id="stripeKey"
           name="stripeKey"
           type="password"
-          placeholder="sk_live_..."
+          placeholder="rk_live_..."
           required
           className="w-full rounded-md border border-gray-300 px-3 py-2 font-mono text-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
         />
         <p className="mt-1 text-xs text-gray-500">
-          Find this in your Stripe Dashboard → Developers → API keys
+          In Stripe Dashboard → Developers → API keys, create a restricted key
+          with read access to Subscriptions, Invoices and Prices, then paste it
+          here. A standard secret key also works, but a restricted key limits
+          what the key itself can do. See /security for details.
         </p>
       </div>
       <Button type="submit" disabled={status === "loading"}>

@@ -224,21 +224,21 @@ export default function RegisterPage() {
             style={{ top: `${15 + i * 10}%`, left: `${10 + ((i * 17) % 80)}%`, animation: `float${(i % 2) + 1} ${3 + i * 0.5}s ease-in-out infinite`, animationDelay: `${i * 0.4}s` }} />
         ))}
         <div className="relative" style={{ perspective: "1000px" }}>
-          <div className="absolute rounded-2xl p-6 w-64 backdrop-blur-xl border border-white/10 shadow-2xl"
-            style={{ background: "rgba(255,255,255,0.04)", transform: "rotateY(12deg) rotateX(4deg)", animation: "float 3.5s ease-in-out infinite", top: "-40px", left: "20px", zIndex: 3 }}>
+          <div className="relative rounded-2xl p-6 w-64 backdrop-blur-xl border border-white/10 shadow-2xl"
+            style={{ background: "rgba(255,255,255,0.04)", transform: "rotateY(12deg) rotateX(4deg)", animation: "float 3.5s ease-in-out infinite", zIndex: 3 }}>
             <div className="text-xs text-emerald-400/70 font-medium uppercase tracking-wider mb-2">MRR</div>
             <div className="text-2xl font-bold text-white">$45,800</div>
             <div className="flex items-center gap-1 mt-1"><span className="text-xs text-emerald-400">↑ 12.3%</span><span className="text-xs text-gray-500">vs last month</span></div>
           </div>
-          <div className="absolute rounded-2xl p-6 w-64 backdrop-blur-xl border border-white/10 shadow-2xl"
-            style={{ background: "rgba(255,255,255,0.04)", transform: "rotateY(8deg) rotateX(2deg)", animation: "float2 4s ease-in-out infinite", animationDelay: "0.5s", top: "40px", right: "10px", zIndex: 2 }}>
+          <div className="relative rounded-2xl p-6 w-64 backdrop-blur-xl border border-white/10 shadow-2xl -mt-4 ml-16"
+            style={{ background: "rgba(255,255,255,0.04)", transform: "rotateY(8deg) rotateX(2deg)", animation: "float2 4s ease-in-out infinite", animationDelay: "0.5s", zIndex: 2 }}>
             <div className="flex justify-between items-start">
               <div><div className="text-xs text-blue-400/70 font-medium uppercase tracking-wider mb-2">Runway</div><div className="text-2xl font-bold text-white">14 months</div></div>
               <div className="h-8 w-8 rounded-lg bg-blue-500/10 flex items-center justify-center text-blue-400 text-xs">↑</div>
             </div>
           </div>
-          <div className="rounded-2xl p-6 w-64 backdrop-blur-xl border border-white/10 shadow-2xl"
-            style={{ background: "rgba(255,255,255,0.04)", transform: "rotateY(15deg) rotateX(5deg)", animation: "float 3s ease-in-out infinite", animationDelay: "1s", top: "120px", left: "50px", zIndex: 1 }}>
+          <div className="relative rounded-2xl p-6 w-64 backdrop-blur-xl border border-white/10 shadow-2xl -mt-4 ml-8"
+            style={{ background: "rgba(255,255,255,0.04)", transform: "rotateY(15deg) rotateX(5deg)", animation: "float 3s ease-in-out infinite", animationDelay: "1s", zIndex: 1 }}>
             <div className="text-xs text-amber-400/70 font-medium uppercase tracking-wider mb-2">Churn Rate</div>
             <div className="text-2xl font-bold text-white">3.2%</div>
             <div className="flex items-center gap-1 mt-1"><div className="h-1.5 w-24 rounded-full bg-gray-800 overflow-hidden"><div className="h-full w-1/3 rounded-full bg-amber-500" /></div><span className="text-xs text-amber-400">↓ 0.4%</span></div>
@@ -251,7 +251,7 @@ export default function RegisterPage() {
       </div>
 
       <div className="flex-1 flex items-center justify-center px-4 sm:px-6 py-24 lg:py-0 min-h-screen lg:min-h-0">
-        <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4 }} className="w-full max-w-full sm:max-w-sm">
+        <motion.div initial={false} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4 }} className="w-full max-w-full sm:max-w-sm">
           <div className="flex justify-center mb-8"><Link href="/"><Logo size={36} /></Link></div>
           <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="text-center mb-8">
             <h1 className="text-2xl font-bold text-white">Create your account</h1>
@@ -316,7 +316,7 @@ export default function RegisterPage() {
                       type="checkbox"
                       checked={agreed}
                       onChange={(e) => setAgreed(e.target.checked)}
-                      required
+                      aria-required="true"
                       className="mt-0.5 h-4 w-4 shrink-0 cursor-pointer rounded border-gray-700 bg-gray-900 text-emerald-500 accent-emerald-500 focus:ring-2 focus:ring-emerald-500 focus:ring-offset-0 focus:outline-none"
                     />
                     <span className="text-xs leading-relaxed text-gray-400">

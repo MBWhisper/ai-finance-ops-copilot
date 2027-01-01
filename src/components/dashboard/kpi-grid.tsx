@@ -33,6 +33,8 @@ export function KPICGrid({ metrics, changes = {} }: KPICGridProps) {
         value={metrics.churnRate}
         format="percent"
         change={changes.churn}
+        invertChange
+        changeUnit="pp"
       />
       <KPICard
         title="LTV"

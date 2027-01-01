@@ -94,7 +94,7 @@ export default function PricingPage() {
             {[
               {
                 q: 'How is MRR calculated?',
-                a: 'We pull data directly from your Stripe account via read-only OAuth. MRR is calculated from actual paid invoices — annual plans are normalized to monthly, trials and refunds are excluded. No SQL or manual exports needed.',
+                a: 'We pull data directly from your Stripe account using the API key you connect (a restricted read-only key is recommended). MRR is calculated from actual paid invoices — annual plans are normalized to monthly, trials and refunds are excluded. No SQL or manual exports needed.',
               },
               {
                 q: 'Can I connect multiple payment processors?',
@@ -102,11 +102,11 @@ export default function PricingPage() {
               },
               {
                 q: 'Is my financial data safe?',
-                a: 'We use read-only OAuth access — we can never move money or modify your Stripe account. All data is encrypted at rest and in transit.',
+                a: 'You connect Stripe with an API key you control — we recommend a restricted key with read access only — and our sync only reads subscriptions and invoices; we never move money. All data is encrypted at rest and in transit.',
               },
               {
                 q: 'Do you move money or change my Stripe account?',
-                a: 'No. Access is read-only; we cannot charge customers, issue refunds or change prices.',
+                a: 'No. Our sync only reads subscriptions and invoices; we do not charge customers, issue refunds or change prices. With a restricted read-only key, the key itself cannot make changes either.',
               },
               {
                 q: 'What happens after I click Start free?',
@@ -135,6 +135,10 @@ export default function PricingPage() {
               </div>
             ))}
           </div>
+          <p className="mt-8 text-center text-sm text-gray-400">
+            How we handle your Stripe key and financial data is documented on our{' '}
+            <Link href="/security" className="text-emerald-400 hover:underline">Security page</Link>.
+          </p>
         </div>
 
         {/* ─── Internal links ───────────────────────────── */}
@@ -158,9 +162,9 @@ export default function PricingPage() {
 
       </div>
       <FaqSchema items={[
-        { question: "How is MRR calculated?", answer: "We pull data directly from your Stripe account via read-only OAuth. MRR is calculated from actual paid invoices — annual plans are normalized to monthly, trials and refunds are excluded. No SQL or manual exports needed." },
+        { question: "How is MRR calculated?", answer: "We pull data directly from your Stripe account using the API key you connect (a restricted read-only key is recommended). MRR is calculated from actual paid invoices — annual plans are normalized to monthly, trials and refunds are excluded. No SQL or manual exports needed." },
         { question: "Can I connect multiple payment processors?", answer: "Stripe is fully supported today. PayPal and LemonSqueezy integrations are coming soon." },
-        { question: "Is my financial data safe?", answer: "We use read-only OAuth access — we can never move money or modify your Stripe account. All data is encrypted at rest and in transit." },
+        { question: "Is my financial data safe?", answer: "You connect Stripe with an API key you control — we recommend a restricted key with read access only — and our sync only reads subscriptions and invoices; we never move money. All data is encrypted at rest and in transit." },
         { question: "What happens after the free trial?", answer: "After 14 days, you can choose a paid plan or stay on the free tier with limited history. No credit card is required to start." },
         { question: "Do you have a Baremetrics or ChartMogul alternative?", answer: "Yes. AI Finance Ops is a simpler, more affordable alternative to both Baremetrics and ChartMogul. See our comparison pages for details." },
       ]} />

@@ -45,7 +45,7 @@ const FAQ_DATA = [
   {
     question: "Does AI Finance Ops work with Stripe?",
     answer:
-      "Yes — Stripe connects via read-only OAuth in 2 minutes and syncs your historical subscription data automatically. PayPal and LemonSqueezy integrations are coming soon.",
+      "Yes — Stripe connects with a read-only restricted API key in 2 minutes and syncs your historical subscription data automatically. PayPal and LemonSqueezy integrations are coming soon.",
   },
 ]
 

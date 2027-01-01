@@ -80,7 +80,7 @@ const FEATURES = [
     icon: '🔒',
     title: 'Read-only & Secure',
     description:
-      'We connect via read-only OAuth — we can never move money or modify your Stripe account. All data is encrypted at rest and in transit.',
+      'You connect Stripe with an API key you control — we recommend a restricted key with read access only, so the key itself cannot move money or modify your account. All data is encrypted at rest and in transit.',
   },
 ]
 
@@ -186,7 +186,7 @@ export default function FeaturesPage() {
           <div className="max-w-3xl mx-auto space-y-6">
             {[
               { q: "How long does it take to set up?", a: "About 5 minutes. Connect Stripe via OAuth, and AI Finance Ops automatically pulls your data and builds your dashboard. No manual configuration needed." },
-              { q: "Is my Stripe data safe?", a: "Yes. We use read-only OAuth access — we can never make changes to your Stripe account. All data is encrypted in transit and at rest." },
+              { q: "Is my Stripe data safe?", a: "Yes. You connect with an API key you control — we recommend a restricted key with read access only — and our sync only reads subscriptions and invoices. All data is encrypted in transit and at rest." },
               { q: "What if I have multiple Stripe accounts?", a: "You can connect multiple Stripe accounts and view all your metrics in a single dashboard. Each account is tracked separately." },
               { q: "Do I need to know SQL or Excel?", a: "No. AI Finance Ops calculates everything automatically. Connect Stripe and your metrics are ready in minutes." },
               { q: "Can I share reports with investors?", a: "Yes. Generate shareable links for any report or dashboard. No login required for viewers." },
@@ -208,7 +208,7 @@ export default function FeaturesPage() {
       </div>
       <FaqSchema items={[
         { question: "How long does it take to set up?", answer: "About 5 minutes. Connect Stripe via OAuth, and AI Finance Ops automatically pulls your data and builds your dashboard. No manual configuration needed." },
-        { question: "Is my Stripe data safe?", answer: "Yes. We use read-only OAuth access — we can never make changes to your Stripe account. All data is encrypted in transit and at rest." },
+        { question: "Is my Stripe data safe?", answer: "Yes. You connect with an API key you control — we recommend a restricted key with read access only — and our sync only reads subscriptions and invoices. All data is encrypted in transit and at rest." },
         { question: "What if I have multiple Stripe accounts?", answer: "You can connect multiple Stripe accounts and view all your metrics in a single dashboard. Each account is tracked separately." },
         { question: "Do I need to know SQL or Excel?", answer: "No. AI Finance Ops calculates everything automatically. Connect Stripe and your metrics are ready in minutes." },
         { question: "Can I share reports with investors?", answer: "Yes. Generate shareable links for any report or dashboard. No login required for viewers." },

@@ -66,7 +66,7 @@ const faqs = [
   },
   {
     q: "Is my Stripe data secure?",
-    a: "Yes. We use read-only OAuth access to your Stripe account — we can never charge your customers or modify your subscriptions. All data is encrypted at rest and in transit."
+    a: "Yes. You connect Stripe with an API key you control — we recommend a restricted key with read access only — and our sync only reads subscriptions and invoices, so we never charge your customers or modify your subscriptions. All data is encrypted at rest and in transit."
   },
   {
     q: "How long does setup take?",
@@ -74,7 +74,7 @@ const faqs = [
   },
   {
     q: "Do you move money or change my Stripe account?",
-    a: "No. Access is read-only; we cannot charge customers, issue refunds or change prices."
+    a: "No. Our sync only reads subscriptions and invoices; we do not charge customers, issue refunds or change prices. With a restricted read-only key, the key itself cannot make changes either."
   },
   {
     q: "What happens after I click Start free?",

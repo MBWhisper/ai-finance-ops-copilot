@@ -202,3 +202,13 @@ select:-webkit-autofill {
     letter-spacing: 0.05em;
   }
 }
+
+/* Respect users who prefer reduced motion: stop decorative animation */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

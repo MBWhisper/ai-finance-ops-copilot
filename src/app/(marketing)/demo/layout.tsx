@@ -58,7 +58,7 @@ export default function DemoLayout({ children }: { children: React.ReactNode }) 
   return (
     <div className="min-h-screen flex bg-gray-50">
       {/* Desktop sidebar */}
-      <aside className="hidden lg:flex lg:fixed lg:left-0 lg:top-0 lg:z-40 lg:h-screen lg:w-64 lg:flex-col lg:border-r lg:bg-white">
+      <aside className="hidden lg:flex lg:fixed lg:left-0 lg:top-[6.5rem] lg:z-40 lg:h-[calc(100vh-6.5rem)] lg:w-64 lg:flex-col lg:border-r lg:bg-white">
         <SidebarContent />
       </aside>
 

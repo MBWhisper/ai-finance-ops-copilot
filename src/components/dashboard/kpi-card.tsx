@@ -6,10 +6,14 @@ interface KPICardProps {
   value: number;
   format?: "currency" | "percent" | "number";
   change?: number;
+  /** true when a decrease is good (e.g. churn) — flips the change colour */
+  invertChange?: boolean;
+  /** unit shown after the change value; churn changes are percentage points */
+  changeUnit?: "%" | "pp";
   icon?: React.ReactNode;
 }
 
-export function KPICard({ title, value, format = "currency", change, icon }: KPICardProps) {
+export function KPICard({ title, value, format = "currency", change, invertChange = false, changeUnit = "%", icon }: KPICardProps) {
   const displayValue =
     format === "currency"
       ? formatCurrency(value)
@@ -27,10 +31,10 @@ export function KPICard({ title, value, format = "currency", change, icon }: KPI
         <div className="text-2xl font-bold">{displayValue}</div>
         {change !== undefined && (
           <p
-            className={`text-xs ${change >= 0 ? "text-green-600" : "text-red-600"}`}
+            className={`text-xs ${(invertChange ? change <= 0 : change >= 0) ? "text-green-600" : "text-red-600"}`}
           >
             {change >= 0 ? "+" : ""}
-            {change.toFixed(1)}% from last month
+            {change.toFixed(1)}{changeUnit} from last month
           </p>
         )}
       </CardContent>

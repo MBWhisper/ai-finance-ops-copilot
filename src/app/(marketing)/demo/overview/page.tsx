@@ -53,10 +53,7 @@ export default function DemoOverviewPage() {
         <div className="rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
           <p className="text-sm font-medium text-gray-500">Outstanding AR</p>
           <p className="mt-1 text-3xl font-bold text-amber-600">
-            {formatCurrency(
-              invoiceStats.totalAmountCents -
-                invoiceStats.paid * (invoiceStats.totalAmountCents / (invoiceStats.total || 1))
-            )}
+            {formatCurrency(invoiceStats.outstandingCents)}
           </p>
         </div>
       </div>
