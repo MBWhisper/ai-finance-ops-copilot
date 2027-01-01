@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: "MRR guides, churn playbooks, and financial clarity for founders. Learn how to track SaaS metrics, reduce churn, and forecast cash flow.",
   alternates: { canonical: "https://aifinanceops.app/blog" },
   openGraph: {
-    title: "SaaS Finance Blog | AI Finance Ops",
+    title: "SaaS Finance Blog",
     description: "MRR guides, churn playbooks, and financial clarity for founders.",
     url: "https://aifinanceops.app/blog",
     images: [{ url: "https://aifinanceops.app/og-image.png", width: 1200, height: 630 }],

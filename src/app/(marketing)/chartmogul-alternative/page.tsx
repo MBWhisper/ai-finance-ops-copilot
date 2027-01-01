@@ -5,12 +5,12 @@ import { Check, ArrowRight } from "lucide-react"
 export const metadata: Metadata = {
   title: "ChartMogul Alternative 2026: Free AI-Powered SaaS Analytics",
   description:
-    "Looking for a ChartMogul alternative? AI Finance Ops is free for solo founders with AI copilot, 90-day forecasting, and built-in churn alerts. Switch in 5 minutes.",
+    "Looking for a ChartMogul alternative? AI Finance Ops has a free plan for solo founders; paid plans add an AI copilot, 90-day forecasting, and built-in churn alerts. Switch in 5 minutes.",
   alternates: { canonical: "https://aifinanceops.app/chartmogul-alternative" },
   openGraph: {
     title: "ChartMogul Alternative 2026: Free AI-Powered SaaS Analytics",
     description:
-      "Looking for a ChartMogul alternative? AI Finance Ops is free for solo founders with AI copilot, 90-day forecasting, and built-in churn alerts.",
+      "Looking for a ChartMogul alternative? AI Finance Ops has a free plan for solo founders; paid plans add an AI copilot, 90-day forecasting, and built-in churn alerts.",
     url: "https://aifinanceops.app/chartmogul-alternative",
     siteName: "AI Finance Ops",
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "ChartMogul Alternative 2026: Free AI-Powered SaaS Analytics",
     description:
-      "Looking for a ChartMogul alternative? AI Finance Ops is free for solo founders with AI copilot, 90-day forecasting, and built-in churn alerts.",
+      "Looking for a ChartMogul alternative? AI Finance Ops has a free plan for solo founders; paid plans add an AI copilot, 90-day forecasting, and built-in churn alerts.",
     images: ["https://aifinanceops.app/og-image.png"],
   },
 }
@@ -71,7 +71,7 @@ const FAQ_ITEMS = [
   {
     question: "What does AI Finance Ops have that ChartMogul doesn't?",
     answer:
-      "AI copilot for plain-English metric explanations, 90-day cash flow forecasting, and built-in churn alerts — all included free.",
+      "AI copilot for plain-English metric explanations, 90-day cash flow forecasting, and built-in churn alerts — included in paid plans, no add-ons needed.",
   },
   {
     question: "Is ChartMogul good for early-stage startups?",

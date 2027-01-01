@@ -6,7 +6,7 @@ import { InternalLinks } from "@/components/InternalLinks"
 import { FileText, Clock, BarChart3, Check, Zap, ArrowRight, TrendingUp, AlertCircle } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Automate SaaS Reporting — AI Finance Ops",
+  title: "Automate SaaS Reporting",
   description:
     "Automate your SaaS financial reporting. Get MRR, churn, cash flow, and KPI reports generated automatically.",
   alternates: { canonical: 'https://aifinanceops.app/automate-reporting' },

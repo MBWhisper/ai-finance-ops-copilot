@@ -1,10 +1,10 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { ArrowRight, Play, ChevronDown } from "lucide-react"
+import { ArrowRight, Play } from "lucide-react"
 import { DashboardScreenshot } from "@/components/marketing/DashboardScreenshot"
 
 export const metadata: Metadata = {
-  title: 'AI Finance Ops — SaaS Dashboard & AI Copilot',
+  title: { absolute: 'AI Finance Ops — SaaS Metrics Dashboard & AI Copilot for Stripe' },
   description: 'Free SaaS financial dashboard for founders. Track MRR, ARR, churn, runway, and cash flow in real time. AI-powered copilot, Stripe integration, 5-minute setup.',
   alternates: { canonical: 'https://aifinanceops.app' },
   openGraph: {
@@ -190,7 +190,7 @@ export default function LandingPage() {
       />
       <div>
         {/* ─── HERO ─── (static, critical for LCP) */}
-        <section className="relative overflow-hidden px-6 py-24 sm:py-32 lg:px-8 isolate">
+        <section className="relative overflow-hidden px-6 pt-20 pb-14 sm:pt-24 sm:pb-16 lg:px-8 isolate">
           <div className="absolute inset-0 -z-10 overflow-hidden">
             <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-emerald-900/20 via-gray-950 to-gray-950" />
             {/* aurora blobs - human imperfection: irregular, not symmetric */}
@@ -217,9 +217,9 @@ export default function LandingPage() {
 
           <div className="mx-auto max-w-4xl text-center">
             <h1 className="text-5xl font-bold tracking-tight text-white sm:text-7xl">
-              Your Stripe data is not a{" "}
+              Know your MRR, churn and runway —{" "}
               <span className="relative inline-block">
-                financial plan.
+                without the spreadsheet.
                 <svg
                   aria-hidden="true"
                   className="absolute -bottom-2 left-0 w-full h-3 text-emerald-400/70"
@@ -239,14 +239,14 @@ export default function LandingPage() {
               </span>
             </h1>
             <p className="mt-6 text-xl leading-8 text-gray-400 max-w-2xl mx-auto">
-              See MRR, churn, runway, and cash risks in one founder-friendly dashboard. Connect Stripe in 5 minutes.
+              AI Finance Ops connects read-only to Stripe and turns your billing data into MRR, churn, runway and cash-flow forecasts, with AI alerts when something changes. Built for early-stage SaaS founders.
             </p>
             <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link
                 href="/register"
                 className="inline-flex items-center gap-2 rounded-lg bg-emerald-600 px-8 py-4 text-base font-semibold text-white hover:bg-emerald-500 transition-all shadow-lg shadow-emerald-600/20 min-h-[48px]"
               >
-                Start Free
+                Start free — connect Stripe
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
@@ -256,7 +256,7 @@ export default function LandingPage() {
                 <span className="flex h-6 w-6 items-center justify-center rounded-full bg-emerald-500/20 border border-emerald-500/30 group-hover:bg-emerald-500/30 transition-colors">
                   <Play className="h-3 w-3 text-emerald-400 fill-emerald-400" />
                 </span>
-                Explore the live demo
+                See the live demo
               </Link>
             </div>
 
@@ -269,7 +269,7 @@ export default function LandingPage() {
                 </span>
                 <span className="flex items-center gap-1.5">
                   <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
-                  5-min Stripe setup
+                  Read-only access
                 </span>
                 <span className="flex items-center gap-1.5">
                   <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
@@ -283,11 +283,6 @@ export default function LandingPage() {
             </div>
           </div>
 
-          {/* ─── SCROLL HINT ─── */}
-          <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 text-gray-400 animate-bounce">
-            <span className="text-xs tracking-widest uppercase">Scroll</span>
-            <ChevronDown className="h-4 w-4" />
-          </div>
         </section>
 
         {/* ─── DASHBOARD SCREENSHOT ─── */}

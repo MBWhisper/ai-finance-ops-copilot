@@ -40,7 +40,7 @@ const FAQ_DATA = [
   {
     question: "Why switch from ProfitWell?",
     answer:
-      "ProfitWell Retain costs $200+/mo for churn reduction. AI Finance Ops includes churn alerts, at-risk customer identification, and 90-day AI cash flow forecasting free — no add-ons needed.",
+      "ProfitWell Retain costs $200+/mo for churn reduction. AI Finance Ops includes churn alerts, at-risk customer identification, and 90-day AI cash flow forecasting in its paid plans — no add-ons needed.",
   },
   {
     question: "Does AI Finance Ops work with Stripe?",

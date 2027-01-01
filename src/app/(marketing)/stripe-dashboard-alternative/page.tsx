@@ -28,7 +28,7 @@ const COMPARISON_ROWS = [
   { label: "MRR tracking", ours: "✅ Auto-calculated from day one", theirs: "❌ Not available natively" },
   { label: "Churn analysis", ours: "✅ Real-time with alerts", theirs: "⚠️ Basic — no proactive alerts" },
   { label: "LTV", ours: "✅ Automatic per-customer and cohort", theirs: "❌ Must calculate manually" },
-  { label: "Cash flow forecasting", ours: "✅ 90-day AI-powered forecasts", theirs: "❌ Not available" },
+  { label: "Cash flow forecasting", ours: "✅ 90-day AI-powered forecasts (Growth)", theirs: "❌ Not available" },
   { label: "AI insights", ours: "✅ Churn prediction + recommendations", theirs: "❌ None" },
   { label: "Setup time", ours: "Under 2 minutes (OAuth)", theirs: "Minutes (but limited metrics)" },
   { label: "Built for", ours: "SaaS founders & operators", theirs: "All Stripe businesses" },

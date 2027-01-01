@@ -73,6 +73,22 @@ const faqs = [
     a: "Under 5 minutes. Connect your Stripe account via OAuth, and your MRR dashboard populates immediately with historical data going back up to 24 months."
   },
   {
+    q: "Do you move money or change my Stripe account?",
+    a: "No. Access is read-only; we cannot charge customers, issue refunds or change prices."
+  },
+  {
+    q: "What happens after I click Start free?",
+    a: "Create an account, connect Stripe (about 5 minutes), and your MRR, churn and runway appear automatically. No credit card is required for the Free plan."
+  },
+  {
+    q: "Is there a money-back guarantee?",
+    a: "Paid plans can be cancelled anytime and stay active until the end of the billing period; payments are non-refundable, so start on the Free plan to evaluate."
+  },
+  {
+    q: "Which integrations are live?",
+    a: "Stripe today. PayPal and Plaid bank connections are on the roadmap and not yet available."
+  },
+  {
     q: "Can I cancel anytime?",
     a: "Yes — cancel from your account settings with one click. Your data remains accessible for 30 days after cancellation, giving you time to export anything you need."
   },

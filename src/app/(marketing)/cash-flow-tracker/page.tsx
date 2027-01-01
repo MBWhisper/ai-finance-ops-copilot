@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Track and forecast SaaS cash flow in real time. Understand burn rate, runway, and 90-day cash projections without spreadsheets.",
   alternates: { canonical: 'https://aifinanceops.app/cash-flow-tracker' },
   openGraph: {
-    title: "SaaS Cash Flow Tracker — Free Tool | AI Finance Ops",
+    title: "SaaS Cash Flow Tracker — Free Tool",
     description: "Track and forecast SaaS cash flow in real time. Understand burn rate, runway, and 90-day cash projections.",
     url: "https://aifinanceops.app/cash-flow-tracker",
     siteName: "AI Finance Ops",

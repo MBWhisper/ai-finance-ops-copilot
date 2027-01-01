@@ -8,7 +8,7 @@ import { Logo } from "@/components/logo"
 
 const navLinks = [
   { href: "/", label: "Home" },
-  { href: "/#features", label: "Features" },
+  { href: "/features", label: "Features" },
   { href: "/pricing", label: "Pricing" },
   { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
@@ -35,7 +35,6 @@ export function Navbar() {
 
   const isActive = (href: string) => {
     if (href === "/") return pathname === "/"
-    if (href.startsWith("/#")) return pathname === "/"
     return pathname.startsWith(href)
   }
 

@@ -16,10 +16,14 @@ const securityHeaders = [
     value: [
       "default-src 'self'",
       "script-src 'self' 'unsafe-eval' 'unsafe-inline' https://js.lemonsqueezy.com https://cdn.plaid.com https://www.googletagmanager.com https://www.google-analytics.com",
+      // script-src-elem copies every script-src source (it replaces the
+      // script-src fallback for script elements) + Google Ads origin
+      // requested by Tag Manager Container Diagnostics.
+      "script-src-elem 'self' 'unsafe-eval' 'unsafe-inline' https://js.lemonsqueezy.com https://cdn.plaid.com https://www.googletagmanager.com https://www.google-analytics.com https://googleads.g.doubleclick.net",
       "style-src 'self' 'unsafe-inline'",
       "img-src 'self' data: blob: https:",
       "font-src 'self' data:",
-      "connect-src 'self' https://*.supabase.co https://api.lemonsqueezy.com https://cdn.plaid.com https://www.google-analytics.com https://analytics.google.com https://accounts.google.com https://github.com wss://*.supabase.co",
+      "connect-src 'self' https://*.supabase.co https://api.lemonsqueezy.com https://cdn.plaid.com https://www.google-analytics.com https://analytics.google.com https://accounts.google.com https://github.com wss://*.supabase.co https://ad.doubleclick.net https://stats.g.doubleclick.net https://www.google.com",
       "frame-src 'self' https://js.lemonsqueezy.com https://app.lemonsqueezy.com https://cdn.plaid.com https://accounts.google.com https://github.com",
       "object-src 'none'",
       "base-uri 'self'",
@@ -111,6 +115,11 @@ const nextConfig = {
       },
       {
         source: '/churn-calculator',
+        destination: '/churn-rate-calculator',
+        permanent: true,
+      },
+      {
+        source: '/churn-rate-calculator-v2',
         destination: '/churn-rate-calculator',
         permanent: true,
       },

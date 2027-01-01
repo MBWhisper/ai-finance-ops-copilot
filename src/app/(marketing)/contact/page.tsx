@@ -3,7 +3,7 @@ import { Mail, Clock } from "lucide-react"
 import { ContactForm } from "./ContactForm"
 
 export const metadata: Metadata = {
-  title: "Contact — AI Finance Ops",
+  title: "Contact",
   description: "Questions, feedback or support? Contact the AI Finance Ops team at hello@aifinanceops.app.",
   alternates: { canonical: "https://aifinanceops.app/contact" },
   openGraph: {
@@ -23,7 +23,8 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <main className="max-w-3xl mx-auto px-6 py-20">
+    <main className="bg-gray-950 text-gray-100">
+      <div className="max-w-3xl mx-auto px-6 py-20">
       <div className="text-center mb-12">
         <h1 className="text-4xl font-bold text-white mb-4">Get in touch</h1>
         <p className="text-lg text-gray-400 max-w-xl mx-auto">
@@ -51,6 +52,7 @@ export default function ContactPage() {
       </div>
 
       <ContactForm />
+      </div>
     </main>
   )
 }

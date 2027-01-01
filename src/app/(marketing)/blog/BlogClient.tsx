@@ -268,8 +268,8 @@ export default function BlogClient({ posts }: { posts: Post[] }) {
           style={{ background: "linear-gradient(135deg, rgba(99,102,241,0.08) 0%, rgba(139,92,246,0.04) 100%)" }}
         >
           <p className="text-xs font-semibold uppercase tracking-widest text-indigo-400 mb-3">Stay ahead</p>
-          <h2 className="text-3xl font-bold text-white">Get new articles in your inbox</h2>
-          <p className="mt-3 text-slate-400 max-w-md mx-auto">Weekly guides on SaaS metrics, cash flow, and financial automation. No spam.</p>
+          <h2 className="text-3xl font-bold text-white">Track your SaaS metrics for free</h2>
+          <p className="mt-3 text-slate-400 max-w-md mx-auto">Connect Stripe read-only and see MRR, churn and runway in one dashboard. Free plan, no credit card.</p>
           <Link
             href="/register"
             className="mt-8 inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-8 py-3.5 text-sm font-semibold text-white hover:bg-indigo-500 transition-colors"

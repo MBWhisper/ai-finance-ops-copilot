@@ -4,7 +4,6 @@ import PricingCards from "@/components/pricing/PricingCards"
 import { InternalLinks, CALCULATOR_LINKS, COMPARISON_LINKS, BLOG_LINKS } from "@/components/seo/InternalLinks"
 import { FaqSchema } from "@/components/FaqSchema"
 import { Check, ArrowRight } from "lucide-react"
-import { PLANS, PLAN_LIST, COMPARISON_FEATURES } from "@/lib/plan-config"
 
 export const metadata: Metadata = {
   title: 'Pricing — SaaS Financial Dashboard | Free Plan Available',
@@ -44,39 +43,10 @@ export default function PricingPage() {
         <p className="mt-12 text-center text-sm text-gray-500">
           14-day free trial &bull; No credit card required &bull; Cancel anytime
         </p>
-
-        {/* Feature Comparison Table */}
-        <div className="mt-24">
-          <h2 className="text-3xl font-bold text-white text-center mb-12">What's included in each plan</h2>
-          <div className="overflow-x-auto rounded-2xl border border-gray-800 bg-gray-900/50">
-            <table className="w-full text-left">
-              <thead>
-                <tr className="border-b border-gray-800">
-                  <th scope="col" className="p-5 text-sm font-semibold text-gray-500">Feature</th>
-                  {PLAN_LIST.map((plan, index) => (
-                    <th
-                      key={plan.slug}
-                      scope="col"
-                      className={`p-5 text-sm font-semibold ${index === 0 ? 'text-emerald-400' : 'text-gray-400'}`}
-                    >
-                      {plan.name} (${plan.price}/mo)
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody className="text-sm">
-                {COMPARISON_FEATURES.map((row) => (
-                  <tr key={row.key} className="border-b border-gray-800/50 last:border-0">
-                    <td className="p-5 text-gray-300 font-medium">{row.label}</td>
-                    {PLAN_LIST.map((plan) => (
-                      <td key={plan.slug} className="p-5 text-gray-400">{plan.comparison[row.key]}</td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
+        <p className="mt-2 text-center text-xs text-gray-500">
+          Prices in USD, excl. VAT/taxes where applicable. Annual plans are billed upfront for the year.
+          Payments are non-refundable except where required by law — start on the Free plan to evaluate.
+        </p>
 
         {/* Why Upgrade */}
         <div className="mt-24">
@@ -133,6 +103,22 @@ export default function PricingPage() {
               {
                 q: 'Is my financial data safe?',
                 a: 'We use read-only OAuth access — we can never move money or modify your Stripe account. All data is encrypted at rest and in transit.',
+              },
+              {
+                q: 'Do you move money or change my Stripe account?',
+                a: 'No. Access is read-only; we cannot charge customers, issue refunds or change prices.',
+              },
+              {
+                q: 'What happens after I click Start free?',
+                a: 'Create an account, connect Stripe (about 5 minutes), and your MRR, churn and runway appear automatically. No credit card is required for the Free plan.',
+              },
+              {
+                q: 'Is there a money-back guarantee?',
+                a: 'Paid plans can be cancelled anytime and stay active until the end of the billing period; payments are non-refundable, so start on the Free plan to evaluate.',
+              },
+              {
+                q: 'Which integrations are live?',
+                a: 'Stripe today. PayPal and Plaid bank connections are on the roadmap and not yet available.',
               },
               {
                 q: 'What happens after the free trial?',

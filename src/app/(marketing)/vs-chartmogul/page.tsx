@@ -5,7 +5,7 @@ import { FaqSchema } from "@/components/FaqSchema"
 import { InternalLinks } from "@/components/InternalLinks"
 
 export const metadata: Metadata = {
-  title: "AI Finance Ops vs ChartMogul | Simpler SaaS Analytics",
+  title: { absolute: "AI Finance Ops vs ChartMogul | Simpler SaaS Analytics" },
   description: "Compare AI Finance Ops and ChartMogul. The affordable, AI-powered alternative built for early-stage SaaS founders.",
   alternates: { canonical: "https://aifinanceops.app/vs-chartmogul" },
   openGraph: {
@@ -74,7 +74,7 @@ export default function VsChartmogulPage() {
         name: "Does AI Finance Ops have AI features that ChartMogul lacks?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. AI Finance Ops includes an AI copilot that explains metric changes and provides 90-day cash flow forecasting. ChartMogul is a traditional analytics platform without AI insights.",
+          text: "Yes. AI Finance Ops paid plans include an AI copilot that explains metric changes, with 90-day cash flow forecasting on Growth. ChartMogul is a traditional analytics platform without AI insights.",
         },
       },
       {
@@ -212,7 +212,7 @@ export default function VsChartmogulPage() {
             <div className="space-y-6">
               {[
                 { q: "Is AI Finance Ops a cheaper alternative to ChartMogul?", a: "Yes. AI Finance Ops starts free and paid plans begin at $29/mo. ChartMogul is free up to $10K MRR, then starts at $59/mo and goes up to $199/mo for Pro features like forecasting." },
-                { q: "Does AI Finance Ops have AI features that ChartMogul lacks?", a: "Yes. AI Finance Ops includes an AI copilot that explains metric changes and provides 90-day cash flow forecasting. ChartMogul is a traditional analytics platform without AI insights." },
+                { q: "Does AI Finance Ops have AI features that ChartMogul lacks?", a: "Yes. AI Finance Ops paid plans include an AI copilot that explains metric changes, with 90-day cash flow forecasting on Growth. ChartMogul is a traditional analytics platform without AI insights." },
                 { q: "Can I migrate from ChartMogul to AI Finance Ops?", a: "Yes. Connect your Stripe account and AI Finance Ops automatically syncs your subscription data. No manual export or import required. Setup takes about 2 minutes." },
                 { q: "What metrics does AI Finance Ops track that ChartMogul doesn't?", a: "AI Finance Ops automatically tracks MRR, ARR, churn rate, LTV, cash flow, and runway with AI-powered forecasting. ChartMogul covers MRR and churn but lacks cash flow forecasting and AI insights." },
               ].map((item) => (
@@ -246,7 +246,7 @@ export default function VsChartmogulPage() {
     </div>
     <FaqSchema items={[
       { question: "Is AI Finance Ops a cheaper alternative to ChartMogul?", answer: "Yes. AI Finance Ops starts free and paid plans begin at $29/mo. ChartMogul is free up to $10K MRR, then starts at $59/mo and goes up to $199/mo for Pro features like forecasting." },
-      { question: "Does AI Finance Ops have AI features that ChartMogul lacks?", answer: "Yes. AI Finance Ops includes an AI copilot that explains metric changes and provides 90-day cash flow forecasting. ChartMogul is a traditional analytics platform without AI insights." },
+      { question: "Does AI Finance Ops have AI features that ChartMogul lacks?", answer: "Yes. AI Finance Ops paid plans include an AI copilot that explains metric changes, with 90-day cash flow forecasting on Growth. ChartMogul is a traditional analytics platform without AI insights." },
       { question: "Can I migrate from ChartMogul to AI Finance Ops?", answer: "Yes. Connect your Stripe account and AI Finance Ops automatically syncs your subscription data. No manual export or import required. Setup takes about 2 minutes." },
       { question: "What metrics does AI Finance Ops track that ChartMogul doesn't?", answer: "AI Finance Ops automatically tracks MRR, ARR, churn rate, LTV, cash flow, and runway with AI-powered forecasting. ChartMogul covers MRR and churn but lacks cash flow forecasting and AI insights." },
     ]} />

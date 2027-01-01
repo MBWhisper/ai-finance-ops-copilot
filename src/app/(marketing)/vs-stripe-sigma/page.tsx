@@ -5,7 +5,7 @@ import { FaqSchema } from "@/components/FaqSchema"
 import { InternalLinks } from "@/components/InternalLinks"
 
 export const metadata: Metadata = {
-  title: "AI Finance Ops vs Stripe Sigma (2026)",
+  title: { absolute: "AI Finance Ops vs Stripe Sigma (2026)" },
   description: "Compare AI Finance Ops vs Stripe Sigma. MRR/ARR tracking is free; churn, LTV and cash-flow forecasting are paid features. No SQL required.",
   alternates: { canonical: "https://aifinanceops.app/vs-stripe-sigma" },
   openGraph: {

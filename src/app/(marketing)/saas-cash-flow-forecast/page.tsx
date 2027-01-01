@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   keywords: ['saas cash flow forecast', 'runway calculator', 'saas financial planning', 'cash flow tool'],
   alternates: { canonical: 'https://aifinanceops.app/saas-cash-flow-forecast' },
   openGraph: {
-    title: 'SaaS Cash Flow Forecast Tool — AI Finance Ops',
+    title: 'SaaS Cash Flow Forecast Tool',
     description:
       'Predict your SaaS cash flow and runway with AI. Know exactly when you hit zero — and what levers to pull.',
     url: 'https://aifinanceops.app/saas-cash-flow-forecast',

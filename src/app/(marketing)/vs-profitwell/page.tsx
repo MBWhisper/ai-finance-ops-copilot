@@ -5,7 +5,7 @@ import { FaqSchema } from "@/components/FaqSchema"
 import { InternalLinks } from "@/components/InternalLinks"
 
 export const metadata: Metadata = {
-  title: "AI Finance Ops vs ProfitWell | Free SaaS Alternative (2026)",
+  title: { absolute: "AI Finance Ops vs ProfitWell | Free SaaS Alternative (2026)" },
   description: "Compare AI Finance Ops vs ProfitWell. Free MRR/ARR tracking, with churn and cash-flow forecasting on paid plans — without ProfitWell's add-on pricing.",
   alternates: { canonical: "https://aifinanceops.app/vs-profitwell" },
   openGraph: {

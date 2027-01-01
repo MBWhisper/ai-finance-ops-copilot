@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { Check } from 'lucide-react'
 import Link from 'next/link'
-import { PLANS, PAID_PLANS, ANNUAL_SAVINGS_PERCENT } from '@/lib/plan-config'
+import { PLANS, PAID_PLANS, PLAN_LIST, COMPARISON_FEATURES, ANNUAL_SAVINGS_PERCENT } from '@/lib/plan-config'
 
 function PriceDisplay({ monthly }: { monthly: number }) {
   return <span className="text-5xl font-bold text-white">${monthly}</span>
@@ -86,7 +86,9 @@ export default function PricingCards() {
                 <PriceDisplay monthly={displayPrice} />
                 <span className="text-gray-400">/mo</span>
                 {annual && (
-                  <p className="mt-1 text-xs text-gray-400">${plan.annualTotalPrice}/year</p>
+                  <p className="mt-1 text-xs text-gray-400">
+                    ${plan.annualMonthlyPrice}/mo billed annually (${plan.annualTotalPrice}/year, charged upfront)
+                  </p>
                 )}
               </div>
               <ul className="mt-8 flex-1 space-y-4">
@@ -116,6 +118,39 @@ export default function PricingCards() {
             </div>
           )
         })}
+      </div>
+
+      {/* Feature Comparison Table — headers follow the billing toggle */}
+      <div className="mt-24">
+        <h2 className="text-3xl font-bold text-white text-center mb-12">What&apos;s included in each plan</h2>
+        <div className="overflow-x-auto rounded-2xl border border-gray-800 bg-gray-900/50">
+          <table className="w-full text-left">
+            <thead>
+              <tr className="border-b border-gray-800">
+                <th scope="col" className="p-5 text-sm font-semibold text-gray-500">Feature</th>
+                {PLAN_LIST.map((plan, index) => (
+                  <th
+                    key={plan.slug}
+                    scope="col"
+                    className={`p-5 text-sm font-semibold ${index === 0 ? 'text-emerald-400' : 'text-gray-400'}`}
+                  >
+                    {plan.name} (${annual ? plan.annualMonthlyPrice : plan.price}/mo{annual && plan.price > 0 ? ', billed annually' : ''})
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody className="text-sm">
+              {COMPARISON_FEATURES.map((row) => (
+                <tr key={row.key} className="border-b border-gray-800/50 last:border-0">
+                  <td className="p-5 text-gray-300 font-medium">{row.label}</td>
+                  {PLAN_LIST.map((plan) => (
+                    <td key={plan.slug} className="p-5 text-gray-400">{plan.comparison[row.key]}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
     </>
   )

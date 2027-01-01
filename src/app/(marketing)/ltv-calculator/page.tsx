@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     canonical: "https://aifinanceops.app/ltv-calculator",
   },
   openGraph: {
-    title: "SaaS LTV Calculator — Customer Lifetime Value | AI Finance Ops",
+    title: "SaaS LTV Calculator — Customer Lifetime Value",
     description: "Calculate Customer Lifetime Value (LTV) and your LTV:CAC ratio. Free for SaaS founders.",
     url: "https://aifinanceops.app/ltv-calculator",
     siteName: "AI Finance Ops",

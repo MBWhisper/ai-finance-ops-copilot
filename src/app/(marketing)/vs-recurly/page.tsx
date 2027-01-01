@@ -5,7 +5,7 @@ import { FaqSchema } from "@/components/FaqSchema"
 import { InternalLinks } from "@/components/InternalLinks"
 
 export const metadata: Metadata = {
-  title: "AI Finance Ops vs Recurly | Simpler SaaS Billing (2026)",
+  title: { absolute: "AI Finance Ops vs Recurly | Simpler SaaS Billing (2026)" },
   description: "Compare AI Finance Ops vs Recurly. AI Finance Ops connects to your existing Stripe setup — no migration needed. Free MRR tracking, churn alerts, and AI forecasting.",
   alternates: { canonical: "https://aifinanceops.app/vs-recurly" },
   openGraph: {
@@ -29,7 +29,7 @@ const COMPARISON_ROWS = [
   { label: "Price", ours: "Free plan + from $29/mo", theirs: "From $249/mo + 0.9% revenue" },
   { label: "Free Plan", ours: "✅ Full MRR tracking free", theirs: "❌ No free plan" },
   { label: "Stripe Migration Required", ours: "❌ Keep your Stripe setup", theirs: "✅ Full billing migration needed" },
-  { label: "AI Forecasting", ours: "✅ 90-day cash flow", theirs: "❌ Not available" },
+  { label: "AI Forecasting", ours: "✅ 90-day cash flow (Growth)", theirs: "❌ Not available" },
   { label: "Setup time", ours: "2 minutes", theirs: "Weeks (migration + testing)" },
   { label: "Churn Analytics", ours: "✅ Real-time + alerts", theirs: "✅ Basic reporting" },
   { label: "Revenue share fee", ours: "❌ No percentage fee", theirs: "✅ 0.9% of revenue" },

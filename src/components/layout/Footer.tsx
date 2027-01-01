@@ -8,7 +8,7 @@ import { ProductHuntBadge } from "@/components/marketing/ProductHuntBadge"
  */
 export function Footer() {
   return (
-    <footer className="border-t border-gray-800 px-6 py-16">
+    <footer className="border-t border-gray-800 bg-gray-950 px-6 py-16">
       <div className="mx-auto max-w-6xl">
         <div className="grid gap-12 sm:grid-cols-2 md:grid-cols-4">
           <div>
@@ -21,12 +21,12 @@ export function Footer() {
             <p className="text-sm text-gray-400 leading-relaxed mb-4">
               SaaS financial intelligence for early-stage founders.
             </p>
-            <p className="text-xs text-gray-400">&copy; 2026 AI Finance Ops. All rights reserved.</p>
+            <p className="text-xs text-gray-400">&copy; {new Date().getFullYear()} AI Finance Ops. All rights reserved.</p>
           </div>
           <div>
             <h3 className="text-sm font-semibold text-white mb-4">Product</h3>
             <ul className="space-y-3">
-              <li><Link href="/#features" className="text-sm text-gray-400 hover:text-white transition-colors">Features</Link></li>
+              <li><Link href="/features" className="text-sm text-gray-400 hover:text-white transition-colors">Features</Link></li>
               <li><Link href="/pricing" className="text-sm text-gray-400 hover:text-white transition-colors">Pricing</Link></li>
               <li><Link href="/blog" className="text-sm text-gray-400 hover:text-white transition-colors">Blog</Link></li>
               <li><Link href="/register" className="text-sm text-gray-400 hover:text-white transition-colors">Start Free Trial</Link></li>
@@ -81,16 +81,6 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-8 border-t border-gray-800 pt-8">
-          <p className="text-xs text-gray-400 mb-3">Recommended tools:</p>
-          <div className="flex flex-wrap gap-4 text-xs">
-            <a href="https://go.fiverr.com/visit/?bta=870194&brand=fiverraffiliates" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-gray-200 transition-colors">Fiverr Affiliates</a>
-            <a href="https://www.binance.com/register?ref=782089850" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-gray-200 transition-colors">Binance</a>
-          </div>
-          <p className="mt-3 text-xs text-gray-500">
-            Some links are affiliate links — we may earn a commission at no extra cost to you.
-          </p>
-        </div>
       </div>
     </footer>
   )

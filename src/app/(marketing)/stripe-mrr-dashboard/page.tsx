@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   keywords: ['stripe mrr dashboard', 'mrr tracking', 'saas revenue dashboard', 'stripe analytics'],
   alternates: { canonical: 'https://aifinanceops.app/stripe-mrr-dashboard' },
   openGraph: {
-    title: 'Stripe MRR Dashboard — AI Finance Ops',
+    title: 'Stripe MRR Dashboard',
     description:
       'Real-time MRR tracking, churn analysis, and AI-powered revenue forecasts from your Stripe data.',
     url: 'https://aifinanceops.app/stripe-mrr-dashboard',

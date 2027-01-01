@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   keywords: ['ai finance tool', 'bootstrapped startup finance', 'saas financial management', 'founder finance tool'],
   alternates: { canonical: 'https://aifinanceops.app/ai-finance-bootstrapped-startups' },
   openGraph: {
-    title: 'AI Finance Tool for Bootstrapped Startups — AI Finance Ops',
+    title: 'AI Finance Tool for Bootstrapped Startups',
     description: 'The AI finance platform built for founders who are doing it without a CFO. MRR tracking, forecasts, and AI insights in one place.',
     url: 'https://aifinanceops.app/ai-finance-bootstrapped-startups',
     siteName: 'AI Finance Ops',

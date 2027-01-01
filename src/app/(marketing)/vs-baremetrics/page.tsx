@@ -4,14 +4,14 @@ import { ArrowRight } from "lucide-react"
 import { InternalLinks } from "@/components/InternalLinks"
 
 export const metadata: Metadata = {
-  title: "Baremetrics Alternative 2026: AI Finance Ops vs Baremetrics",
-  description: "Looking for a Baremetrics alternative? AI Finance Ops offers MRR tracking, churn analysis, 90-day cash flow forecasting, and AI insights — starting free. Compare features and pricing.",
+  title: { absolute: "Baremetrics Alternative 2026: AI Finance Ops vs Baremetrics" },
+  description: "Looking for a Baremetrics alternative? AI Finance Ops offers MRR tracking, churn analysis, a free plan, and paid plans with cash-flow forecasting and AI insights. Compare features and pricing.",
   alternates: {
     canonical: "https://aifinanceops.app/vs-baremetrics",
   },
   openGraph: {
     title: "Baremetrics Alternative 2026: AI Finance Ops vs Baremetrics",
-    description: "Looking for a Baremetrics alternative? AI Finance Ops offers MRR tracking, churn analysis, 90-day cash flow forecasting, and AI insights — starting free.",
+    description: "Looking for a Baremetrics alternative? AI Finance Ops offers MRR tracking, churn analysis, a free plan, and paid plans with cash-flow forecasting and AI insights.",
     url: "https://aifinanceops.app/vs-baremetrics",
     siteName: "AI Finance Ops",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "AI Finance Ops vs Baremetrics" }],
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Baremetrics Alternative 2026: AI Finance Ops vs Baremetrics",
-    description: "Looking for a Baremetrics alternative? AI Finance Ops offers MRR tracking, churn analysis, 90-day cash flow forecasting, and AI insights — starting free.",
+    description: "Looking for a Baremetrics alternative? AI Finance Ops offers MRR tracking, churn analysis, a free plan, and paid plans with cash-flow forecasting and AI insights.",
     images: ["/og-image.png"],
   },
 }
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
 const COMPARISON_ROWS = [
   { label: "Starting Price", ours: "Free (paid from $29/mo)", theirs: "$49/mo (Launch, up to $360K ARR)" },
   { label: "Free Plan", ours: "✅ Forever free tier", theirs: "❌ 14-day trial only" },
-  { label: "AI-Powered Insights", ours: "✅ AI copilot included", theirs: "❌" },
-  { label: "90-Day Cash Flow Forecast", ours: "✅ Included", theirs: "✅ Paid only" },
+  { label: "AI-Powered Insights", ours: "✅ AI copilot (paid plans)", theirs: "❌" },
+  { label: "90-Day Cash Flow Forecast", ours: "✅ Growth plan", theirs: "✅ Paid only" },
   { label: "MRR / ARR Tracking", ours: "✅", theirs: "✅" },
   { label: "Churn Analysis", ours: "✅", theirs: "✅" },
   { label: "Setup Time", ours: "5 minutes", theirs: "30+ minutes" },
@@ -50,8 +50,8 @@ const REASONS = [
   },
   {
     number: "3",
-    title: "Cash flow forecasting included free",
-    desc: "90-day cash flow forecasting with confidence bands is included in the free tier. With Baremetrics, forecasting is a paid add-on.",
+    title: "Cash flow forecasting built in",
+    desc: "30-day cash-flow forecasting on Founder and 90-day forecasting with confidence bands on Growth — included in the plan, not sold as an add-on.",
   },
 ]
 
@@ -64,7 +64,7 @@ const FAQ_SCHEMA = {
       name: "Is there a free alternative to Baremetrics?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. AI Finance Ops offers a forever free tier that includes MRR tracking, churn analysis, and 90-day cash flow forecasting — no credit card required. This makes it the only free Baremetrics alternative that includes forecasting.",
+        text: "Yes. AI Finance Ops offers a forever free tier with MRR/ARR tracking and 30-day history — no credit card required. Churn analysis and cash-flow forecasting are paid features (30-day forecast on Founder, 90-day on Growth).",
       },
     },
     {
@@ -80,7 +80,7 @@ const FAQ_SCHEMA = {
       name: "Does AI Finance Ops have AI features that Baremetrics lacks?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. AI Finance Ops includes an AI copilot that automatically explains metric changes in plain English — for example, explaining exactly why MRR dropped and which customers drove the change. Baremetrics does not include AI-powered insights.",
+        text: "Yes. Paid plans include an AI copilot that automatically explains metric changes in plain English — for example, explaining exactly why MRR dropped and which customers drove the change. Baremetrics does not include AI-powered insights.",
       },
     },
     {
