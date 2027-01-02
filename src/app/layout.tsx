@@ -200,7 +200,12 @@ export default function RootLayout({
               '@context': 'https://schema.org',
               '@type': 'Organization',
               name: 'AI Finance Ops',
+              alternateName: 'aifinanceops.app',
               url: SITE_URL,
+              sameAs: [
+                'https://github.com/MBWhisper/ai-finance-ops-copilot',
+                'https://dev.to/mbwhisper',
+              ],
               logo: `${SITE_URL}/favicon.svg`,
               description: 'SaaS financial dashboard and AI copilot for founders. Track MRR, ARR, churn, runway, and cash flow.',
               foundingDate: '2026',
@@ -220,7 +225,9 @@ export default function RootLayout({
               '@context': 'https://schema.org',
               '@type': 'WebSite',
               name: 'AI Finance Ops',
+              alternateName: 'aifinanceops.app',
               url: SITE_URL,
+              publisher: { '@type': 'Organization', name: 'AI Finance Ops', url: SITE_URL },
             }),
           }}
         />

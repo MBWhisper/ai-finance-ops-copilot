@@ -26,6 +26,23 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <div className="min-h-screen bg-gray-950 text-gray-100">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'ProfilePage',
+            mainEntity: {
+              '@type': 'Person',
+              name: 'Mo',
+              jobTitle: 'Founder, AI Finance Ops',
+              url: 'https://aifinanceops.app/about',
+              worksFor: { '@type': 'Organization', name: 'AI Finance Ops', url: 'https://aifinanceops.app' },
+              sameAs: ['https://github.com/MBWhisper', 'https://dev.to/mbwhisper'],
+            },
+          }),
+        }}
+      />
       <div className="mx-auto max-w-5xl px-6 pt-8" />
 
       {/* ── HERO ── */}
@@ -51,6 +68,12 @@ export default function AboutPage() {
             <span>Full-Stack Developer</span>
             <span className="h-1 w-1 rounded-full bg-gray-600" />
             <span>Bootstrapped</span>
+          </div>
+          <div className="flex items-center gap-4 mt-4 text-sm">
+            <a href="https://github.com/MBWhisper" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline">GitHub</a>
+            <a href="https://dev.to/mbwhisper" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline">DEV</a>
+            <Link href="/security" className="text-emerald-400 hover:underline">Security</Link>
+            <Link href="/contact" className="text-emerald-400 hover:underline">Contact</Link>
           </div>
         </div>
 
